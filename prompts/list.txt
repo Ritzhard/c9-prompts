@@ -1,0 +1,15 @@
+# One line for each prompt file, in the order the page shows them:
+# file name | name on the page | colour
+# Add "| pieces" at the end to give every section its own copy button.
+
+1_Bespectacled_Sleepover.txt | Bespectacled Sleepover | #9a86d8
+2_Office_Romance.txt | Office Romance | #4a6fb5
+3_Oriental_Collection.txt | Oriental Collection | #c8372d
+4_Summer_Heartthrob.txt | Summer Heartthrob | #14a3a8
+5_Ballroom_Opulence.txt | Ballroom Opulence | #c2942f
+C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
+C9_Polished_57_Player_Prompts.txt | Player cards | #2f8f5b
+C9_NPC_Portrait_Prompts.txt | NPC portraits | #5b8fb0
+Character_Portraits_80_Looks_Only.txt | Portraits, looks only | #a2568f
+C9_World_Anvil_Headers_16x9.txt | World Anvil headers | #d9772b
+C9_Event_Fits_95_Women.txt | Event outfits | #8d6e55 | pieces
