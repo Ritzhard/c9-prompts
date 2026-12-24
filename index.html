@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Copy Citadel Nine image prompts with one click.">
+<title>Citadel Nine prompts</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c8372d' d='M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6z'/%3E%3Cpath stroke='%23fff' stroke-width='2' stroke-dasharray='3 2.4' d='M20 8v16'/%3E%3C/svg%3E">
+<style>
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+:root {
+  color-scheme: light dark;
+  --page: #e7eaf0;
+  --card: #ffffff;
+  --ink: #1a2130;
+  --soft: #556077;
+  --line: #c6cdda;
+  --focus: #2f62d9;
+  --bar: #1a2130;
+  --on-bar: #f3f5f9;
+  --mix: #10141c;
+  --names: Bahnschrift, "Avenir Next Condensed", "DIN Condensed", "Roboto Condensed", sans-serif-condensed, "Arial Narrow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #11141b;
+    --card: #1b202b;
+    --ink: #e9ecf3;
+    --soft: #a0aabd;
+    --line: #353e4f;
+    --focus: #8fb0ff;
+    --bar: #2c3547;
+    --mix: #ffffff;
+  }
+}
+/* Each list brings its own colour. The mix keeps it readable as text in light and dark. */
+.accented {
+  --accent-ink: color-mix(in srgb, var(--accent) 60%, var(--mix));
+  --accent-tint: color-mix(in srgb, var(--accent) 20%, var(--card));
+}
+
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.45 system-ui, "Segoe UI", sans-serif; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+h1, h2 { margin: 0; font-family: var(--names); font-weight: 600; line-height: 1.15; text-wrap: balance; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---- frame ---- */
+.side { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 16px 16px 4px; }
+.side h1 { font-size: 1.5rem; margin-right: auto; }
+.side nav { display: none; }
+.options { display: flex; align-items: center; gap: 16px; min-height: 32px; font-size: .925rem; }
+.options label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.options input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
+.plain { padding: 4px 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; }
+
+main { padding: 0 16px; }
+.tools { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; padding: 10px 0; background: var(--page); }
+.tools input, .tools select { height: 46px; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.tools input { flex: 1 1 55%; padding: 0 12px; }
+.tools select { flex: 1 1 45%; padding: 0 8px; text-overflow: ellipsis; }
+.note { max-width: 60ch; margin: 24px 0; }
+.note input { display: block; margin-top: 14px; }
+
+@media (min-width: 900px) {
+  .frame { display: grid; grid-template-columns: 276px minmax(0, 1fr); max-width: 1600px; margin: 0 auto; }
+  .side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; flex-flow: column nowrap; align-items: stretch; gap: 18px; padding: 22px 12px 22px 24px; }
+  .side h1 { margin: 0 0 0 10px; font-size: 1.7rem; }
+  .side nav { display: block; }
+  .options { justify-content: space-between; margin: 0 10px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .tools { padding: 20px 0 12px; }
+  .tools select { display: none; }
+  .tools input { flex: 0 1 460px; }
+  main { padding: 0 24px 0 16px; }
+}
+
+nav ul, .grid { margin: 0; padding: 0; list-style: none; }
+nav a { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 7px; color: inherit; text-decoration: none; }
+nav a::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--accent); }
+nav a:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+nav a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
+nav .count { color: var(--soft); font-size: .875rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+nav .none { opacity: .45; }
+
+/* ---- lists of tickets ---- */
+.list { padding: 10px 0 26px; }
+.list h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-bottom: 12px; font-size: 1.35rem; }
+.list h2::before { content: ""; align-self: center; width: 26px; height: 6px; border-radius: 3px; background: var(--accent); }
+.progress { color: var(--soft); font: 400 .925rem system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 305px), 1fr)); gap: 10px; }
+
+.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 96px; min-height: 66px; overflow: hidden; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.ticket :focus-visible { outline-offset: -4px; }
+.open { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; padding: 9px 12px; border: 0; background: none; text-align: left; }
+.num { grid-row: span 2; padding-top: .22em; color: var(--soft); font-size: .85rem; font-variant-numeric: tabular-nums; }
+.name { font: 600 1.18rem/1.2 var(--names); overflow-wrap: anywhere; }
+.title { color: var(--soft); font-size: .9rem; line-height: 1.3; overflow-wrap: anywhere; }
+.open:hover .name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* The copy button is the ticket's tear-off stub. */
+.copy { position: relative; border: 0; border-left: 2px dashed var(--line); background: none; color: var(--accent-ink); font: 600 1.08rem var(--names); }
+.copy::before, .copy::after { content: ""; position: absolute; left: -8px; width: 14px; height: 14px; border-radius: 50%; background: var(--page); box-shadow: inset 0 0 0 1px var(--line); }
+.copy::before { top: -7px; }
+.copy::after { bottom: -7px; }
+.copy:hover, .copy.done { background: var(--accent-tint); }
+.ticket.done .open { opacity: .6; }
+
+.pieces { grid-template-columns: minmax(0, 1fr); }
+.pieces .open { padding-bottom: 6px; }
+.picks { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 11px 12px; }
+.pick { position: relative; flex: 1 1 auto; min-height: 36px; padding: 0 3px; border: 1px solid var(--line); border-radius: 6px; background: none; font-size: .82rem; }
+.pick:hover, .pick.done { border-color: var(--accent); background: var(--accent-tint); }
+.pick.done::after { content: "✓"; position: absolute; top: -7px; right: -4px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent-ink); color: var(--card); font-size: .7rem; line-height: 16px; }
+@media (pointer: coarse) { .pick { min-height: 44px; } }
+
+.hit { animation: hit .4s ease-out; }
+@keyframes hit { from { background: var(--accent); } }
+@media (prefers-reduced-motion: reduce) { .hit { animation: none; } }
+
+/* ---- bar at the bottom ---- */
+.bar { position: sticky; bottom: 0; z-index: 2; display: flex; align-items: center; gap: 8px 16px; margin: 0 -16px; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--bar); color: var(--on-bar); }
+.bar p { flex: 1 1 auto; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.bar .next { flex: 0 1 auto; min-width: 0; min-height: 46px; max-width: 60%; padding: 0 18px; overflow: hidden; border: 0; border-radius: 8px; background: var(--on-bar); color: #1a2130; font: 600 1.1rem var(--names); text-overflow: ellipsis; white-space: nowrap; }
+.bar :focus-visible { outline-color: #8fb0ff; }
+@media (min-width: 900px) { .bar { bottom: 14px; margin: 0 0 14px; padding: 10px 10px 10px 18px; border-radius: 12px; box-shadow: 0 12px 0 10px var(--page); } }
+
+/* ---- reading a prompt ---- */
+dialog { width: min(780px, 100vw); max-width: none; height: 88dvh; max-height: none; padding: 0; border: 0; border-radius: 12px; background: var(--card); color: var(--ink); }
+dialog::backdrop { background: rgb(10 13 19 / .6); }
+dialog[open] { display: flex; flex-direction: column; }
+dialog header, dialog footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; }
+dialog header { border-bottom: 1px solid var(--line); }
+dialog footer { border-top: 1px solid var(--line); }
+dialog h2 { font-size: 1.5rem; }
+dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem; }
+.text { flex: 1; overflow-y: auto; padding: 4px 20px 20px; }
+.text h3 { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 2px; font: 600 .95rem var(--names); color: var(--accent-ink); }
+.text p { max-width: 70ch; margin: 0; white-space: pre-wrap; }
+.solid { min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: var(--ink); color: var(--page); font: 600 1.05rem var(--names); }
+.small { min-height: 32px; padding: 0 8px; border: 0; border-radius: 6px; background: none; color: var(--soft); font: 400 .875rem system-ui, "Segoe UI", sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 899px) { dialog { height: 100dvh; margin: 0; border-radius: 0; } }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="side">
+    <h1>Citadel Nine prompts</h1>
+    <nav aria-label="Prompt lists"><ul id="lists"></ul></nav>
+    <div class="options">
+      <label><input type="checkbox" id="hide"> Hide copied</label>
+      <button type="button" class="plain" id="clear" hidden>Clear ticks</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="tools">
+      <select id="pick" aria-label="Prompt list"></select>
+      <input type="search" id="find" placeholder="Name or title" aria-label="Search a name or title" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="note" id="note">Loading the prompts…</div>
+    <div id="out"></div>
+    <div class="bar" id="bar" hidden>
+      <p id="said" role="status">Press Copy, then paste into the other site.</p>
+      <button type="button" class="plain" id="undo" hidden>Undo</button>
+      <button type="button" class="next" id="next"></button>
+    </div>
+  </main>
+</div>
+
+<dialog id="reader" class="accented" aria-labelledby="r-name">
+  <header>
+    <div><h2 id="r-name"></h2><p id="r-about"></p></div>
+    <button type="button" class="small" id="r-close">Close</button>
+  </header>
+  <div class="text" id="r-text" tabindex="0"></div>
+  <footer id="r-foot">
+    <button type="button" class="solid" id="r-copy">Copy whole prompt</button>
+    <span class="size" id="r-size"></span>
+  </footer>
+</dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+const RULE = /^\u2501{10,}\s*$/;        // the ━━━━ lines around each heading
+const HEAD = /^[A-Z][A-Z &]+$/;         // section names such as POSE or EYES & FACE
+
+const lists = [];                       // one per file, in the order of prompts/list.txt
+let current = 'all';                    // the list on show, or 'all'
+let last = null;                        // the entry copied most recently
+let cleared = [];                       // ticks that Undo can bring back
+
+const store = {
+  get(key, otherwise) { try { return JSON.parse(localStorage.getItem(key)) ?? otherwise; } catch { return otherwise; } },
+  set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
+};
+const copied = new Set(store.get('c9-copied', []));
+
+const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();   // Céline = celine
+const plainCase = word => word[0] + word.slice(1).toLowerCase();
+
+function make(tag, props = {}, ...children) {
+  const el = Object.assign(document.createElement(tag), props);
+  el.append(...children);
+  return el;
+}
+
+/* ---------- reading the files ---------- */
+
+// Every prompt sits under a heading between two ━━━━ lines: "01   Artie   /   The Cape of Doom"
+function parseFile(text) {
+  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
+  const blocks = [];
+  for (let i = 1; i < lines.length - 1; i++) {
+    if (!RULE.test(lines[i - 1]) || !RULE.test(lines[i + 1]) || RULE.test(lines[i]) || !lines[i].trim()) continue;
+    let end = i + 2;
+    while (end < lines.length && !RULE.test(lines[end])) end++;
+    const [first, ...rest] = lines[i].trim().split(/\s{2,}\/\s{2,}/);
+    const [, number, name] = first.match(/^(\d+)\s+(.+)$/) || [, '', first];
+    blocks.push({ number, name, title: rest.join(' / '), text: lines.slice(i + 2, end).join('\n').trim() });
+  }
+  return blocks;
+}
+
+function splitSections(text) {
+  const parts = [];
+  for (const line of text.split('\n')) {
+    if (HEAD.test(line)) parts.push({ head: line, lines: [] });
+    else if (parts.length) parts.at(-1).lines.push(line);
+    else if (line.trim()) parts.push({ head: '', lines: [line] });
+  }
+  return parts.map(part => ({ head: part.head, text: part.lines.join('\n').trim() }));
+}
+
+// prompts/list.txt: file name | name on the page | colour | pieces
+function parseIndex(text) {
+  return text.replace(/^\uFEFF/, '').split(/\r?\n/)
+    .filter(line => line.trim() && !line.startsWith('#'))
+    .map(line => {
+      const [file, label, colour, kind] = line.split('|').map(part => part.trim());
+      return { file, label, colour, pieces: kind === 'pieces' };
+    });
+}
+
+async function load() {
+  const get = async path => {
+    const answer = await fetch(path, { cache: 'no-cache' });
+    if (!answer.ok) throw new Error(path);
+    return answer.text();
+  };
+  let rows;
+  try { rows = parseIndex(await get('prompts/list.txt')); } catch { return askForFiles(); }
+  await Promise.all(rows.map(async row => { row.text = await get('prompts/' + encodeURIComponent(row.file)).catch(() => null); }));
+  build(rows);
+}
+
+// A page opened straight from a folder may not read its neighbours, so ask for the files instead.
+function askForFiles() {
+  const input = make('input', { type: 'file', multiple: true, accept: '.txt' });
+  input.setAttribute('aria-label', 'Prompt files');
+  input.onchange = async () => {
+    const picked = await Promise.all([...input.files].map(async file => ({ file: file.name, text: await file.text() })));
+    const index = parseIndex(picked.find(p => p.file === 'list.txt')?.text ?? '');
+    const place = file => { const n = index.findIndex(row => row.file === file); return n < 0 ? index.length : n; };
+    build(picked.filter(p => p.file !== 'list.txt')
+      .sort((a, b) => place(a.file) - place(b.file) || a.file.localeCompare(b.file))
+      .map(p => ({ ...index[place(p.file)], ...p })));
+  };
+  $('note').replaceChildren('The prompt files didn’t load. If you’re online, reload the page. If you opened it from a folder on your computer, choose all the files in the “prompts” folder:', input);
+}
+
+/* ---------- building the page ---------- */
+
+function build(rows) {
+  const failed = [];
+  for (const row of rows) {
+    const blocks = row.text ? parseFile(row.text) : [];
+    if (!blocks.length) { failed.push(row.file); continue; }
+    const list = { slug: row.file.replace(/\.txt$/i, ''), pieces: row.pieces, colour: row.colour || '#6b7684' };
+    list.label = row.label || list.slug.replace(/_/g, ' ');
+    list.progress = make('span', { className: 'progress' });
+    const grid = make('ul', { className: 'grid' });
+    list.el = make('section', { className: 'list accented' }, make('h2', {}, list.label, list.progress), grid);
+    list.el.style.setProperty('--accent', list.colour);
+    list.items = blocks.map(block => ticket(list, block));
+    grid.append(...list.items.map(item => item.el));
+    lists.push(list);
+  }
+  $('out').append(...lists.map(list => list.el));
+  for (const list of [{ slug: 'all', label: 'All lists', colour: 'var(--soft)' }, ...lists]) menuEntry(list);
+  $('problem')?.remove();
+  if (failed.length) $('out').before(make('p', { id: 'problem', className: 'note', textContent: `Couldn’t read: ${failed.join(', ')}. Check that the name in prompts/list.txt matches the file.` }));
+  $('bar').hidden = false;
+  choose();
+}
+
+function ticket(list, block) {
+  const item = { ...block, list, key: fold([block.number, block.name, block.title].join(' ')) };
+  const open = make('button', { type: 'button', className: 'open' },
+    make('span', { className: 'num', textContent: block.number }),
+    make('span', { className: 'name', textContent: block.name }),
+    make('span', { className: 'title', textContent: block.title }));
+  open.onclick = () => read(item);
+  item.el = make('li', { className: 'ticket' }, open);
+
+  const parts = list.pieces ? splitSections(block.text) : [{ head: '', text: block.text }];
+  item.entries = parts.map(part => {
+    const entry = { item, text: part.text, piece: part.head && plainCase(part.head) };
+    entry.id = [list.slug, block.number, block.name, block.title, part.head].join('|');
+    entry.label = entry.piece ? `${block.name}, ${entry.piece}` : `${block.number} ${block.name}`.trim();
+    entry.button = make('button', { type: 'button', className: list.pieces ? 'pick' : 'copy' });
+    entry.button.onclick = () => copy(entry);
+    return entry;
+  });
+  const buttons = item.entries.map(entry => entry.button);
+  if (list.pieces) {
+    item.el.classList.add('pieces');
+    item.el.append(make('div', { className: 'picks' }, ...buttons));
+  } else item.el.append(...buttons);
+  item.entries.forEach(paint);
+  return item;
+}
+
+function menuEntry(list) {
+  list.count = make('span', { className: 'count' });
+  list.link = make('a', { href: '#' + encodeURIComponent(list.slug) }, make('span', { textContent: list.label }), list.count);
+  list.link.style.setProperty('--accent', list.colour);
+  list.option = make('option', { value: list.slug });
+  $('lists').append(make('li', {}, list.link));
+  $('pick').append(list.option);
+  if (list.slug === 'all') menuEntry.all = list;
+}
+
+function paint(entry) {
+  const done = copied.has(entry.id);
+  const word = entry.piece || (done ? 'Copied' : 'Copy');
+  entry.button.classList.toggle('done', done);
+  entry.button.replaceChildren(done && !entry.piece ? `✓ ${word}` : word, make('span', { className: 'vh', textContent: ` ${entry.piece ? entry.item.name + (done ? ', copied' : ', copy') : entry.item.name}` }));
+  entry.item.el.classList.toggle('done', entry.item.entries.every(other => copied.has(other.id)));
+}
+
+/* ---------- what is on show ---------- */
+
+const inView = list => current === 'all' || current === list.slug;
+
+function choose() {
+  const wanted = decodeURIComponent(location.hash.slice(1));
+  current = lists.some(list => list.slug === wanted) ? wanted : 'all';
+  for (const list of [menuEntry.all, ...lists]) {
+    if (list.slug === current) list.link.setAttribute('aria-current', 'true');
+    else list.link.removeAttribute('aria-current');
+  }
+  $('pick').value = current;
+  refresh();
+}
+
+function refresh() {
+  const words = fold($('find').value).split(/\s+/).filter(Boolean);
+  let matches = 0, shown = 0, everywhere = 0, ticks = 0;
+  for (const list of lists) {
+    let hits = 0, visible = 0, done = 0, total = 0;
+    for (const item of list.items) {
+      const left = item.entries.filter(entry => !copied.has(entry.id)).length;
+      total += item.entries.length;
+      done += item.entries.length - left;
+      item.match = words.every(word => item.key.includes(word));
+      // The ticket copied last stays put, so nothing moves under the pointer.
+      item.el.hidden = !item.match || ($('hide').checked && !left && last?.item !== item);
+      if (item.match) hits++;
+      if (!item.el.hidden) visible++;
+    }
+    list.progress.textContent = `${done} of ${total} copied`;
+    label(list, hits);
+    list.el.hidden = !inView(list) || !visible;
+    everywhere += hits;
+    if (inView(list)) { matches += hits; shown += visible; ticks += done; }
+  }
+  label(menuEntry.all, everywhere);
+
+  $('clear').hidden = !ticks;
+  $('note').hidden = shown > 0;
+  if (!shown) {
+    const elsewhere = everywhere - matches;
+    $('note').textContent = matches ? 'Everything here is copied. Turn off “Hide copied” to see it again.'
+      : `Nothing called “${$('find').value.trim()}” here.` + (elsewhere ? ` There ${elsewhere === 1 ? 'is 1 match' : `are ${elsewhere} matches`} in other lists.` : '');
+  }
+  const next = upNext();
+  $('next').hidden = !next;
+  if (next) $('next').textContent = `Copy next: ${next.label}`;
+}
+
+function label(list, hits) {
+  list.count.textContent = hits;
+  list.link.classList.toggle('none', !hits);
+  list.option.textContent = $('find').value.trim() ? `${list.label} (${hits})` : list.label;
+}
+
+// The first unticked prompt after the one copied last, going back to the top at the end.
+function upNext() {
+  const queue = lists.filter(inView).flatMap(list => list.items).filter(item => item.match).flatMap(item => item.entries);
+  const from = queue.indexOf(last) + 1;
+  return [...queue.slice(from), ...queue.slice(0, from)].find(entry => !copied.has(entry.id));
+}
+
+/* ---------- copying ---------- */
+
+async function toClipboard(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  const box = make('textarea', { value: text });          // older browsers
+  box.style.cssText = 'position:fixed;top:0;opacity:0';
+  ($('reader').open ? $('reader') : document.body).append(box);
+  box.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch {}
+  box.remove();
+  return ok;
+}
+
+function say(message, canUndo = false) {
+  $('said').textContent = message;
+  $('undo').hidden = !canUndo;
+}
+
+function flash(el) {
+  el.classList.remove('hit');
+  void el.offsetWidth;                                    // restarts the animation
+  el.classList.add('hit');
+}
+
+async function copy(entry) {
+  if (!await toClipboard(entry.text)) {
+    say('The browser blocked the copy. Press the name to open the prompt and copy it by hand.');
+    return false;
+  }
+  copied.add(entry.id);
+  store.set('c9-copied', [...copied]);
+  last = entry;
+  paint(entry);
+  refresh();
+  flash(entry.button);
+  say(`Copied ${entry.label}`);
+  return true;
+}
+
+function read(item) {
+  const { list } = item;
+  $('reader').style.setProperty('--accent', list.colour);
+  $('r-name').textContent = item.name;
+  $('r-about').textContent = [item.title, list.label].filter(Boolean).join(', ');
+  $('r-text').replaceChildren(...splitSections(item.text).flatMap(part => {
+    const button = make('button', { type: 'button', className: 'small', textContent: 'Copy this part' });
+    const entry = list.pieces && item.entries.find(e => e.piece === plainCase(part.head));
+    button.onclick = async () => answer(button, entry ? await copy(entry) : await toClipboard(part.text));
+    return [make('h3', {}, part.head, button), make('p', { textContent: part.text })];
+  }));
+  $('r-foot').hidden = list.pieces;
+  $('r-size').textContent = `${item.text.length.toLocaleString('en')} characters`;
+  $('r-copy').onclick = async () => answer($('r-copy'), await copy(item.entries[0]));
+  $('reader').showModal();
+  $('r-text').scrollTop = 0;
+}
+
+function answer(button, ok) {
+  button.dataset.label ??= button.textContent;
+  button.textContent = ok ? 'Copied' : 'Copy was blocked';
+  clearTimeout(button.timer);
+  button.timer = setTimeout(() => { button.textContent = button.dataset.label; }, 1600);
+}
+
+/* ---------- controls ---------- */
+
+$('find').oninput = refresh;
+$('pick').onchange = () => { location.hash = encodeURIComponent($('pick').value); };
+window.onhashchange = () => { choose(); scrollTo(0, 0); };
+$('hide').checked = store.get('c9-hide', false);
+$('hide').onchange = () => { last = null; store.set('c9-hide', $('hide').checked); refresh(); };
+$('next').onclick = async () => {
+  const entry = upNext();
+  if (entry && await copy(entry)) entry.item.el.scrollIntoView({ block: 'nearest' });
+};
+$('clear').onclick = () => {
+  const entries = lists.filter(inView).flatMap(list => list.items).flatMap(item => item.entries).filter(entry => copied.has(entry.id));
+  setTicks(entries, false);
+  cleared = entries;
+  say(`Cleared ${entries.length} ${entries.length === 1 ? 'tick' : 'ticks'}.`, true);
+};
+$('undo').onclick = () => { setTicks(cleared, true); say('Ticks are back.'); };
+$('r-close').onclick = () => $('reader').close();
+$('reader').onclick = event => { if (event.target === $('reader')) $('reader').close(); };
+
+function setTicks(entries, on) {
+  for (const entry of entries) copied[on ? 'add' : 'delete'](entry.id);
+  store.set('c9-copied', [...copied]);
+  entries.forEach(paint);
+  last = null;
+  refresh();
+}
+
+load();
+</script>
+</body>
+</html>
