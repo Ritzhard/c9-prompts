@@ -1,5 +1,5 @@
 CITADEL NINE    /    TRADING CARD PROMPTS    /    NPCS 138 TO 174
-Copy from FORMAT through the final wordmark instruction for a single card. The title between bars is for navigation.
+Copy from FORMAT to the end of CARD PRINT for a single card. The title between bars is for navigation.
 Use a portrait canvas. Try 768 × 1152 for a draft or 1024 × 1440 for small print. For exact lettering, set the quoted text as a separate layer after rendering the art.
 
 
@@ -30,16 +30,17 @@ Thousands of thin vertical lines of silver foil fall through the background like
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a deep blue glow. Top right “7000”, bold white with a deep blue outline and foil glint. Beside it, a white four-point star with “2” in its deep blue center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “7000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “If TheSalaryMan is on the field,”
-“all units stay indoors and rest.”
+“all units rest.”
 Hot pink tag “WARNING” in white, followed by
 “Choose 1 opposing unit. If it attacks”
 “this turn, trash it.”
-Below the rules, a full-width translucent band of deep blue foil. Center “Pieter Vos” in large white type with a glowing deep blue outline on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / HEAD OF THE WATCH”. Footer left “C9-138” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Pieter Vos” in large bold white type. Inside the band below it, “Stay Behind Me” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / HEAD OF THE WATCH”. Footer left “C9-138” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -47,7 +48,7 @@ C9-142 C   Hildegard Brauer   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat emerald green frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a strict, patient guild leader who trusts a good system more than genius. She stands upright and holds a thick gray catalogue closed against her chest with one arm. Strict and patient, with her glasses pushed up on her forehead.
@@ -69,13 +70,13 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid emerald green corner tabs. Top left “3” in large slanted white type. Top right “3500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “The attacker must show its hand.”
-“Paperwork comes first.”
-Below the rules, a full-width solid emerald green band. Center “Hildegard Brauer” in large white type on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / GUILD LEADER”. Footer left “C9-142” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Hildegard Brauer” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / GUILD LEADER”. Footer left “C9-142” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -105,16 +106,15 @@ The background carries fine vertical pinstripes of brushed silver foil, and one 
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent emerald green corner tabs. Top left “4” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
 “Draw 1 card.”
-“He kept the letter.”
 Hot pink tag “CORRECTION” in white, followed by
 “Return 1 enemy unit to the hand.”
-“The paperwork was wrong.”
-Below the rules, a full-width translucent emerald green band. Center “Tobias Schell - Corrected With Love” in condensed white type with a thin dark outline on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / FLOOR SUPERVISOR”. Footer left “C9-144” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Tobias Schell” in large bold white type. Inside the band below it, “Corrected With Love” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / FLOOR SUPERVISOR”. Footer left “C9-144” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -144,16 +144,15 @@ Long engraved tongues of flame in red and gold foil climb through the background
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a emerald green glow. Top right “7000”, bold white with a emerald green outline and foil glint. Beside it, a white four-point star with “2” in its emerald green center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “7000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Red tag “ATTACKER” in white, followed by
 “This attack cannot be dodged.”
-“The slipper comes back, too.”
 Hot pink tag “TEA” in white, followed by
 “No unit can attack until your next turn.”
-“Sit down, both of you.”
-Below the rules, a full-width translucent band of emerald green foil. Center “Rosa Cattaneo” in large white type with a glowing emerald green outline on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / NEIGHBORHOOD NONNA”. Footer left “C9-146” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Rosa Cattaneo” in large bold white type. Inside the band below it, “The Slipper” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / NEIGHBORHOOD NONNA”. Footer left “C9-146” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -161,7 +160,7 @@ C9-149 C   Beatriz Carvalho   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat crimson red frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a loud, warm-hearted founder who runs the most splendid nightlife house in town. She stands with one hand on her hip, and the red wrap lies loosely over both elbows. A proud, welcoming smile.
@@ -183,13 +182,14 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid crimson red corner tabs. Top left “3” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
 “Both players say good night.”
 “Then draw 1 card.”
-Below the rules, a full-width solid crimson red band. Center “Beatriz Carvalho” in large white type on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / HOUSE FOUNDER”. Footer left “C9-149” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Beatriz Carvalho” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / HOUSE FOUNDER”. Footer left “C9-149” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -215,17 +215,17 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid amber gold corner tabs. Top left “3” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Cannot be chosen by your opponent.”
-“Nobody recognizes her.”
-Below the rules, a full-width solid amber gold band. Center “Esmeralda - No Audience” in large white type on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / SHOWSTOPPER”. Footer left “C9-151” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Esmeralda” in large bold white type. Inside the band below it, “No Audience” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / SHOWSTOPPER”. Footer left “C9-151” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -251,17 +251,17 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid deep blue corner tabs. Top left “2” in large slanted white type. Top right “3000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “2”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Purple tag “PASSIVE” in white, followed by
 “Every third turn, heal 1 damage.”
-“Exactly 1.”
-Below the rules, a full-width solid deep blue band. Center “Aoi - Thirty Minutes” in large white type on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / CONTRACT HOSTESS”. Footer left “C9-155” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Aoi” in large bold white type. Inside the band below it, “Thirty Minutes” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / CONTRACT HOSTESS”. Footer left “C9-155” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -287,16 +287,17 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid violet corner tabs. Top left “1” in large slanted white type. Top right “2000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “1”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “2000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
-“Drop the act. Draw 1 card.”
-Below the rules, a full-width solid violet band. Center “Celine - Out of Character” in condensed white type on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / SERIAL ROLEPLAYER”. Footer left “C9-157” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+“Draw 1 card.”
+Four fifths down the card, a full-width translucent steel gray band. Center “Celine” in large bold white type. Inside the band below it, “Out of Character” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / SERIAL ROLEPLAYER”. Footer left “C9-157” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -326,16 +327,17 @@ Hundreds of tiny red, orange and gold foil sparks rise through the whole backgro
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a crimson red glow. Top right “6500”, bold white with a crimson red outline and foil glint. Beside it, a white four-point star with “2” in its crimson red center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “6500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Blue tag “ACTIVE” in white, followed by
 “End the battle. Both units”
 “return to the hand.”
 Hot pink tag “SUTURE” in white, followed by
 “Put 1 unit card from your trash”
 “into your hand.”
-Below the rules, a full-width translucent band of crimson red foil. Center “Elaine Bauer” in large white type with a glowing crimson red outline on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ARENA MEDIC”. Footer left “C9-158” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Elaine Bauer” in large bold white type. Inside the band below it, “Visiting Hours Over” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ARENA MEDIC”. Footer left “C9-158” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -365,16 +367,17 @@ Engraved cloud scrolls of gold foil curl in from the edges of the background, wi
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent crimson red corner tabs. Top left “5” in large slanted white type. Top right “5500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “All of your units get Power +1000”
 “until end of turn.”
 Hot pink tag “SUTURE” in white, followed by
 “Put 1 unit card from your trash”
 “into your hand.”
-Below the rules, a full-width translucent crimson red band. Center “Elaine Bauer - Red Thread” in condensed white type with a thin dark outline on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ARENA MEDIC”. Footer left “C9-158” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Elaine Bauer” in large bold white type. Inside the band below it, “Red Thread” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ARENA MEDIC”. Footer left “C9-158” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -404,15 +407,16 @@ Engraved cloud scrolls of gold foil curl in from the edges of the background, wi
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent deep blue corner tabs. Top left “4” in large slanted white type. Top right “5000” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Blue tag “ACTIVE” in white, followed by
 “Choose 1 unit.”
 “It rests until your next turn.”
 Hot pink tag “PULSE” in white, followed by
 “All units skip their next attack.”
-Below the rules, a full-width translucent deep blue band. Center “Evie Clarke - Incense on the Water” in condensed white type with a thin dark outline on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / CLINIC NURSE”. Footer left “C9-159” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Evie Clarke” in large bold white type. Inside the band below it, “Incense on the Water” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / CLINIC NURSE”. Footer left “C9-159” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -420,7 +424,7 @@ C9-159 C   Evie Clarke   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat deep blue frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a soft-spoken night nurse who tries very hard to be overlooked. She stands with a folded blanket over one arm and her other hand on the door frame. Gentle, tired eyes above the mask.
@@ -442,13 +446,14 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid deep blue corner tabs. Top left “2” in large slanted white type. Top right “3000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “2”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Cannot be chosen while you control”
 “another unit.”
-Below the rules, a full-width solid deep blue band. Center “Evie Clarke” in large white type on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / CLINIC NURSE”. Footer left “C9-159” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Evie Clarke” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / CLINIC NURSE”. Footer left “C9-159” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -478,15 +483,16 @@ Engraved cloud scrolls of gold foil curl in from the edges of the background, wi
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent amber gold corner tabs. Top left “5” in large slanted white type. Top right “5500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Red tag “ATTACKER” in white, followed by
 “Units with Power 4000 or less”
 “cannot block this unit.”
 Hot pink tag “TUNING” in white, followed by
 “1 of your units gets Power +1500.”
-Below the rules, a full-width translucent amber gold band. Center “Iris Volkov - Dragon Claw” in condensed white type with a thin dark outline on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / MOVEMENT TECHIE”. Footer left “C9-160” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Iris Volkov” in large bold white type. Inside the band below it, “Dragon Claw” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / MOVEMENT TECHIE”. Footer left “C9-160” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -494,7 +500,7 @@ C9-160 C   Iris Volkov   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat amber gold frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a blunt, overworked mechanic who trusts machines more than people. She stands with a thick coil of steel cable over one shoulder and one fist on her tool belt. Tired, irritated red eyes.
@@ -516,13 +522,14 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid amber gold corner tabs. Top left “3” in large slanted white type. Top right “3500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “If your opponent has lost an item card,”
 “deal 1 damage.”
-Below the rules, a full-width solid amber gold band. Center “Iris Volkov” in large white type on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / MOVEMENT TECHIE”. Footer left “C9-160” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Iris Volkov” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / MOVEMENT TECHIE”. Footer left “C9-160” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -552,16 +559,16 @@ The background is covered with a fine pattern of cut diamonds, and small white a
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a amber gold glow. Top right “7000”, bold white with a amber gold outline and foil glint. Beside it, a white four-point star with “2” in its amber gold center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “7000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Takes no damage while you hold”
 “5 cards or more.”
 Hot pink tag “UMBRA” in white, followed by
 “Look at the top card of any deck.”
-“The cat judges it.”
-Below the rules, a full-width translucent band of amber gold foil. Center “Kira Vasquez” in large white type with a glowing amber gold outline on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Kira Vasquez” in large bold white type. Inside the band below it, “One More Chapter” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -591,16 +598,16 @@ The background carries fine vertical pinstripes of brushed silver foil, and one 
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent amber gold corner tabs. Top left “5” in large slanted white type. Top right “6000” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “6000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Blue tag “ACTIVE” in white, followed by
 “Take 1 card from your trash”
 “into your hand.”
 Hot pink tag “UMBRA” in white, followed by
 “Look at the top card of any deck.”
-“The cat judges it.”
-Below the rules, a full-width translucent amber gold band. Center “Kira Vasquez - The Cape at Dusk” in condensed white type with a thin dark outline on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Kira Vasquez” in large bold white type. Inside the band below it, “The Cape at Dusk” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -626,16 +633,17 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid amber gold corner tabs. Top left “4” in large slanted white type. Top right “5000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
 “Draw 1 card.”
-Below the rules, a full-width solid amber gold band. Center “Kira Vasquez - Snow Day” in large white type on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Kira Vasquez” in large bold white type. Inside the band below it, “Snow Day” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / BOOKSTORE OWNER”. Footer left “C9-161” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -661,16 +669,17 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid emerald green corner tabs. Top left “4” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
-“Draw 2 cards. Tell no one.”
-Below the rules, a full-width solid emerald green band. Center “Lara Opus - Real Sunlight” in condensed white type on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / TUNNEL COURIER”. Footer left “C9-162” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+“Draw 2 cards.”
+Four fifths down the card, a full-width translucent steel gray band. Center “Lara Opus” in large bold white type. Inside the band below it, “Real Sunlight” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / TUNNEL COURIER”. Footer left “C9-162” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -678,7 +687,7 @@ C9-162 C   Lara Opus   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat emerald green frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a wary tunnel courier with a dry sense of humor and a well-hidden smile. She leans against a wall with one boot propped behind her and a wrapped brown parcel under one arm. A wary side glance above the respirator.
@@ -700,12 +709,13 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid emerald green corner tabs. Top left “3” in large slanted white type. Top right “3500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “Draw 2 cards. Discard 1 card.”
-Below the rules, a full-width solid emerald green band. Center “Lara Opus” in large white type on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / TUNNEL COURIER”. Footer left “C9-162” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Lara Opus” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / TUNNEL COURIER”. Footer left “C9-162” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -735,15 +745,16 @@ Wide, soft bands of green, violet and pink holographic light drift through the b
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a emerald green glow. Top right “6500”, bold white with a emerald green outline and foil glint. Beside it, a white four-point star with “2” in its emerald green center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “6500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Blue tag “ACTIVE” in white, followed by
 “Draw 3 cards.”
 “Give 1 of them to your opponent.”
 Hot pink tag “NEUTRAL” in white, followed by
 “No unit can attack until your next turn.”
-Below the rules, a full-width translucent band of emerald green foil. Center “Lucía Moreno” in large white type with a glowing emerald green outline on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / BARTENDER”. Footer left “C9-163” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Lucía Moreno” in large bold white type. Inside the band below it, “House Style” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / BARTENDER”. Footer left “C9-163” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -773,15 +784,16 @@ Small stars and thin crescent moons of soft silver foil are scattered over the b
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent emerald green corner tabs. Top left “5” in large slanted white type. Top right “5500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Your other units”
 “cannot be attacked.”
 Hot pink tag “NEUTRAL” in white, followed by
 “No unit can attack until your next turn.”
-Below the rules, a full-width translucent emerald green band. Center “Lucía Moreno - Midnight Cocoa Toss” in condensed white type with a thin dark outline on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / BARTENDER”. Footer left “C9-163” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Lucía Moreno” in large bold white type. Inside the band below it, “Midnight Cocoa Toss” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / BARTENDER”. Footer left “C9-163” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -811,16 +823,16 @@ Long, slanted speed lines of silver foil shoot across the background in one dire
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “3”, large, slanted, white with a deep blue glow. Top right “4000”, bold white with a deep blue outline and foil glint. Beside it, a white four-point star with “1” in its deep blue center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Cancel 1 attack.”
-“Please take a number.”
 Hot pink tag “TICKET” in white, followed by
 “Your opponent cannot use abilities”
 “until your next turn.”
-Below the rules, a full-width translucent band of deep blue foil. Center “Marie” in large white type with a glowing deep blue outline on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / HELP DESK CLERK”. Footer left “C9-164” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Marie” in large bold white type. Inside the band below it, “Office Chair Drift” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / HELP DESK CLERK”. Footer left “C9-164” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -850,16 +862,16 @@ Engraved cloud scrolls of gold foil curl in from the edges of the background, wi
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent deep blue corner tabs. Top left “2” in large slanted white type. Top right “3000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “2”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Blue tag “ACTIVE” in white, followed by
 “Choose 1 unit. It may attack.”
-“Approved.”
 Hot pink tag “TICKET” in white, followed by
 “Your opponent cannot use abilities”
 “until your next turn.”
-Below the rules, a full-width translucent deep blue band. Center “Marie - Stamp of Approval” in condensed white type with a thin dark outline on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / HELP DESK CLERK”. Footer left “C9-164” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Marie” in large bold white type. Inside the band below it, “Stamp of Approval” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / HELP DESK CLERK”. Footer left “C9-164” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -889,15 +901,15 @@ Curling lines of silver and violet foil drift through the whole background like 
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Top left “6”, large, slanted, white with a violet glow. Top right “6500”, bold white with a violet outline and foil glint. Beside it, a white four-point star with “2” in its violet center.
-Lower third, bold left-aligned rules. White with a soft dark shadow directly over the art.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “6500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “The first attack each turn misses.”
-“She was only stretching.”
 Hot pink tag “OMEN” in white, followed by
 “Look at the top 2 cards of any deck.”
-Below the rules, a full-width translucent band of violet foil. Center “Moira Voss” in large white type with a glowing violet outline on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “UR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent band of steel gray foil. Center “Moira Voss” in large bold white type. Inside the band below it, “Did Not Spill” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “UR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -927,15 +939,16 @@ A bright net of light lies over the background like sunlight on the floor of a p
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent violet corner tabs. Top left “5” in large slanted white type. Top right “5500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Purple tag “PASSIVE” in white, followed by
 “If all of your units rest,”
 “draw 1 card.”
 Hot pink tag “OMEN” in white, followed by
 “Look at the top 2 cards of any deck.”
-Below the rules, a full-width translucent violet band. Center “Moira Voss - Captain of Nothing” in condensed white type with a thin dark outline on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Moira Voss” in large bold white type. Inside the band below it, “Captain of Nothing” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -961,17 +974,18 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid violet corner tabs. Top left “4” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
 “Shuffle 3 cards from your trash”
 “into your deck.”
-Below the rules, a full-width solid violet band. Center “Moira Voss - Free Sofa” in large white type on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Moira Voss” in large bold white type. Inside the band below it, “Free Sofa” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / PROFESSIONAL LOAFER”. Footer left “C9-165” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1001,15 +1015,16 @@ The background sparkles like cut crystal, with many small facets that throw whit
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent violet corner tabs. Top left “4” in large slanted white type. Top right “5000” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5000”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “Choose 1 card from your deck”
 “and put it on top.”
 Hot pink tag “TAILWIND” in white, followed by
 “This unit can attack twice.”
-Below the rules, a full-width translucent violet band. Center “Nyxie Bolrav - Out by the Wind” in condensed white type with a thin dark outline on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ROOFTOP COURIER”. Footer left “C9-166” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Nyxie Bolrav” in large bold white type. Inside the band below it, “Out by the Wind” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ROOFTOP COURIER”. Footer left “C9-166” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1017,7 +1032,7 @@ C9-166 C   Nyxie Bolrav   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat violet frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a playful rooftop courier who is always one step ahead of everyone. She sits on a railing with one foot hooked behind a bar and raises two fingers to her brow in a lazy salute. A quick, playful grin.
@@ -1039,13 +1054,14 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid violet corner tabs. Top left “2” in large slanted white type. Top right “3000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “2”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Red tag “ATTACKER” in white, followed by
 “Cannot be blocked by units”
 “with Power 6000 or more.”
-Below the rules, a full-width solid violet band. Center “Nyxie Bolrav” in large white type on one line. At right, a violet wind emblem with three curling gusts overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ROOFTOP COURIER”. Footer left “C9-166” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Nyxie Bolrav” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ROOFTOP COURIER”. Footer left “C9-166” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1075,15 +1091,15 @@ The background carries fine vertical pinstripes of brushed silver foil, and one 
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent deep blue corner tabs. Top left “5” in large slanted white type. Top right “5500” in bold white beside a black four-point star with a small white “2” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “5”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “5500”, same style, two thirds as tall. Below it, a white four-point star with “2” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Red tag “ATTACKER” in white, followed by
 “Rest 1 item card.”
-“It knows what it did.”
 Hot pink tag “RULING” in white, followed by
 “End the battle. Nobody wins.”
-Below the rules, a full-width translucent deep blue band. Center “Robin Olsen - Red Card, Printer” in condensed white type with a thin dark outline on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ARENA REFEREE”. Footer left “C9-167” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Robin Olsen” in large bold white type. Inside the band below it, “Red Card, Printer” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ARENA REFEREE”. Footer left “C9-167” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1091,7 +1107,7 @@ C9-167 C   Robin Olsen   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat deep blue frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a cool arena referee with the final word and a weakness for good food. She stands with her arms folded and a silver whistle between two fingers. A cool, composed look and one raised brow.
@@ -1113,13 +1129,14 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid deep blue corner tabs. Top left “3” in large slanted white type. Top right “3500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “The Power of all units becomes 5000”
 “until end of turn.”
-Below the rules, a full-width solid deep blue band. Center “Robin Olsen” in large white type on one line. At right, a curling wave emblem in glowing blue overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / ARENA REFEREE”. Footer left “C9-167” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Robin Olsen” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / ARENA REFEREE”. Footer left “C9-167” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1149,15 +1166,16 @@ Small stars and thin crescent moons of soft silver foil are scattered over the b
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent crimson red corner tabs. Top left “6” in large slanted white type. Top right “8000” in bold white beside a black four-point star with a small white “3” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “6”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “8000”, same style, two thirds as tall. Below it, a white four-point star with “3” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “When a unit attacks her,”
 “its owner discards 1 card.”
 Hot pink tag “SECRETS” in white, followed by
 “Your opponent shows you 1 card.”
-Below the rules, a full-width translucent crimson red band. Center “Valeria Nocturne - Encore in Slippers” in condensed white type with a thin dark outline on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / STAGE HOSTESS”. Footer left “C9-168” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Valeria Nocturne” in large bold white type. Inside the band below it, “Encore in Slippers” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / STAGE HOSTESS”. Footer left “C9-168” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1165,7 +1183,7 @@ C9-168 C   Valeria Nocturne   /   Database outfit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat crimson red frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Common card with a broad, flat steel gray frame. Confine the candid portrait to a thin white-bordered window in the upper two thirds. Gaze off-camera. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a charming stage hostess who keeps the secrets of a whole street. She stands with one hand on a heavy red curtain and a single rose in the other. A soft, practiced smile.
@@ -1187,13 +1205,13 @@ Plain matte stock. Flat printed colors throughout.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid crimson red corner tabs. Top left “4” in large slanted white type. Top right “6000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a plain white panel below the portrait.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “4”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “6000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. Black in a plain white panel between the portrait and the name band. Each tag on its own line above its text, the last line just above the name band.
 Orange tag “ENTRY” in white, followed by
 “Draw 1 card.”
-“Whisper it to nobody.”
-Below the rules, a full-width solid crimson red band. Center “Valeria Nocturne” in large white type on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / STAGE HOSTESS”. Footer left “C9-168” with boxed “C” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width solid steel gray band. Center “Valeria Nocturne” in large bold white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / STAGE HOSTESS”. Footer left “C9-168” with boxed “C” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1219,17 +1237,18 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid amber gold corner tabs. Top left “3” in large slanted white type. Top right “4500” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4500”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Purple tag “PASSIVE” in white, followed by
 “For each item card in your trash,”
 “Power +500.”
-Below the rules, a full-width solid amber gold band. Center “Milia Renne - Barrel Raft” in condensed white type on one line. At right, a lightning bolt emblem in glowing yellow and gold overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / SALVAGE OPERATOR”. Footer left “C9-170” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Milia Renne” in large bold white type. Inside the band below it, “Barrel Raft” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / SALVAGE OPERATOR”. Footer left “C9-170” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1259,15 +1278,16 @@ Engraved cloud scrolls of gold foil curl in from the edges of the background, wi
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Translucent emerald green corner tabs. Top left “2” in large slanted white type. Top right “3000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. White over a soft dark gradient.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “2”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “3000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Green tag “DEFENDER” in white, followed by
 “Your item cards cannot be destroyed.”
 Hot pink tag “QUEUE” in white, followed by
 “Your opponent plays only 1 card”
 “on their next turn.”
-Below the rules, a full-width translucent emerald green band. Center “Leah - The Tally” in large white type with a thin dark outline on one line. At right, a diamond-shaped leaf emblem in glowing green overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / WORKSHOP ASSISTANT”. Footer left “C9-171” with boxed “SR” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Leah” in large bold white type. Inside the band below it, “The Tally” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / WORKSHOP ASSISTANT”. Footer left “C9-171” with boxed “SR” in white. Footer right, “CITADEL NINE” in small plain white capitals.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1293,14 +1313,14 @@ COMPOSITION
 Show the main subject once. Anchor the face in the upper half. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
-Light rainbow gloss on the tabs, numerals and name only.
+Light rainbow gloss on the numerals and name only.
 
 CARD PRINT
 Print only the quoted text, without quotation marks. Preserve case, punctuation and line breaks.
-Solid crimson red corner tabs. Top left “3” in large slanted white type. Top right “4000” in bold white beside a black four-point star with a small white “1” inside.
-Lower third, bold left-aligned rules. Black in a translucent white panel.
+Fixed layout with equal side margins. Keep these positions and sizes exactly.
+Top left “3”, large, slanted, white with a thick steel gray outline, one eighth of the card height. Top right “4000”, same style, two thirds as tall. Below it, a white four-point star with “1” in its steel gray center.
+Lower third, bold left-aligned rules in one size. White with a soft dark shadow directly over the art. Each tag on its own line above its text, the last line just above the name band.
 Dark gray tag “EXIT” in white, followed by
 “If Rosa is on the field, heal 2 damage.”
-“Somebody else does the dishes.”
-Below the rules, a full-width solid crimson red band. Center “Maribel Santos - Guest for Once” in condensed white type on one line. At right, a flame emblem in glowing red and orange overlaps the band’s upper edge.
-Slim dark strip, small white capitals. Left “UNIT”, center “NPC / FOOD STALL VENDOR”. Footer left “C9-173” with boxed “R” in white. Footer right, small white “CITADEL NINE” wordmark.
+Four fifths down the card, a full-width translucent steel gray band. Center “Maribel Santos” in large bold white type. Inside the band below it, “Guest for Once” in small white type. At right, a simple solid house icon in shining steel gray, three times as tall as the band, overlaps its upper edge.
+Slim dark strip below it, small white capitals. Left “UNIT”, right “NPC / FOOD STALL VENDOR”. Footer left “C9-173” with boxed “R” in white. Footer right, “CITADEL NINE” in small plain white capitals.

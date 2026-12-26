@@ -20,7 +20,6 @@ C9_World_Anvil_Headers_16x9.txt | World Anvil headers | #d9772b
 C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
 
 [TCG]
-L = Leader | #c8372d
 SPR = Signature | #d4488e
 UR = Database outfit, foil | #d98a1f
 SR = Event outfit | #8a5cc7

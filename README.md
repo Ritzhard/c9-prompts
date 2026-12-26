@@ -7,12 +7,12 @@ A page for copying Citadel Nine image prompts into an image generator with one c
 | Section | Lists | Prompts |
 |---|---|---|
 | **C9** | Player cards, NPC portraits, World Anvil headers, event cards, event group pictures | 841 |
-| **TCG** | The key set: players and NPCs as trading cards, six rarities (L, SPR, UR, SR, R, C) | 200 |
+| **TCG** | The key set: players and NPCs as trading cards, five rarities (SPR, UR, SR, R, C) | 200 |
 
 ## Using the page
 
 - Press **Copy**, then paste into the other site. You get the whole prompt.
-- Each person has one card. If there are several versions, such as the five events or the six rarities, every version has its own Copy button.
+- Each person has one card. If there are several versions, such as the five events or the five rarities, every version has its own Copy button.
 - The buttons under the search box show only one version, for example all SPR cards.
 - **Copy next** copies the next prompt you haven't used yet, so you can work through a list without searching.
 - Press a name or title to read the prompt first.
