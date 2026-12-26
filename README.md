@@ -7,7 +7,7 @@ A page for copying Citadel Nine image prompts into an image generator with one c
 | Section | Lists | Prompts |
 |---|---|---|
 | **C9** | Player cards, NPC portraits, World Anvil headers, event cards, event group pictures | 841 |
-| **TCG** | The key set: players and NPCs as trading cards, five rarities (SPR, UR, SR, R, C) | 200 |
+| **TCG** | The key set: players and NPCs as trading cards, five rarities (SPR, UR, SR, R, C), plus 12 special SPR | 212 |
 
 ## Using the page
 

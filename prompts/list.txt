@@ -29,3 +29,4 @@ TCG_1_Players_001-029.txt | Players | #2f8f5b
 TCG_2_Players_030-058.txt | Players | #2f8f5b
 TCG_3_NPCs_101-137.txt | NPCs | #5b8fb0
 TCG_4_NPCs_138-174.txt | NPCs | #5b8fb0
+TCG_5_Special_SPR_201-212.txt | Special SPR | #c2942f

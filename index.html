@@ -403,11 +403,14 @@ function address(section, list, version) {
 
 const listsOn = ({ section, list }) => list ? [list] : section.lists;
 
-// Versions can be picked when every list on show has the same ones.
+// Versions can be picked when every list on show has the same ones. Those without a prompt here are left out.
 function versionsOn(where) {
   const [first, ...others] = listsOn(where).map(list => list.versions);
   const names = versions => versions.map(version => version.code).join();
-  return first.length > 1 && others.every(versions => names(versions) === names(first)) ? first : [];
+  if (others.some(versions => names(versions) !== names(first))) return [];
+  const here = new Set(entriesOf(listsOn(where)).map(entry => entry.version?.code));
+  const used = first.filter(version => here.has(version.code));
+  return used.length > 1 ? used : [];
 }
 
 function choose() {
