@@ -1,6 +1,6 @@
-CITADEL NINE    /    TRADING CARD PROMPTS    /    SPECIAL SPR 201 TO 212
-Copy from FORMAT to the end of CARD PRINT for a single card. The title between bars is for navigation.
-Use a portrait canvas. Try 768 × 1152 for a draft or 1024 × 1440 for small print. For exact lettering, set the quoted text as a separate layer after rendering the art.
+CITADEL NINE    /    SPR    /    HIDDEN FORMS
+Copy one prompt from FORMAT through the final line of CARD PRINT. Use a portrait canvas at 1024 × 1440.
+The quoted strings are the exact print copy. For precise lettering, typeset them over the finished artwork.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -8,19 +8,19 @@ C9-201 SPR   Valeria Nocturne   /   One Word
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a gentle stage singer whose spoken word nothing can disobey. Low frontal view from the foot of wide stone steps. She stands at the top with her back to an entire army, one arm out to the side, palm turned down, as if calming a room. Behind her, thousands of steel giants fill the avenue to the horizon, and her word runs through their ranks like a wave. On one side, row after row already kneels with eyes of warm gold. On the other, the last rows still stand with burning red ones. A small, warm smile below lowered lids.
+One adult woman, a gentle stage singer whose spoken word nothing can disobey. Low frontal view from the foot of wide stone steps. At the top she steps through the slit in her skirt, back to an army of machines, one arm out to the side, palm turned down, as if calming a room. Behind her, thousands of pilotless steel giants fill the avenue to the horizon, and her word runs through their ranks like a wave. On one side, row after row already kneels with eyes of warm gold. On the other, the last rows still stand with burning red ones. A small, warm smile below lowered lids.
 
 APPEARANCE
 An adult woman with a soft, well-kept figure, rounded shoulders held square and fair skin. Pink hair in loose layered waves just past the shoulders, with long bangs swept across the forehead. Warm amber eyes with a thin ring of gold light around each iris, behind thin dark-rimmed glasses. Soft brows, a small nose and full lips with a light gloss.
 
 OUTFIT
-A formal ivory wool uniform, cut as a long coat closed to the ankle, with a full shoulder cape lined in wine red. Curved off-center front, four small black buttons, stiff high collar, black cuffs, narrow wine red piping. Black belt with a square silver buckle, black gloves, tall black boots. A round silver clasp at the throat with a rim of ten small segments. The one at the top is wine red, the other nine are bare silver. A black bunny-ear headband hangs from one finger behind her shoulder.
+Ivory military corset with a plunging sweetheart neckline, opera gloves and a high-slit overskirt cut from the original long coat. A wine-lined command cape sweeps off one shoulder. Four black buttons follow the curved front seam. A black bunny-ear headband hangs behind her shoulder from her free hand. A round silver clasp at the throat with a rim of ten small segments. The one at the top is wine red, the other nine are bare silver.
 
 SETTING AND LIGHT
-A grand avenue at night in light rain. Gold light spreads from the kneeling ranks over the wet stone and rims her cape, and the red light fades at the far edge. Her ivory coat is the palest thing in the picture.
+A grand avenue at night in light rain. Gold light spreads from the kneeling ranks over the wet stone and rims her cape, and the red light fades at the far edge. Her ivory corset is the palest thing in the picture.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
@@ -46,22 +46,22 @@ C9-202 SPR   Evie Clarke   /   The Long Dream
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a soft-spoken night nurse who is afraid of how deeply she can make others dream. View from the front, slightly from below. A colossal knight in black armor has sunk to his knees beside her, and she lays the bare fingertips of one hand on his helmet, as gently as on a fever. The helmet alone is taller than she is. Under her fingers, a river of pale blue light pours out of the visor and opens above them into a whole remembered summer, a village, a lake with a sailing boat, kites and a swing, soft and see-through. Her dark eyes above the mask are full of pity.
+One adult woman, a soft-spoken night nurse who is afraid of how deeply she can make others dream. View from the front, slightly from below. A colossal suit of empty black armor kneels with its forehead bowed to the ground. She sits sideways on its broad cheek guard and rests her bare right fingertips against its brow. Under her fingers, a river of pale blue light pours out of the visor and opens above them into a whole remembered summer, a village, a lake with a sailing boat, kites and a swing, soft and see-through. She turns her dark eyes toward the viewer above her mask, tenderness in the slight tilt of her head.
 
 APPEARANCE
 An adult woman of average height with a soft build and fair skin. Long black hair in a loose braid over her left shoulder, with straight bangs to the brows. Dark, tired eyes behind thin silver glasses and soft straight brows. A plain ivory face mask covers the nose, mouth and chin.
 
 OUTFIT
-A formal ivory wool uniform, cut as a long coat closed to the ankle, with a short shoulder cape lined in pale blue. Curved off-center front, four small black buttons, stiff high collar, black cuffs, narrow pale blue piping. Black belt with a square silver buckle, tall black boots, a black glove on the left hand only. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, two are pale blue and eight are bare silver.
+A pearl satin slip cut on the bias, with pale blue lace over the bust and a high side slit. A cropped ivory nurse’s cape clasps above her bare shoulders. Black glove on the left hand only, bare right fingertips and an ivory face mask. Black thigh boots. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, two are pale blue and eight are bare silver.
 
 SETTING AND LIGHT
-An empty battlefield at midnight under low clouds. The dream above is the only light and falls soft and blue on the ivory coat, the black armor and the wet grass. Thin mist covers the ground.
+An empty battlefield at midnight under low clouds. The dream above is the only light and falls soft and blue on the pale cape, the black armor and the wet grass. Thin mist covers the ground.
 
 COMPOSITION
-Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. Keep supporting figures secondary. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
+Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
 
 FINISH
 Behind her stands a thin engraved ring of ten equal segments, almost as wide as the card. Clockwise from the top, two of them shine in pale blue foil and the other eight in plain silver foil. Add a fine holographic glint to the title and numerals. Keep skin tones natural and leave the face and rules free of glare.
@@ -84,16 +84,16 @@ C9-203 SPR   Elaine Bauer   /   One Red Line
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a calm arena doctor who can undo any wound and open wounds that were never there. Low three-quarter view from the arena floor. She has already turned to leave and pulls a black glove back onto her right hand, finger by finger. One thin red line still glows in the air where her bare fingertip has just drawn it. High behind her, the black storm sky has opened along exactly the same line, clean as a surgical cut, and pure white morning light pours through. The wind carries the long coat and the tied hair to one side. Level, tired red eyes toward the viewer over the rims of her glasses.
+One adult woman, a calm arena doctor who can undo any wound and open wounds that were never there. Low three-quarter view from the arena floor. She looks back over a bare shoulder, pulling on a black glove as the fur collar slips down her arms. One thin red line still glows in the air where her bare fingertip has just drawn it. High behind her, the black storm sky has opened along exactly the same line, clean as a surgical cut, and pure white morning light pours through. The wind carries the long coat and the tied hair to one side. Level, tired red eyes toward the viewer over the rims of her glasses.
 
 APPEARANCE
 A tall, athletic adult woman with broad, level shoulders and pale skin. Long blonde hair tied back low, the wavy tail down to the middle of her back, with heavy front strands across one side of the face. Tired red eyes with faint shadows, behind thin gold glasses. Straight brows, pale lips and small stud earrings.
 
 OUTFIT
-A formal ivory wool uniform, cut as a fitted coat to mid-calf that swings open below the belt over a red lining. Thick white fur collar, curved off-center front, four small black buttons, black cuffs, narrow red piping. Black belt with a square silver buckle, slim black trousers, tall black boots, black gloves. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, three are red and seven are bare silver.
+A fitted ivory coat with a white fur collar, belted behind the back so the red lining frames a black silk balconette and high-cut red briefs. Long black gloves and tall boots. A thin red seam follows her waist into the windblown tails. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, three are red and seven are bare silver.
 
 SETTING AND LIGHT
 The empty floor of a huge open arena at night, dark tiers all around. White light from the open sky rims the fur collar, the hair and the coat. The red line puts one thin reflection into her glasses.
@@ -122,7 +122,7 @@ C9-204 SPR   Iris Volkov   /   Nothing Moves
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
 One adult woman, a grumpy workshop boss who can lock a piece of the world in place. Low angle, close to the wet asphalt. She leans back against a perfect, glass-clear cube as tall as a house, as if it were a garage wall, one boot propped up behind her. Locked inside hangs a whole explosion, stopped in the middle of its blast, with orange fire, torn steel plates, bolts and half a crane. A huge wrench with a red grip rests across her bare shoulder, and the back of her other hand wipes a smear of grease along her cheek. Irritated red eyes slide down to the viewer.
@@ -131,10 +131,10 @@ APPEARANCE
 An athletic, heavily muscular adult woman with defined shoulders and arms and fair skin. Short dark blue hair cut unevenly around the jaw, with choppy bangs, soaked at the ends. Tired, irritated red eyes under straight dark brows, a short nose and a firm jaw.
 
 OUTFIT
-A formal ivory wool uniform, cut down to a short sleeveless jacket over a fitted black underlayer that covers the waist. Curved off-center front, three small black buttons, stiff high collar, narrow orange piping. Black belt with a square silver buckle, black trousers with padded gray thigh panels, tall black boots, black harness straps around both arms and black work gloves. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, four are orange and six are bare silver.
+An ivory sleeveless officer’s jacket unfastened over a low black sports bra. Short belted work shorts, orange piping and one gray thigh panel. Leave her muscular shoulders, cut abdomen and the sweep of her back exposed. Upper-arm straps, black gloves and heavy boots. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, four are orange and six are bare silver.
 
 SETTING AND LIGHT
-An empty harbor yard at night in heavy rain. The stopped fire throws steady orange light through the cube onto her arms, the wrench and the wet ground. Outside the rain keeps falling, inside every drop hangs still.
+An empty harbor yard at night in heavy rain. The stopped fire throws steady orange light through the cube onto her arms, the wrench and the wet ground. Rain falls outside the cube. Within it every drop hangs still.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
@@ -160,16 +160,16 @@ C9-205 SPR   Robin Olsen   /   My Rules
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, an exact arena referee whose rule binds everything inside her circle. Low angle from the edge of a huge ring of blue light on the arena floor. She stands on its exact center with her heels together, one arm straight up with one finger pointing at the sky, a silver whistle between her teeth. The rule is simple, no weapons. Every sword, axe, spear and cannon inside the ring has left the ground and hangs high above her in one perfect grid, hundreds of them, all upright, all parallel, sorted by length. Two broad coat tails still swing from her last step. Cool blue eyes over the rims of her tinted glasses, one brow raised.
+One adult woman, an exact arena referee whose rule binds everything inside her circle. Low angle from the edge of a huge ring of blue light on the arena floor. She stands on its exact center with one boot planted forward and a hip tipped to the side, one arm straight up with one finger pointing at the sky, a silver whistle between her teeth. Her ruling has disarmed the entire arena. Every sword, axe, spear and cannon inside the ring has left the ground and hangs high above her in one perfect grid, hundreds of them, all upright, all parallel, sorted by length. Two broad coat tails still swing from her last step. Cool blue eyes over the rims of her tinted glasses, one brow raised.
 
 APPEARANCE
 A slim adult woman with fair skin, long legs and a very straight posture. Short, neat silver-gray hair to the jaw, with side-swept bangs and a bright blue tint in the inner layer. Sharp blue eyes, fine gray brows and a clean jawline. A small blue stud and a slim blue drop earring.
 
 OUTFIT
-A formal ivory wool uniform, cut as a fitted tailcoat with two broad tails to the knee, lined in cobalt blue. Curved off-center front, four small black buttons, stiff high collar, black cuffs, narrow cobalt piping. Black belt with a square silver buckle, short black pleated skirt over slim black trousers, black gloves, tall black boots. Round blue-tinted glasses with thin gold frames. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, five are cobalt blue and five are bare silver.
+An ivory tuxedo bodysuit with a plunging cobalt lapel and two broad blue-lined tails. A tiny black pleated overskirt opens at the hip above a garter strap. White boots, black gloves, blue-tinted round glasses and the silver whistle. Four black buttons curve toward the waist. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, five are cobalt blue and five are bare silver.
 
 SETTING AND LIGHT
 The floor of a gigantic open arena at night, with black, empty stands. The blue ring lights her from below and edges the coat tails. White floodlight falls straight from above and flashes along every blade.
@@ -198,16 +198,16 @@ C9-206 SPR   Lucía Moreno   /   We Are Closed
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, an amused bartender in whose bar every power goes out when she says so. View from the front at counter height. She sits sideways on top of a long dark bar with her legs crossed, one gloved hand on the wood behind her, and taps a small domed brass bell with one finger of the other. A pale ring of sound runs out from the bell, and everything it passes loses its power. A dragon of fire that came through the broken window has turned into harmless gray smoke, its open jaws still around her. Glowing swords go dull in the air. A small, polite smile that stops well short of her red eyes.
+One adult woman, an amused bartender in whose bar every power goes out when she says so. View from the front at counter height. She sits sideways on top of a long dark bar with her legs crossed, one gloved hand on the wood behind her, and taps a small domed brass bell with one finger of the other. A pale ring of sound runs out from the bell, and everything it passes loses its power. A dragon of fire that came through the broken window has turned into harmless gray smoke, its open jaws still around her. Glowing swords go dull in the air. She tips her chin toward the viewer with the half-smile of a bartender who has heard that line before.
 
 APPEARANCE
 An adult woman of average height with a slim build, straight shoulders and warm tanned skin. Silver-white hair worn down to the waist, faintly waved, with straight bangs and long loose strands with a thin red streak in each. Striking red eyes with dark lashes, fine pale brows, soft lips and one slim blue drop earring.
 
 OUTFIT
-A formal ivory wool uniform, cut as a fitted waistcoat with a pointed front and two long tails to the calf, lined in bottle green. Curved off-center front, four small black buttons, stiff high collar, plain black sleeves, narrow bottle green piping. Black belt with a square silver buckle, slim black trousers, black gloves, tall black boots. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, six are bottle green and four are bare silver.
+Ivory plunging waistcoat worn as a corset, a black satin bow at the collar, bottle-green lining and long split tails falling over the edge of the bar. Short black tap pants, sheer stockings held by garters and fitted black gloves. Her blue earring remains visible. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, six are bottle green and four are bare silver.
 
 SETTING AND LIGHT
 A grand old bar after closing time, dark wood and tall shelves of bottles. One green glass lamp above her still burns and lights the silver hair and the ivory. Beyond its circle, the whole room has turned a quiet gray.
@@ -236,16 +236,16 @@ C9-207 SPR   Moira Voss   /   Not Here
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a professional loafer whom no eye and no machine can find. View from the front, high above a city at night. She sits on the shoulder of a gigantic iron hunting machine, slumped comfortably against its head, one boot up, a plain silver can loosely on her knee. The machine has a hundred glowing eyes and a hundred searchlights. They sweep the streets, the sky and every roof, and not one beam comes near its own shoulder. Her hood, her back and one boot fade into the dark, half transparent, and she throws no shadow on the steel. One bright pink-red eye rests on the viewer, mildly amused.
+One adult woman, a professional loafer whom no eye and no machine can find. View from the front, high above a city at night. She sits on the shoulder of a gigantic iron hunting machine, leaning into its head, one knee high, a silver can balanced on her bare thigh. The machine has a hundred glowing eyes and a hundred searchlights. They sweep the streets, the sky and every roof, and not one beam comes near its own shoulder. Her hood, her back and one boot fade into the dark, half transparent, and she throws no shadow on the steel. One bright pink-red eye rests on the viewer, mildly amused.
 
 APPEARANCE
 An adult woman of average height with pale skin and a slim frame. Messy white hair inside a raised hood, with uneven strands past the collarbone on both sides. Heavy bangs cover the left eye. Bright pink-red eyes with pale lashes and a faint glow, a small nose and pale lips.
 
 OUTFIT
-A formal ivory wool uniform, cut as a fitted coat to mid-calf with a deep hood worn up, lined in magenta. Curved off-center front, four small black buttons, stiff high collar, black cuffs, narrow magenta piping. Black belt with a square silver buckle, slim black trousers, black gloves, tall black boots. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, seven are magenta and three are bare silver.
+A deep magenta-lined hood above a cropped open ivory cape. Ribbed black bralette, very short belted shorts, thigh-high boots and black gloves. One loose ivory sleeve hangs from her elbow, dissolving into night at the cuff. Show the pale strip of waist above her belt. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, seven are magenta and three are bare silver.
 
 SETTING AND LIGHT
 High above the rooftops on a cold, clear night. White beams cross in the haze below. Hard light lies on the riveted steel, and she sits in its only dark corner, with a faint magenta glow from the lining of the hood.
@@ -274,19 +274,19 @@ C9-208 SPR   Lara Opus   /   Do Not Let Go
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a silent tunnel courier whom nobody can track as long as she keeps moving. View through the eyes of somebody running right behind her. She races ahead through a collapsing tunnel and looks back over her shoulder, one gloved hand stretched back to the viewer, open and very close. Under her boots, a ribbon of teal light shoots ahead into the dark, climbs the wall and runs on across the ceiling, and wherever it goes, the falling stone parts like a curtain. Red alarm beams sweep past on both sides and find nothing. Gray eyes above the respirator, steady and warm.
+One adult woman, a silent tunnel courier whom nobody can track as long as she keeps moving. View through the eyes of somebody running right behind her. She springs across a gap in a collapsing tunnel, hips turning as she looks back over her shoulder, one gloved hand stretched back to the viewer, open and very close. Under her boots, a ribbon of teal light shoots ahead into the dark, climbs the wall and runs on across the ceiling, and wherever it goes, the falling stone parts like a curtain. Red alarm beams sweep past on both sides and find nothing. Gray eyes above the respirator, steady and warm.
 
 APPEARANCE
 An adult woman of average height with an athletic build, firm shoulders and light tan skin. Dark brown hair in a high ponytail with a red band, whipped out by the run, and long parted bangs. Gray eyes with a faint red tint at the outer corners. An ivory half-face respirator with two round teal filters covers everything below the eyes.
 
 OUTFIT
-A formal ivory wool uniform, cut as a short coat that flares from the waist and ends above the knee, lined in teal. Curved off-center front, four small black buttons, stiff high collar, black cuffs, narrow teal piping. Black belt with a square silver buckle, slim black trousers with round ivory knee pads, black gloves, tall black boots. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, eight are teal and two are bare silver.
+Short open ivory courier jacket with flared teal-lined tails, black zip-front sports bra and low fitted sprint shorts. A utility strap follows one strong thigh to a round ivory knee guard. Black gloves, tall boots and her fitted ivory respirator with twin teal filters. A round silver clasp at the throat with a rim of ten small segments. Clockwise from the top, eight are teal and two are bare silver.
 
 SETTING AND LIGHT
-An old underground transit tunnel of ribbed steel and dark brick. Teal light from the path shines up on the ivory coat and the flying dust. Dull red light flickers behind the cracks.
+An old underground transit tunnel of ribbed steel and dark brick. Teal light from the path shines up on the ivory jacket and the flying dust. Dull red light flickers behind the cracks.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
@@ -312,19 +312,19 @@ C9-209 SPR   Kira Vasquez   /   Face to Face
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a quiet bookseller who cannot be harmed by anything she is looking at. View straight from the front, close to the tip of her sword. She walks toward the viewer down a narrow street, the slim, slightly curved sword held level in front of her in one hand. A whole storm of spears, burning arrows, steel shards and fire comes at her from the front. It breaks apart a hand’s width before the blade and streams past her on both sides in one perfect wedge. Behind her, nothing has moved. One small bookshop window glows warm, and a long-haired black cat sits in it and washes its paw. One golden eye, wide open and perfectly still.
+One adult woman, a quiet bookseller who cannot be harmed by anything she is looking at. View straight from the front, close to the tip of her sword. She strides down a narrow street toward the viewer, her split skirt flaring behind her. One hand holds a slim, slightly curved sword level with the lens. A whole storm of spears, burning arrows, steel shards and fire comes at her from the front. It breaks apart a hand’s width before the blade and streams past her on both sides in one perfect wedge. Behind her, nothing has moved. One small bookshop window glows warm, and a long-haired black cat sits in it and washes its paw. One golden eye, wide open and perfectly still.
 
 APPEARANCE
 A tall adult woman with a lean, athletic build, square shoulders, pale skin and an upright posture. Black hair with white streaks in a high ponytail past her waist, and long bangs that fully cover her left eye. One golden eye with a faint red tint at the outer corner, straight dark brows and pale lips. A thin stitched scar line around the base of her neck.
 
 OUTFIT
-A formal ivory wool uniform, cut as a fitted coat to mid-calf that swings open below the belt over a gold lining. High collar folded open in a short V, a half cape from the left shoulder, curved off-center front, four small black buttons, narrow gold piping. Black belt with a square silver buckle and a plain black scabbard, slim black trousers, tall black boots, black armor guards on forearms and knees, black fingerless gloves. A round silver clasp at the breastbone with a rim of ten small segments. Clockwise from the top, nine are gold and one is bare silver.
+A high-cut ivory fencing bodysuit with an open neckline, a short gold-lined half cape on the left shoulder and a split overskirt streaming behind her. Black thigh boots, forearm guards and fingerless gloves. The empty black scabbard hangs at her hip. Show the fine scar around the base of her neck. A round silver clasp at the breastbone with a rim of ten small segments. Clockwise from the top, nine are gold and one is bare silver.
 
 SETTING AND LIGHT
-A narrow old shopping street at night after the rain. Fire and sparks light the front of her coat from both sides, and the blade carries one long, cold highlight. The bookshop window is the only calm, warm light.
+A narrow old shopping street at night after the rain. Fire and sparks light her ivory bodysuit from both sides, and the blade carries one long, cold highlight. The bookshop window is the only calm, warm light.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
@@ -350,16 +350,16 @@ C9-210 SPR   Nyxie Bolrav   /   Standing Still
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a restless rooftop courier for whom weight and speed are only suggestions. View from slightly above, level with the tip of a church spire high over a city. A second ago she was behind the horizon. Now she stands on one toe on the very tip of the spire with loose arms, perfectly still. Behind her, her way here has torn a dead straight tunnel through a whole mountain range of storm clouds. White rings of burst air stand in it one behind the other, all the way back to the sunrise. Her lavender hair and two long coat tails float upward without any weight. Golden eyes on the viewer and a quick, lopsided grin.
+One adult woman, a restless rooftop courier for whom weight and speed are only suggestions. View from slightly above, level with the tip of a church spire high over a city. A second ago she was behind the horizon. Now she stands on one toe on the very tip of the spire with arms extended behind her, back arched and one knee drawn up. Behind her, her way here has torn a dead straight tunnel through a whole mountain range of storm clouds. White rings of burst air stand in it one behind the other, all the way back to the sunrise. Her lavender hair and two long coat tails float upward without any weight. Golden eyes on the viewer and a quick, lopsided grin.
 
 APPEARANCE
 A slim, lean adult woman with long legs, pale skin and a light, springy posture. Shoulder-length lavender hair worn loose, with parted bangs and a single thin pink streak. Bright golden eyes with a playful glint and dark lashes, thin brows, a small nose and a light flush on the cheeks.
 
 OUTFIT
-A formal ivory wool uniform, cut down to a short jacket over a fitted black underlayer that covers the waist, with two long, narrow tails lined in violet. Curved off-center front, three small black buttons, stiff high collar, black cuffs, narrow violet piping. Black belt with a square silver buckle, slim black trousers, black gloves, tall black boots with thin, flat soles. A round silver clasp at the throat with a rim of ten small segments, and all ten are violet.
+A white cropped bolero with two long violet-lined tails over an asymmetric black cutout leotard. An ivory belt crosses one hip. Bare athletic legs, flat high boots, black gloves and three black buttons at the shoulder. The pink streak lifts with her hair. A round silver clasp at the throat with a rim of ten small segments, and all ten are violet.
 
 SETTING AND LIGHT
 High above a city at first light. Cold blue storm clouds tower on both sides, and pink and gold morning light falls through the tunnel exactly onto her back. The roofs far below are still dark.
@@ -388,19 +388,19 @@ C9-211 SPR   MaRiE   /   The Whole City
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a tired help desk clerk who quietly holds the key to every door of a city. View from the front, slightly from above. She sits back in a plain office chair in the middle of an endless white room without walls. All around her floats the entire city as a model of pale blue light, thousands of towers, streets and tunnels in fine, clean lines, as wide as the horizon. With one raised fingertip she turns a whole district like the page of a book. Her other hand rests around a white coffee mug. Deep inside the model, one tiny window glows in warm gold, and she has already found it. A small, private smile.
+One adult woman, a tired help desk clerk who quietly holds the key to every door of a city. View from the front, slightly from above. Alone in a white room with no horizon, she sits sideways in a swivel chair, legs crossed and blazer slipping off one shoulder. All around her floats the entire city as a model of pale blue light, thousands of towers, streets and tunnels in fine, clean lines, as wide as the horizon. With one raised fingertip she turns a whole district like the page of a book. Her other hand rests around a white coffee mug. Deep inside the model, one tiny window glows in warm gold, and she has already found it. A small, private smile.
 
 APPEARANCE
 A slim adult woman of average height with fair skin. A brown bob cut to the jaw, slightly uneven, with soft waves and a few flyaway strands at the crown. Blue eyes with faint shadows under them and a thin ring of brighter pale blue light in each iris. Soft brows, a straight nose, a slight flush on the cheeks and a pale mouth.
 
 OUTFIT
-A gray staff coat with wide lapels and dark buttons, worn open with the sleeves pushed up the forearms, over a cream ribbed turtleneck sweater and dark blue trousers. One dark rectangular earring. Thin rectangular glasses with a silver frame are folded in the breast pocket of the coat.
+A charcoal staff blazer worn open over a cream lace bra and a narrow navy pencil skirt split high on one thigh. A loosened silver chain belt and sheer stockings. Fold the rectangular silver glasses into the breast pocket. One dark earring remains visible.
 
 SETTING AND LIGHT
-A white, silent space that fades to soft gray at the edges. The lines of the model light her face, her hands and the sweater in cool blue. The one gold window puts a tiny warm point into both of her eyes.
+A white, silent space that fades to soft gray at the edges. The lines of the model light her face, her hands and her cream lace top in cool blue. The one gold window puts a tiny warm point into both of her eyes.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.
@@ -426,19 +426,19 @@ C9-212 SPR   Vyvi   /   Eyes Open
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FORMAT
-One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A commanding portrait of one character with her power drawn enormous. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
+One upright trading card filling the image, straight-on scan with rounded corners. Borderless full-art signature edition. A seductive adult pin-up with expressive fashion styling. Rsty, polished anime key visual, crisp expressive lines, natural adult proportions, fine hair, clean material shading and sharp detail.
 
 SCENE
-One adult woman, a reserved singer with a human heart and the eyes of a machine. Close view from the front, from the waist up. For the first time, her eyes are open. Each pupil is a tiny camera lens of stacked glass inside a ring of fine aperture blades, both just snapped wide on the viewer. One gloved hand holds a silver microphone stand, the other reaches out beside her, lips parted on the very first note. Behind her, that note has stopped the night. Broken stage lamps, torn banners and thousands of white rose petals hang in the air and begin to fly back to where they belong. Thin lines of blue light run from her eyes to every piece.
+One adult woman, a reserved singer with a human heart and the eyes of a machine. A close, waist-up concert portrait. She draws the microphone toward her lips and leans into the light. For the first time, her eyes are open. Each pupil is a tiny camera lens of stacked glass inside a ring of fine aperture blades, both just snapped wide on the viewer. One gloved hand holds a silver microphone stand, the other reaches out beside her, lips parted on the very first note. Behind her, that note has stopped the night. Broken stage lamps, torn banners and thousands of white rose petals hang in the air and begin to fly back to where they belong. Thin lines of blue light run from her eyes to every piece.
 
 APPEARANCE
 A tall adult woman with a long neck, the upright posture of a singer and fair skin. Bright cerulean hair that falls past the waist, with crossed bangs parted far enough to show both eyes. A long curved flyaway rises from the crown. Pale blue irises around the glass lenses, slim brows in a deeper blue, a soft jaw and soft lips. A small translucent mark low on the left side of her neck, an inverted triangle inside a circle, glows blue.
 
 OUTFIT
-An emerald cropped blazer over a white blouse, a black neck ribbon with a blue cabochon, a black pencil skirt, dark tights and thin black gloves. Narrow smoke-tinted glasses are pushed up into her hair, next to a round brass wind-up key.
+A cropped emerald satin blazer hanging off one shoulder, ivory lace bustier, a black skirt slit high over sheer tights and thin black gloves. Her loose neck ribbon holds a blue cabochon clear of the glowing neck mark. Glasses pushed into her hair beside the brass wind-up key.
 
 SETTING AND LIGHT
-An open-air stage at night, one second after a catastrophe. Cold blue light from her eyes and the thin lines lies on her cheeks and the microphone. The white petals glow softly against a deep teal dark.
+An open-air stage at night, one second after a catastrophe. Cold blue light from her eyes grazes her cheeks and the chrome microphone. The white petals glow softly against a deep teal sky.
 
 COMPOSITION
 Show the main subject once. Place the face high, slightly right of center. Leave open space at mid-left for the signature. Keep the lower third quiet. No other people. Natural hands, five fingers per hand. Keep type clear of faces and hands. No watermark.

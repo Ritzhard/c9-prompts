@@ -21,12 +21,7 @@ C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
 
 [TCG]
 SPR = Signature | #d4488e
-UR = Database outfit, foil | #d98a1f
-SR = Event outfit | #8a5cc7
-R = Off duty | #3f7fc1
-C = Common | #7d889b
 TCG_1_Players_001-029.txt | Players | #2f8f5b
 TCG_2_Players_030-058.txt | Players | #2f8f5b
-TCG_3_NPCs_101-137.txt | NPCs | #5b8fb0
-TCG_4_NPCs_138-174.txt | NPCs | #5b8fb0
-TCG_5_Special_SPR_201-212.txt | Special SPR | #c2942f
+TCG_3_NPCs_101-137.txt | Featured NPCs | #5b8fb0
+TCG_5_Special_SPR_201-212.txt | Hidden forms | #c2942f
