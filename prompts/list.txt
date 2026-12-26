@@ -2,7 +2,7 @@
 #
 # [Name]                           starts a section
 # file | list | colour | version   adds a prompt file to a list in that section
-# SR = Costume | colour            names a rarity that stands in the headings of the files
+# SR = Event outfit | colour       names a rarity that stands in the headings of the files
 #
 # Files with the same list name share one list. If they have a version, or a rarity in
 # their headings, each person gets one card with a copy button for every version.
@@ -20,11 +20,12 @@ C9_World_Anvil_Headers_16x9.txt | World Anvil headers | #d9772b
 C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
 
 [TCG]
-C = Chill | #7d889b
-R = Work or hobby | #3f7fc1
-SR = Costume | #8a5cc7
-UR = Grand version | #d98a1f
-SPR = Signature look | #d4488e
+L = Leader | #c8372d
+SPR = Signature | #d4488e
+UR = Database outfit, foil | #d98a1f
+SR = Event outfit | #8a5cc7
+R = Off duty | #3f7fc1
+C = Common | #7d889b
 TCG_1_Players_001-029.txt | Players | #2f8f5b
 TCG_2_Players_030-058.txt | Players | #2f8f5b
 TCG_3_NPCs_101-137.txt | NPCs | #5b8fb0
