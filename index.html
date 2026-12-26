@@ -36,7 +36,7 @@
     --mix: #ffffff;
   }
 }
-/* Each list brings its own colour. The mix keeps it readable as text in light and dark. */
+/* Each list and each version brings its own colour. The mix keeps it readable as text in light and dark. */
 .accented {
   --accent-ink: color-mix(in srgb, var(--accent) 60%, var(--mix));
   --accent-tint: color-mix(in srgb, var(--accent) 20%, var(--card));
@@ -46,23 +46,35 @@ body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.45 sy
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-h1, h2 { margin: 0; font-family: var(--names); font-weight: 600; line-height: 1.15; text-wrap: balance; }
+h1, h2, h3 { margin: 0; font-family: var(--names); font-weight: 600; line-height: 1.15; text-wrap: balance; }
+ul { margin: 0; padding: 0; list-style: none; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---- frame ---- */
 .side { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 16px 16px 4px; }
 .side h1 { font-size: 1.5rem; margin-right: auto; }
-.side nav { display: none; }
+.lists { display: none; }
 .options { display: flex; align-items: center; gap: 16px; min-height: 32px; font-size: .925rem; }
 .options label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
 .options input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
 .plain { padding: 4px 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; }
 
+.tabs { flex: 1 0 100%; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: 11px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.tabs a { display: flex; align-items: baseline; justify-content: center; gap: 8px; min-height: 42px; padding: 7px 12px; border-radius: 8px; color: inherit; font: 600 1.25rem/1.3 var(--names); text-decoration: none; }
+.tabs a:hover { background: color-mix(in srgb, var(--card) 55%, transparent); }
+.tabs a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+
 main { padding: 0 16px; }
-.tools { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; padding: 10px 0; background: var(--page); }
+.tools { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; background: var(--page); }
 .tools input, .tools select { height: 46px; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
-.tools input { flex: 1 1 55%; padding: 0 12px; }
-.tools select { flex: 1 1 45%; padding: 0 8px; text-overflow: ellipsis; }
+.tools input { flex: 1 1 50%; padding: 0 12px; }
+.tools select { flex: 1 1 40%; padding: 0 8px; text-overflow: ellipsis; }
+.versions { flex: 1 0 100%; display: flex; gap: 6px; margin: 0 -16px; padding: 3px 16px; overflow-x: auto; scrollbar-width: none; }
+.versions button { flex: none; display: flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 13px; border: 1px solid var(--line); border-radius: 19px; background: var(--card); font-size: .925rem; white-space: nowrap; }
+.versions button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.versions .every::before { content: none; }
+.versions button:hover { border-color: var(--soft); }
+.versions button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-tint); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 600; }
 .note { max-width: 60ch; margin: 24px 0; }
 .note input { display: block; margin-top: 14px; }
 
@@ -70,21 +82,22 @@ main { padding: 0 16px; }
   .frame { display: grid; grid-template-columns: 276px minmax(0, 1fr); max-width: 1600px; margin: 0 auto; }
   .side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; flex-flow: column nowrap; align-items: stretch; gap: 18px; padding: 22px 12px 22px 24px; }
   .side h1 { margin: 0 0 0 10px; font-size: 1.7rem; }
-  .side nav { display: block; }
+  .tabs { flex: none; }
+  .lists { display: block; }
   .options { justify-content: space-between; margin: 0 10px; padding-top: 16px; border-top: 1px solid var(--line); }
   .tools { padding: 20px 0 12px; }
   .tools select { display: none; }
   .tools input { flex: 0 1 460px; }
+  .versions { flex-wrap: wrap; margin: 0; padding: 3px 0; overflow: visible; }
   main { padding: 0 24px 0 16px; }
 }
 
-nav ul, .grid { margin: 0; padding: 0; list-style: none; }
-nav a { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 7px; color: inherit; text-decoration: none; }
-nav a::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--accent); }
-nav a:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
-nav a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
-nav .count { color: var(--soft); font-size: .875rem; font-weight: 400; font-variant-numeric: tabular-nums; }
-nav .none { opacity: .45; }
+.lists a { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 7px; color: inherit; text-decoration: none; }
+.lists a::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--accent); }
+.lists a:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.lists a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
+.count { color: var(--soft); font: 400 .875rem system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.none { opacity: .45; }
 
 /* ---- lists of tickets ---- */
 .list { padding: 10px 0 26px; }
@@ -93,29 +106,33 @@ nav .none { opacity: .45; }
 .progress { color: var(--soft); font: 400 .925rem system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 305px), 1fr)); gap: 10px; }
 
-.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 96px; min-height: 66px; overflow: hidden; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.ticket { position: relative; overflow: hidden; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
 .ticket :focus-visible { outline-offset: -4px; }
-.open { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; padding: 9px 12px; border: 0; background: none; text-align: left; }
-.num { grid-row: span 2; padding-top: .22em; color: var(--soft); font-size: .85rem; font-variant-numeric: tabular-nums; }
+.single { display: grid; grid-template-columns: minmax(0, 1fr) 96px; min-height: 66px; }
+.single .open, .who { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; padding: 9px 12px; }
+.open { border: 0; background: none; text-align: left; }
+.num { grid-row: span 2; padding-top: .22em; color: var(--soft); font: 400 .85rem/1.45 system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
 .name { font: 600 1.18rem/1.2 var(--names); overflow-wrap: anywhere; }
 .title { color: var(--soft); font-size: .9rem; line-height: 1.3; overflow-wrap: anywhere; }
-.open:hover .name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.open:hover .name, .open:hover .tag { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 /* The copy button is the ticket's tear-off stub. */
 .copy { position: relative; border: 0; border-left: 2px dashed var(--line); background: none; color: var(--accent-ink); font: 600 1.08rem var(--names); }
-.copy::before, .copy::after { content: ""; position: absolute; left: -8px; width: 14px; height: 14px; border-radius: 50%; background: var(--page); box-shadow: inset 0 0 0 1px var(--line); }
+.single .copy::before, .single .copy::after { content: ""; position: absolute; left: -8px; width: 14px; height: 14px; border-radius: 50%; background: var(--page); box-shadow: inset 0 0 0 1px var(--line); }
 .copy::before { top: -7px; }
 .copy::after { bottom: -7px; }
-.copy:hover, .copy.done { background: var(--accent-tint); }
-.ticket.done .open { opacity: .6; }
+.copy:hover, .done > .copy { background: var(--accent-tint); }
+.done > .open { opacity: .6; }
 
-.pieces { grid-template-columns: minmax(0, 1fr); }
-.pieces .open { padding-bottom: 6px; }
-.picks { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 11px 12px; }
-.pick { position: relative; flex: 1 1 auto; min-height: 36px; padding: 0 3px; border: 1px solid var(--line); border-radius: 6px; background: none; font-size: .82rem; }
-.pick:hover, .pick.done { border-color: var(--accent); background: var(--accent-tint); }
-.pick.done::after { content: "✓"; position: absolute; top: -7px; right: -4px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent-ink); color: var(--card); font-size: .7rem; line-height: 16px; }
-@media (pointer: coarse) { .pick { min-height: 44px; } }
+/* One person, several versions: a strip of tickets under one name. */
+.set { align-self: start; }
+.who { padding: 10px 12px 8px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) 84px; min-height: 40px; border-top: 1px solid var(--line); }
+.row .open { display: grid; align-content: center; padding: 6px 12px; }
+.row .open:has(.code) { grid-template-columns: 2.4rem minmax(0, 1fr); align-items: baseline; }
+.row .copy { font-size: 1rem; }
+.tag { color: var(--accent-ink); font: 600 1rem/1.3 var(--names); }
+@media (pointer: coarse) { .row { min-height: 46px; } }
 
 .hit { animation: hit .4s ease-out; }
 @keyframes hit { from { background: var(--accent); } }
@@ -123,9 +140,10 @@ nav .none { opacity: .45; }
 
 /* ---- bar at the bottom ---- */
 .bar { position: sticky; bottom: 0; z-index: 2; display: flex; align-items: center; gap: 8px 16px; margin: 0 -16px; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--bar); color: var(--on-bar); }
-.bar p { flex: 1 1 auto; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.bar p { flex: 1 1 0; min-width: 0; margin: 0; overflow-wrap: anywhere; }
 .bar .next { flex: 0 1 auto; min-width: 0; min-height: 46px; max-width: 60%; padding: 0 18px; overflow: hidden; border: 0; border-radius: 8px; background: var(--on-bar); color: #1a2130; font: 600 1.1rem var(--names); text-overflow: ellipsis; white-space: nowrap; }
 .bar :focus-visible { outline-color: #8fb0ff; }
+@media (max-width: 899px) { .bar .next { padding: 6px 14px; font-size: 1rem; line-height: 1.2; white-space: normal; } }
 @media (min-width: 900px) { .bar { bottom: 14px; margin: 0 0 14px; padding: 10px 10px 10px 18px; border-radius: 12px; box-shadow: 0 12px 0 10px var(--page); } }
 
 /* ---- reading a prompt ---- */
@@ -138,8 +156,9 @@ dialog footer { border-top: 1px solid var(--line); }
 dialog h2 { font-size: 1.5rem; }
 dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem; }
 .text { flex: 1; overflow-y: auto; padding: 4px 20px 20px; }
-.text h3 { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 2px; font: 600 .95rem var(--names); color: var(--accent-ink); }
+.text h3 { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 2px; font-size: .95rem; color: var(--accent-ink); }
 .text p { max-width: 70ch; margin: 0; white-space: pre-wrap; }
+.text p:first-child { margin-top: 14px; }
 .solid { min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: var(--ink); color: var(--page); font: 600 1.05rem var(--names); }
 .small { min-height: 32px; padding: 0 8px; border: 0; border-radius: 6px; background: none; color: var(--soft); font: 400 .875rem system-ui, "Segoe UI", sans-serif; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 899px) { dialog { height: 100dvh; margin: 0; border-radius: 0; } }
@@ -149,7 +168,8 @@ dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem
 <div class="frame">
   <header class="side">
     <h1>Citadel Nine prompts</h1>
-    <nav aria-label="Prompt lists"><ul id="lists"></ul></nav>
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <nav class="lists" aria-label="Prompt lists"><ul id="lists"></ul></nav>
     <div class="options">
       <label><input type="checkbox" id="hide"> Hide copied</label>
       <button type="button" class="plain" id="clear" hidden>Clear ticks</button>
@@ -160,6 +180,7 @@ dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem
     <div class="tools">
       <select id="pick" aria-label="Prompt list"></select>
       <input type="search" id="find" placeholder="Name or title" aria-label="Search a name or title" autocomplete="off" spellcheck="false">
+      <div class="versions" id="versions" role="group" aria-label="Versions" hidden></div>
     </div>
     <div class="note" id="note">Loading the prompts…</div>
     <div id="out"></div>
@@ -177,7 +198,7 @@ dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem
     <button type="button" class="small" id="r-close">Close</button>
   </header>
   <div class="text" id="r-text" tabindex="0"></div>
-  <footer id="r-foot">
+  <footer>
     <button type="button" class="solid" id="r-copy">Copy whole prompt</button>
     <span class="size" id="r-size"></span>
   </footer>
@@ -188,8 +209,9 @@ const $ = id => document.getElementById(id);
 const RULE = /^\u2501{10,}\s*$/;        // the ━━━━ lines around each heading
 const HEAD = /^[A-Z][A-Z &]+$/;         // section names such as POSE or EYES & FACE
 
-const lists = [];                       // one per file, in the order of prompts/list.txt
-let current = 'all';                    // the list on show, or 'all'
+const sections = [];                    // C9 and TCG, each with its lists
+const files = new Map();                // file name to its place on the page, for links from the older page
+let view = {};                          // { section, list, version }; no list or version means all of them
 let last = null;                        // the entry copied most recently
 let cleared = [];                       // ticks that Undo can bring back
 
@@ -200,7 +222,8 @@ const store = {
 const copied = new Set(store.get('c9-copied', []));
 
 const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();   // Céline = celine
-const plainCase = word => word[0] + word.slice(1).toLowerCase();
+const slug = text => fold(text).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const capital = text => text && text[0].toUpperCase() + text.slice(1);
 
 function make(tag, props = {}, ...children) {
   const el = Object.assign(document.createElement(tag), props);
@@ -210,7 +233,8 @@ function make(tag, props = {}, ...children) {
 
 /* ---------- reading the files ---------- */
 
-// Every prompt sits under a heading between two ━━━━ lines: "01   Artie   /   The Cape of Doom"
+// Every prompt sits under a heading between two ━━━━ lines:
+//   "01   Artie   /   The Cape of Doom"   or, with a rarity,   "C9-001 SR   Artie   /   Phantom Thief"
 function parseFile(text) {
   const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
   const blocks = [];
@@ -219,30 +243,36 @@ function parseFile(text) {
     let end = i + 2;
     while (end < lines.length && !RULE.test(lines[end])) end++;
     const [first, ...rest] = lines[i].trim().split(/\s{2,}\/\s{2,}/);
-    const [, number, name] = first.match(/^(\d+)\s+(.+)$/) || [, '', first];
-    blocks.push({ number, name, title: rest.join(' / '), text: lines.slice(i + 2, end).join('\n').trim() });
+    const [, number, code, name] = first.match(/^(\S*\d)(?: ([A-Z]+))?\s{2,}(.+)$/) || [, '', undefined, first];
+    blocks.push({ number, code, name, title: rest.join(' / '), text: lines.slice(i + 2, end).join('\n').trim() });
   }
   return blocks;
 }
 
-function splitSections(text) {
+function splitParts(text) {
+  if (!HEAD.test(text.split('\n', 1)[0])) return [{ head: '', text }];
   const parts = [];
   for (const line of text.split('\n')) {
     if (HEAD.test(line)) parts.push({ head: line, lines: [] });
-    else if (parts.length) parts.at(-1).lines.push(line);
-    else if (line.trim()) parts.push({ head: '', lines: [line] });
+    else parts.at(-1).lines.push(line);
   }
   return parts.map(part => ({ head: part.head, text: part.lines.join('\n').trim() }));
 }
 
-// prompts/list.txt: file name | name on the page | colour | pieces
+// prompts/list.txt explains itself: [section], "SR = name | colour" and "file | list | colour | version"
 function parseIndex(text) {
-  return text.replace(/^\uFEFF/, '').split(/\r?\n/)
-    .filter(line => line.trim() && !line.startsWith('#'))
-    .map(line => {
-      const [file, label, colour, kind] = line.split('|').map(part => part.trim());
-      return { file, label, colour, pieces: kind === 'pieces' };
-    });
+  const rows = [];
+  let section = 'Prompts', codes = new Map();
+  for (const line of text.replace(/^\uFEFF/, '').split(/\r?\n/).map(line => line.trim())) {
+    if (!line || line.startsWith('#')) continue;
+    const heading = line.match(/^\[(.+)\]$/);
+    if (heading) { section = heading[1].trim(); codes = new Map(); continue; }
+    const [file, label, colour, version] = line.split('|').map(part => part.trim());
+    const code = file.match(/^([A-Z]+) = (.+)$/);
+    if (code) codes.set(code[1], { code: code[1], label: code[2], colour: label });
+    else rows.push({ section, codes, file, label, colour, version });
+  }
+  return rows;
 }
 
 async function load() {
@@ -262,145 +292,224 @@ function askForFiles() {
   const input = make('input', { type: 'file', multiple: true, accept: '.txt' });
   input.setAttribute('aria-label', 'Prompt files');
   input.onchange = async () => {
-    const picked = await Promise.all([...input.files].map(async file => ({ file: file.name, text: await file.text() })));
-    const index = parseIndex(picked.find(p => p.file === 'list.txt')?.text ?? '');
-    const place = file => { const n = index.findIndex(row => row.file === file); return n < 0 ? index.length : n; };
-    build(picked.filter(p => p.file !== 'list.txt')
-      .sort((a, b) => place(a.file) - place(b.file) || a.file.localeCompare(b.file))
-      .map(p => ({ ...index[place(p.file)], ...p })));
+    const texts = new Map(await Promise.all([...input.files].map(async file => [file.name, await file.text()])));
+    const rows = parseIndex(texts.get('list.txt') ?? '').filter(row => texts.has(row.file));
+    texts.delete('list.txt');
+    for (const row of rows) { row.text = texts.get(row.file); texts.delete(row.file); }
+    build([...rows, ...[...texts].map(([file, text]) => ({ section: 'Other files', codes: new Map(), file, text }))]);
   };
   $('note').replaceChildren('The prompt files didn’t load. If you’re online, reload the page. If you opened it from a folder on your computer, choose all the files in the “prompts” folder:', input);
 }
 
-/* ---------- building the page ---------- */
+/* ---------- sorting the prompts into sections and lists ---------- */
 
 function build(rows) {
   const failed = [];
   for (const row of rows) {
     const blocks = row.text ? parseFile(row.text) : [];
     if (!blocks.length) { failed.push(row.file); continue; }
-    const list = { slug: row.file.replace(/\.txt$/i, ''), pieces: row.pieces, colour: row.colour || '#6b7684' };
-    list.label = row.label || list.slug.replace(/_/g, ' ');
-    list.progress = make('span', { className: 'progress' });
-    const grid = make('ul', { className: 'grid' });
-    list.el = make('section', { className: 'list accented' }, make('h2', {}, list.label, list.progress), grid);
-    list.el.style.setProperty('--accent', list.colour);
-    list.items = blocks.map(block => ticket(list, block));
-    grid.append(...list.items.map(item => item.el));
-    lists.push(list);
+    const file = row.file.replace(/\.txt$/i, '');
+    const label = row.label || file.replace(/_/g, ' ');
+
+    let section = sections.find(other => other.name === row.section);
+    if (!section) sections.push(section = { slug: slug(row.section), name: row.section, lists: [] });
+    let list = section.lists.find(other => other.label === label);
+    if (!list) section.lists.push(list = { slug: slug(label), label, section, colour: row.colour || '#6b7684', versions: [...row.codes.values()], people: new Map(), items: [] });
+
+    const own = row.version && { code: row.version, label: row.version, colour: row.colour };
+    if (own) list.versions.push(own);
+    files.set(file, { section, list, version: own });
+
+    for (const block of blocks) {
+      const version = own || list.versions.find(other => other.code === block.code);
+      let item = version && list.people.get(block.number);      // the same number in one list is the same person
+      if (!item) {
+        item = { list, number: block.number, name: block.name, entries: [] };
+        list.items.push(item);
+        if (version) list.people.set(block.number, item);
+      }
+      const number = block.code ? `${block.number} ${block.code}` : block.number;
+      const entry = { item, version, title: capital(block.title), text: block.text };
+      entry.id = [file, number, block.name, block.title, ''].join('|');         // ticks are saved under this
+      entry.key = fold([number, block.name, block.title, version?.label ?? ''].join(' '));
+      entry.label = version ? `${item.name}, ${version.code}` : `${block.number} ${item.name}`.trim();
+      item.entries.push(entry);
+    }
   }
-  $('out').append(...lists.map(list => list.el));
-  for (const list of [{ slug: 'all', label: 'All lists', colour: 'var(--soft)' }, ...lists]) menuEntry(list);
+  for (const section of sections) {
+    section.count = make('span', { className: 'count' });
+    section.link = make('a', {}, section.name, section.count);
+    $('tabs').append(section.link);
+  }
   $('problem')?.remove();
   if (failed.length) $('out').before(make('p', { id: 'problem', className: 'note', textContent: `Couldn’t read: ${failed.join(', ')}. Check that the name in prompts/list.txt matches the file.` }));
   $('bar').hidden = false;
   choose();
 }
 
-function ticket(list, block) {
-  const item = { ...block, list, key: fold([block.number, block.name, block.title].join(' ')) };
-  const open = make('button', { type: 'button', className: 'open' },
-    make('span', { className: 'num', textContent: block.number }),
-    make('span', { className: 'name', textContent: block.name }),
-    make('span', { className: 'title', textContent: block.title }));
-  open.onclick = () => read(item);
-  item.el = make('li', { className: 'ticket' }, open);
+/* ---------- drawing ---------- */
 
-  const parts = list.pieces ? splitSections(block.text) : [{ head: '', text: block.text }];
-  item.entries = parts.map(part => {
-    const entry = { item, text: part.text, piece: part.head && plainCase(part.head) };
-    entry.id = [list.slug, block.number, block.name, block.title, part.head].join('|');
-    entry.label = entry.piece ? `${block.name}, ${entry.piece}` : `${block.number} ${block.name}`.trim();
-    entry.button = make('button', { type: 'button', className: list.pieces ? 'pick' : 'copy' });
-    entry.button.onclick = () => copy(entry);
-    return entry;
-  });
-  const buttons = item.entries.map(entry => entry.button);
-  if (list.pieces) {
-    item.el.classList.add('pieces');
-    item.el.append(make('div', { className: 'picks' }, ...buttons));
-  } else item.el.append(...buttons);
-  item.entries.forEach(paint);
-  return item;
+function draw(list) {
+  if (list.el) return list.el;
+  list.progress = make('span', { className: 'progress' });
+  list.el = make('section', { className: 'list accented' }, make('h2', {}, list.label, list.progress), make('ul', { className: 'grid' }, ...list.items.map(ticket)));
+  list.el.style.setProperty('--accent', list.colour);
+  return list.el;
 }
 
-function menuEntry(list) {
-  list.count = make('span', { className: 'count' });
-  list.link = make('a', { href: '#' + encodeURIComponent(list.slug) }, make('span', { textContent: list.label }), list.count);
-  list.link.style.setProperty('--accent', list.colour);
-  list.option = make('option', { value: list.slug });
-  $('lists').append(make('li', {}, list.link));
-  $('pick').append(list.option);
-  if (list.slug === 'all') menuEntry.all = list;
+function ticket(item) {
+  const number = make('span', { className: 'num', textContent: item.number.split('-').pop() });
+  const name = make('span', { className: 'name', textContent: item.name });
+  if (!item.entries[0].version) {
+    const [entry] = item.entries;
+    item.el = entry.el = make('li', { className: 'ticket single' }, opener(entry, number, name, make('span', { className: 'title', textContent: entry.title })), stub(entry));
+  } else {
+    item.el = make('li', { className: 'ticket set' }, make('h3', { className: 'who' }, number, name), ...item.entries.map(entry => {
+      const { code, label, colour } = entry.version;
+      const tag = make('span', { className: code === label ? 'tag' : 'tag code', textContent: code, title: label });
+      entry.el = make('div', { className: 'row accented' }, opener(entry, tag, make('span', { className: 'title', textContent: entry.title })), stub(entry));
+      entry.el.style.setProperty('--accent', colour);
+      return entry.el;
+    }));
+  }
+  item.entries.forEach(paint);
+  return item.el;
+}
+
+function opener(entry, ...content) {
+  const button = make('button', { type: 'button', className: 'open' }, ...content);
+  button.onclick = () => read(entry);
+  return button;
+}
+
+function stub(entry) {
+  entry.button = make('button', { type: 'button', className: 'copy' });
+  entry.button.onclick = () => copy(entry);
+  return entry.button;
 }
 
 function paint(entry) {
   const done = copied.has(entry.id);
-  const word = entry.piece || (done ? 'Copied' : 'Copy');
-  entry.button.classList.toggle('done', done);
-  entry.button.replaceChildren(done && !entry.piece ? `✓ ${word}` : word, make('span', { className: 'vh', textContent: ` ${entry.piece ? entry.item.name + (done ? ', copied' : ', copy') : entry.item.name}` }));
-  entry.item.el.classList.toggle('done', entry.item.entries.every(other => copied.has(other.id)));
+  entry.button.replaceChildren(done ? '✓ Copied' : 'Copy', make('span', { className: 'vh', textContent: ` ${entry.label}` }));
+  entry.el.classList.toggle('done', done);
 }
 
 /* ---------- what is on show ---------- */
 
-const inView = list => current === 'all' || current === list.slug;
+// The address is #section/list/version, for example #tcg/players/sr
+function address(section, list, version) {
+  return '#' + [section.slug, list?.slug ?? (version ? 'all' : ''), version ? slug(version.code) : ''].filter(Boolean).join('/');
+}
+
+const listsOn = ({ section, list }) => list ? [list] : section.lists;
+
+// Versions can be picked when every list on show has the same ones.
+function versionsOn(where) {
+  const [first, ...others] = listsOn(where).map(list => list.versions);
+  const names = versions => versions.map(version => version.code).join();
+  return first.length > 1 && others.every(versions => names(versions) === names(first)) ? first : [];
+}
 
 function choose() {
-  const wanted = decodeURIComponent(location.hash.slice(1));
-  current = lists.some(list => list.slug === wanted) ? wanted : 'all';
-  for (const list of [menuEntry.all, ...lists]) {
-    if (list.slug === current) list.link.setAttribute('aria-current', 'true');
-    else list.link.removeAttribute('aria-current');
-  }
-  $('pick').value = current;
+  const words = decodeURIComponent(location.hash.slice(1));
+  const [one, two, three] = words.split('/');
+  view = files.get(words) ?? { section: sections.find(section => section.slug === one) ?? sections[0] };
+  view = { ...view, list: view.list ?? view.section.lists.find(list => list.slug === two) };
+  view.version ||= versionsOn(view).find(version => slug(version.code) === three);
+  view.section.address = address(view.section, view.list, view.version);
+  if (words && !words.startsWith(view.section.slug)) history.replaceState(null, '', view.section.address);
+
+  // Going back to the other section opens the list that was on show there.
+  for (const section of sections) { section.link.href = section.address ?? '#' + section.slug; mark(section.link, section === view.section); }
+
+  const entry = (list, label, colour) => {
+    const where = { section: view.section, list };
+    const version = view.version && versionsOn(where).find(other => other.code === view.version.code);
+    const count = make('span', { className: 'count' });
+    const link = make('a', { href: address(view.section, list, version) }, make('span', { textContent: label }), count);
+    link.style.setProperty('--accent', colour);
+    mark(link, list === view.list);
+    const option = make('option', { value: link.getAttribute('href'), textContent: label, selected: list === view.list });
+    return { list, label, link, count, option };
+  };
+  view.menu = view.section.lists.map(list => entry(list, list.label, list.colour));
+  if (view.menu.length > 1) view.menu.unshift(entry(undefined, 'Everything', 'var(--soft)'));
+  $('lists').replaceChildren(...view.menu.map(({ link }) => make('li', {}, link)));
+  $('pick').replaceChildren(...view.menu.map(({ option }) => option));
+
+  const versions = versionsOn(view);
+  $('versions').hidden = !versions.length;
+  $('versions').replaceChildren(...[undefined, ...versions].map(version => {
+    const text = !version ? 'All versions' : version.code === version.label ? version.label : `${version.code} ${version.label}`;
+    const button = make('button', { type: 'button', className: version ? 'accented' : 'accented every', textContent: text });
+    button.style.setProperty('--accent', version?.colour ?? 'var(--soft)');
+    button.setAttribute('aria-pressed', version?.code === view.version?.code);
+    button.onclick = () => { location.hash = address(view.section, view.list, version); };
+    return button;
+  }));
+
+  $('out').replaceChildren(...listsOn(view).map(draw));
   refresh();
 }
 
+function mark(link, on) {
+  if (on) link.setAttribute('aria-current', 'true');
+  else link.removeAttribute('aria-current');
+}
+
+const entriesOf = lists => lists.flatMap(list => list.items).flatMap(item => item.entries);
+const onShow = entry => !view.version || entry.version?.code === view.version.code;
+
 function refresh() {
   const words = fold($('find').value).split(/\s+/).filter(Boolean);
-  let matches = 0, shown = 0, everywhere = 0, ticks = 0;
-  for (const list of lists) {
-    let hits = 0, visible = 0, done = 0, total = 0;
+  const matching = lists => entriesOf(lists).filter(entry => entry.match).length;
+  for (const entry of entriesOf(sections.flatMap(section => section.lists))) entry.match = words.every(word => entry.key.includes(word));
+
+  let matches = 0, shown = 0, ticks = 0;
+  for (const list of listsOn(view)) {
+    let done = 0, total = 0, visible = 0;
     for (const item of list.items) {
-      const left = item.entries.filter(entry => !copied.has(entry.id)).length;
-      total += item.entries.length;
-      done += item.entries.length - left;
-      item.match = words.every(word => item.key.includes(word));
-      // The ticket copied last stays put, so nothing moves under the pointer.
-      item.el.hidden = !item.match || ($('hide').checked && !left && last?.item !== item);
-      if (item.match) hits++;
-      if (!item.el.hidden) visible++;
+      let rows = 0;
+      for (const entry of item.entries) {
+        const here = onShow(entry), ticked = copied.has(entry.id);
+        if (here) { total++; done += ticked; matches += entry.match; }
+        // The one copied last stays put, so nothing moves under the pointer.
+        const show = here && entry.match && !($('hide').checked && ticked && entry !== last);
+        entry.el.hidden = !show;
+        rows += show;
+      }
+      item.el.hidden = !rows;
+      visible += rows;
     }
     list.progress.textContent = `${done} of ${total} copied`;
-    label(list, hits);
-    list.el.hidden = !inView(list) || !visible;
-    everywhere += hits;
-    if (inView(list)) { matches += hits; shown += visible; ticks += done; }
+    list.el.hidden = !visible;
+    shown += visible;
+    ticks += done;
   }
-  label(menuEntry.all, everywhere);
+  const label = (el, count, hits) => { count.textContent = hits; el.classList.toggle('none', !hits); };
+  let everywhere = 0;
+  for (const section of sections) { const hits = matching(section.lists); everywhere += hits; label(section.link, section.count, hits); }
+  for (const row of view.menu) {
+    const hits = matching(row.list ? [row.list] : view.section.lists);
+    label(row.link, row.count, hits);
+    row.option.textContent = words.length ? `${row.label} (${hits})` : row.label;
+  }
 
   $('clear').hidden = !ticks;
   $('note').hidden = shown > 0;
   if (!shown) {
     const elsewhere = everywhere - matches;
     $('note').textContent = matches ? 'Everything here is copied. Turn off “Hide copied” to see it again.'
-      : `Nothing called “${$('find').value.trim()}” here.` + (elsewhere ? ` There ${elsewhere === 1 ? 'is 1 match' : `are ${elsewhere} matches`} in other lists.` : '');
+      : `Nothing called “${$('find').value.trim()}” here.` + (elsewhere ? ` There ${elsewhere === 1 ? 'is 1 match' : `are ${elsewhere} matches`} in the other lists.` : '');
   }
   const next = upNext();
   $('next').hidden = !next;
   if (next) $('next').textContent = `Copy next: ${next.label}`;
 }
 
-function label(list, hits) {
-  list.count.textContent = hits;
-  list.link.classList.toggle('none', !hits);
-  list.option.textContent = $('find').value.trim() ? `${list.label} (${hits})` : list.label;
-}
-
 // The first unticked prompt after the one copied last, going back to the top at the end.
 function upNext() {
-  const queue = lists.filter(inView).flatMap(list => list.items).filter(item => item.match).flatMap(item => item.entries);
+  const queue = entriesOf(listsOn(view)).filter(entry => entry.match && onShow(entry));
   const from = queue.indexOf(last) + 1;
   return [...queue.slice(from), ...queue.slice(0, from)].find(entry => !copied.has(entry.id));
 }
@@ -445,20 +554,20 @@ async function copy(entry) {
   return true;
 }
 
-function read(item) {
-  const { list } = item;
-  $('reader').style.setProperty('--accent', list.colour);
+function read(entry) {
+  const { item, version, text } = entry;
+  $('reader').style.setProperty('--accent', version?.colour ?? item.list.colour);
   $('r-name').textContent = item.name;
-  $('r-about').textContent = [item.title, list.label].filter(Boolean).join(', ');
-  $('r-text').replaceChildren(...splitSections(item.text).flatMap(part => {
+  $('r-about').textContent = [version?.code, entry.title, item.list.label].filter(Boolean).join(', ');
+  $('r-text').replaceChildren(...splitParts(text).flatMap(part => {
+    const body = make('p', { textContent: part.text });
+    if (!part.head) return [body];
     const button = make('button', { type: 'button', className: 'small', textContent: 'Copy this part' });
-    const entry = list.pieces && item.entries.find(e => e.piece === plainCase(part.head));
-    button.onclick = async () => answer(button, entry ? await copy(entry) : await toClipboard(part.text));
-    return [make('h3', {}, part.head, button), make('p', { textContent: part.text })];
+    button.onclick = async () => answer(button, await toClipboard(part.text));
+    return [make('h3', {}, part.head, button), body];
   }));
-  $('r-foot').hidden = list.pieces;
-  $('r-size').textContent = `${item.text.length.toLocaleString('en')} characters`;
-  $('r-copy').onclick = async () => answer($('r-copy'), await copy(item.entries[0]));
+  $('r-size').textContent = `${text.length.toLocaleString('en')} characters`;
+  $('r-copy').onclick = async () => answer($('r-copy'), await copy(entry));
   $('reader').showModal();
   $('r-text').scrollTop = 0;
 }
@@ -473,16 +582,16 @@ function answer(button, ok) {
 /* ---------- controls ---------- */
 
 $('find').oninput = refresh;
-$('pick').onchange = () => { location.hash = encodeURIComponent($('pick').value); };
+$('pick').onchange = () => { location.hash = $('pick').value; };
 window.onhashchange = () => { choose(); scrollTo(0, 0); };
 $('hide').checked = store.get('c9-hide', false);
 $('hide').onchange = () => { last = null; store.set('c9-hide', $('hide').checked); refresh(); };
 $('next').onclick = async () => {
   const entry = upNext();
-  if (entry && await copy(entry)) entry.item.el.scrollIntoView({ block: 'nearest' });
+  if (entry && await copy(entry)) entry.el.scrollIntoView({ block: 'nearest' });
 };
 $('clear').onclick = () => {
-  const entries = lists.filter(inView).flatMap(list => list.items).flatMap(item => item.entries).filter(entry => copied.has(entry.id));
+  const entries = entriesOf(listsOn(view)).filter(entry => onShow(entry) && copied.has(entry.id));
   setTicks(entries, false);
   cleared = entries;
   say(`Cleared ${entries.length} ${entries.length === 1 ? 'tick' : 'ticks'}.`, true);

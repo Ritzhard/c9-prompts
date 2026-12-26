@@ -1,4 +1,4 @@
-CITADEL NINE    /    57 PLAYER CARD PROMPTS
+CITADEL NINE    /    58 PLAYER CARD PROMPTS
 
 Copy each prompt from FORMAT through FINISH. The scene names are for navigation only.
 
@@ -59,6 +59,7 @@ Copy each prompt from FORMAT through FINISH. The scene names are for navigation 
 55   kurosu   /   An Extra One
 56   null   /   Back in Frame
 57   Ponpon   /   One More Bounce
+58   Momo   /   Still Melee
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -3770,6 +3771,71 @@ Bounce a slim pink line through two shrinking arcs from the nearest zipper charm
 
 READING ORDER
 The name first, then the grin and the hand on the earcup. The eye swings up the twintails and back down to the caught snack. The rippling canopy behind her explains the height, and the ticket is read last.
+
+FINISH
+Capture one candid instant. Keep the character’s attention entirely inside the scene. No eye contact with the viewer, gestures to the camera or objects aimed out of the picture. Keep the face, hands and key action clear of the lettering. Reserve a quiet patch at lower left for the ticket. Use one adult character in one picture. No extra people, captions, watermark, logo, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+58   Momo   /   Still Melee
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine player card with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the seven quoted strings, each once, without quotation marks.
+
+CARD DESIGN
+A bright midday card in bone white, signal red and black lacquer. The red lacing of her armor is the link. The same short red dashes run along the foot of the name, down one edge of the ticket and across the road behind her. Green appears only three times, in her eyes, the pendant and the rank seal.
+
+MASTHEAD
+Stretch “MOMO” across the upper fifth in thick, tightly spaced, forward-leaning geometric capitals. Use bone white with a black outline and a signal red offset shadow. Run one row of short red dashes along the foot of the letters, like the lacing on her armor. Keep her head and hair below the letters, so all four can be read. Keep both ends inside the trim.
+
+STREAM & GENERATION
+Under the masthead at upper left, set “@MoLife” between short rules in bold type, preserving every character. Align “GENERATION 01” opposite in spaced capitals with bold digits. Give both lines a shared baseline and clear space beside the head.
+
+CLASS & RANK
+Turn one black lacquered plate from her arm into the ticket, with a steel rivet in each corner, a red tab, two rows of short red lacing down the left edge and bone white lettering. Set the ticket at lower left on a slight upward tilt. Print “CLASS” small on the tab in a contrasting color, then “HERO” in large condensed italics on one line. For the round seal, use the round steel buckle from her belt with a polished jade-green center and white type. Center “RANK” above a large “C” inside it. Set the seal on the ticket’s blank lower-right corner, clear of the class name.
+
+SCENE
+The rules say melee only. The blade of her phasesaber is six meters long by now and trails down the street behind her like a whip. She is still holding it, so as far as she is concerned it counts.
+
+POSE
+She strolls down the middle of the street toward the front of the picture as if she owned it, caught in one long, rolling step. The leg in full denim crosses in front, the hips swing with it, the shoulders lean back and the chin is up. Her right fist holds a phasesaber at her shoulder, the heavy crossguard right beside her cheek and the blade pointing backward, clear of her hair. Past the guard the red energy blade has gone soft as a whip. It drops behind her in a wide bow, reaches the road and trails away in long, lazy curves. Her armored left arm hangs a little away from her body, fist closed.
+
+EXPRESSION
+A wide, shameless grin with closed teeth and one sharp little fang. Her head tips to one side and the brows sit low under the bangs. Her eyes are already on her next opponent, past the right edge of the picture.
+
+APPEARANCE
+An adult woman, a little shorter than average, with a slim, athletic build, firm shoulders and a toned stomach. Fair skin with a warm flush across the cheeks and nose.
+
+HAIR
+Pale wheat-blonde hair in a high, wild ponytail. A big ruffled red scrunchie holds it across the crown, with short spikes standing up behind it and two thin strands arcing off the crown. Choppy bangs fall between the eyes and long loose locks frame the face down to the collarbone. The thick, very long tail is tied again near the end with a red band and blows out to frame left as low as the hip. Keep both eyes visible.
+
+EYES & FACE
+Bright yellow-green eyes that seem lit from inside, with heavy dark lashes and rose shadow around the lids. Fine blonde brows, a small straight nose and a narrow, pointed chin.
+
+CLOTHING
+A cropped biker jacket in bright red leather, worn wide open, with broad lapels, round silver snaps, an open silver zipper and a loose strap with a steel ring at the hem. Under it, a plain white tube top in thick, opaque cotton. Dark blue denim with two different legs, short with a frayed white hem on her left and full length on her right, with one big rip and white threads across the thigh. Two thin black straps rise from the waistband and sit high on both hips. A plain black choker.
+
+GEAR & DETAILS
+Black lacquered armor with short dashes of red lacing covers her left arm. Below a raised steel collar on the shoulder, four curved plates overlap, followed by a steel elbow cap, a long forearm guard and a black fingerless glove with steel knuckles. Her right forearm has a glossy black sleeve with a red cuff at each end and a plain black fingerless glove. Two dark leather belts cross on her hips, one with a square steel buckle and one with a round ring buckle. Two more laced plates hang at her left hip in front of a long black scabbard. A strip of red cloth flies from her right hip. Below the choker, a small translucent jade-green sword hangs on a string of black beads. The phasesaber has a black hilt with a heavy, square-ended crossguard, red inlays and a steel collar where the blade begins. The blade is pure energy, white-hot in the middle with a wide red glow.
+
+CAMERA
+Stand in the road in front of her with a 35 mm lens at shoulder height, so the street rises behind her and shows the whole curve of the blade. Frame her from just below the knees to the top of the ponytail. Keep her face, the guard and the armored arm in sharp focus.
+
+SETTING
+A wide shopping street in District 1 at midday, closed for a duel and empty. Old stone fronts with awnings line both sides, black wires cross overhead and glass skyscrapers stand at the far end under a blue sky with big white clouds. The shop signs are plain panels without writing.
+
+LIGHTING
+High sun from the upper left falls on her, so the red leather, the white top and the polished plates read clearly. The street behind her lies in the blue shade of the towers, where the blade is the only light. It glows white in the middle and red at the edges, turns the road red and draws a hot red rim along her hair, both arms and both legs.
+
+COMPOSITION
+Her face sits at the center, a full hand’s width below the name, with the heavy guard on one side and the armored shoulder on the other. Behind her the blade draws one huge glowing S, from her shoulder down to the road and away between the buildings, until it is only a red thread. The lower-left corner holds only gray road.
+
+DETAIL AT CLOSE RANGE
+The asphalt smokes where the blade lies on it. It has cut through every white stripe of a crossing, and the stripes now shine red like the lacing on her arm. The steel elbow cap holds a tiny red curve.
+
+READING ORDER
+The name first, then the grin between the guard and the shoulder plates. The eye drops along the armored arm, finds the red curve on the road and follows it back between the towers. The ticket is read last.
 
 FINISH
 Capture one candid instant. Keep the character’s attention entirely inside the scene. No eye contact with the viewer, gestures to the camera or objects aimed out of the picture. Keep the face, hands and key action clear of the lettering. Reserve a quiet patch at lower left for the ticket. Use one adult character in one picture. No extra people, captions, watermark, logo, outer frame or footer.

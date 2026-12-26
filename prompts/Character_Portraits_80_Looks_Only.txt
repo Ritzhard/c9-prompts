@@ -1,5 +1,5 @@
 CHARACTER PORTRAITS
-80 cards   ·   68 characters   ·   4:5   ·   1600 × 2000 px
+86 cards   ·   74 characters   ·   4:5   ·   1600 × 2000 px
 
 Copy a prompt from FORMAT through FINISH. Only the character name appears on the art.
 The scene titles, numbers and alternate looks are here to help you find a card.
@@ -85,6 +85,12 @@ INDEX
 78   Robin Olsen (look 2)   /   Home Ground
 79   Valeria Nocturne (look 1)   /   The Crooked Ear
 80   Valeria Nocturne (look 2)   /   Downpour
+81   Mirella   /   Down the Wet Street
+82   Leah   /   Without Looking
+83   Milia Renne   /   Worth the Climb
+84   Mirela Quince   /   White Heat
+85   Maribel Santos   /   Fire Under the Pan
+86   Mirek Velvet Kross   /   The Room Goes Quiet
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -4082,6 +4088,306 @@ Rain beads on the glasses and on the stiff ivory collar. The single wine red seg
 
 MASTHEAD
 Stretch “VALERIA NOCTURNE” across the upper fifth in slender, upright, evenly spaced capitals with sharp serifs. Use cold white with a black outline and a dark wine red offset shadow. Let the top of her hair overlap the lower edge of one central letter. Keep both ends inside the trim. Draw one narrow vertical run of rain through the wine shadow, ending in a tiny white splash.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+81   Mirella   /   Down the Wet Street
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+She spins on the wet cobblestones in the middle of a tune, the violin under her chin and the bow flung out at the end of a long stroke. One boot is planted. The other skims the paving and throws up a thin curve of rainwater. The long black skirt has opened around her in a wide circle, and her hair follows half a turn behind.
+
+EXPRESSION
+Her amber eyes are half closed over the strings. A small, private smile sits in one corner of her mouth, and her brows are lifted as if the street had just answered.
+
+APPEARANCE
+A slim adult woman in her twenties with narrow shoulders, long forearms and a light, springy step. Fair skin with a scatter of freckles across the nose and cheeks.
+
+HAIR
+Long orange-red hair that reaches the waist, worn loose and flying out to one side. One slim braid on her right side is tied with black thread and swings in front of the shoulder. Short damp strands curl at the temples.
+
+EYES & FACE
+Warm amber eyes with pale copper lashes. Thin, softly arched brows, a small straight nose, a gentle chin and lips in their own rose color.
+
+CLOTHING
+A white cotton blouse cut very full, gathered at the collar, with wide sleeves that end in broad cuffs below the elbow. A black sash as wide as a hand goes twice around the waist. A long, flowing black skirt in light wool, its hem dark with rain. Low laced black boots with worn toes.
+
+GEAR & DETAILS
+An old violin in warm red-brown varnish, worn pale beside the chinrest. A dark bow with a silver fitting, held lightly in the right hand. One broken bow hair floats loose in the air. Her hands are bare, and she wears no jewelry.
+
+CAMERA
+Use a low 35 mm angle, close to the wet stones and a few steps away, so that the open circle of the skirt reads clearly. Show her from the boots up, with a wide band of evening sky above her head.
+
+SETTING
+A narrow old street just after the rain, at dusk. Timber shopfronts lean in on both sides. Lamps glow in the windows behind her, and the paving runs downhill to a small square. Puddles lie between the stones.
+
+LIGHTING
+The sky gives a deep teal light from above and makes every wet surface shine. Warm amber falls from the windows on the left and catches the blouse, the edge of the violin and the flying hair. The puddles throw a soft glow back up to her face. The white of the blouse stays clean where both colors meet.
+
+COMPOSITION
+The bow makes one long slant across the picture, and the skirt answers it with a wide curve below. Her face sits just above the middle, well below the lettering. The curve of flying water points back up to her hand.
+
+DETAIL AT CLOSE RANGE
+Rain beads sit on the sash and on the top of the violin. Two of the four strings catch the amber light. A yellow leaf sticks to the toe of one boot. Each drop in the air holds a tiny lit window.
+
+MASTHEAD
+Stretch the name MIRELLA across the upper fifth in tall, lightly slanted capitals with soft serifs. Use warm white with a black outline and an amber offset shadow. The whole name stands in open sky, and her head stays a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Draw the tail of the R out into one thin stroke that runs under the next letter.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+82   Leah   /   Without Looking
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+A steel helmet has tipped off the top shelf, and her right hand has shot out beside her head and caught it by the rim. The rest of her has not moved. She stands with her weight on one leg and her hip against the counter, and goes on reading the clipboard in her other hand. Only her loose strands of hair and the ties of the apron are still swinging.
+
+EXPRESSION
+Calm gray-brown eyes stay on the page. One eyebrow has risen by the width of a pencil line. Her mouth is closed and completely even.
+
+APPEARANCE
+A slim adult woman in her late twenties, of average height, with narrow shoulders, long hands and a straight, quiet posture. Fair skin, a little tired under the eyes.
+
+HAIR
+Dark brown hair in a loose, low bun at the nape. Shorter pieces have worked free and fall across one eye to the cheekbone. A few fine strands stand out at the neck.
+
+EYES & FACE
+Gray-brown eyes under level dark brows. Short lashes, a narrow nose, pale lips and a small smudge of pencil on the jaw.
+
+CLOTHING
+A long apron in heavy green canvas, stained with oil and tied in front with a wide canvas belt. Under it a dark plum cotton top with full sleeves that gather into ribbed cuffs. The raised sleeve has slipped back toward the elbow. Narrow dark trousers and flat black shoes. A small round emblem without letters is stitched high on the apron.
+
+GEAR & DETAILS
+A wooden clipboard with a steel clip and a few blank sheets. A short pencil hangs from it on a string. The helmet is plain brushed steel with a leather chin strap that still whips through the air. One wide apron pocket holds a folding rule and a pair of gloves.
+
+CAMERA
+Stand across the counter with a 35 mm lens at the height of the clipboard, tilted up a little. Show her from the knees up. Leave a wide band of wooden beams above the helmet and her head.
+
+SETTING
+A busy workshop with heavy wooden beams. Shelves full of wrapped parcels, boxed parts and coils of cable climb the wall behind her. On the top board there is one empty gap, with a clean ring in the dust where the helmet stood.
+
+LIGHTING
+Warm light from a forge in the next room comes in low from the right and glows on the green canvas and her cheek. A cool work lamp hangs over the counter and puts a hard white line on the steel. Dust from the shelf floats down through both lights. Her face stays soft and clear.
+
+COMPOSITION
+The arm with the helmet makes one sharp diagonal. Everything else stands in quiet uprights, the shelves, the apron and the woman herself. Her face sits a little above the middle, between the helmet and the clipboard. Falling dust draws a faint line from the empty gap down to her hand.
+
+DETAIL AT CLOSE RANGE
+A curl of dust has landed on her sleeve. The top sheet on the clipboard has lifted at one corner. The pencil swings on its string. In the polished helmet, the whole workshop is bent into one small bright curve.
+
+MASTHEAD
+Stretch the name LEAH across the upper fifth in broad, upright capitals of even weight, set wide apart. Use bright apron green with a cream outline and a dark brown offset shadow. The whole name stands in front of the wooden beams, and her head and the helmet stay a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Clip the upper corners of the letters like paper tags, and punch one small round hole into the L.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+83   Milia Renne   /   Worth the Climb
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+She climbs a hill of scrap, bent far forward, with a thick chain over her right shoulder and both gloves closed around it. One boot is braced on the hood of a wreck, and the other pushes off behind her. At the end of the chain, a bronze ship’s propeller taller than she is tears free from the heap and tips up into the light.
+
+EXPRESSION
+Teeth set in a crooked grin, one brow down, sharp green eyes on the top of the hill. She has already worked out what it is worth.
+
+APPEARANCE
+A muscular adult woman of about thirty with broad shoulders, strong upper arms and a hard, flat waist. Old pale scars cross both arms, and a short one runs over the bridge of her nose. Lightly tanned skin with a layer of dust.
+
+HAIR
+Short auburn hair, thick and uneven, cut around the jaw. The wind blows it across half of her forehead and away from the neck. The outer strands glow bright orange in the low sun.
+
+EYES & FACE
+Light green eyes with a darker rim. Heavy straight brows, a short nose, a wide mouth and a square chin. Fine lines beside the eyes and no makeup.
+
+CLOTHING
+A black ribbed tank top under loose, dark denim dungarees. Both straps are up, and the brass buckles are scratched. The legs are rolled above heavy brown boots with steel toes. Rust and yellow chalk mark the knees. A wide utility belt sits crooked on the hips.
+
+GEAR & DETAILS
+Heavy yellow work gloves with long cuffs and blackened palms. The belt carries pouches, a wrench and a small hammer. A dog tag on a ball chain swings forward from her collarbone. Every link of the big chain is the size of her fist, and the propeller has four wide blades, green with age at the edges.
+
+CAMERA
+Use a low 28 mm angle from a few steps up the slope and off to one side, so that she comes uphill and the propeller rises behind her. Show the full figure, with a wide band of sky above her head.
+
+SETTING
+A huge salvage yard by the sea at sunset. Hills of car bodies, engines, cable drums and ship parts roll away to the horizon. A leaning power pole stands in the distance. Loose bolts and broken glass slide down the slope behind her boots.
+
+LIGHTING
+The sun stands low behind the propeller and turns the edges of its blades to gold. Orange light rakes across the scrap and catches the chain, the gloves and her hair. The warm metal throws a soft glow back onto her face and arms. Above, the sky goes from orange to deep violet.
+
+COMPOSITION
+One strong diagonal runs from the propeller at lower left along the tight chain to her shoulder and face. Her head leads the line, just above the middle and right of center. The dark blades open behind her against the sun. The violet sky above stays empty for the name.
+
+DETAIL AT CLOSE RANGE
+One link of the chain has pressed a clean mark into her glove. Rust flakes fly off the blades and shine like sparks. A small crab looks out of an old teapot in the heap. The dog tag has flipped over and shows its plain back.
+
+MASTHEAD
+Stretch the name MILIA RENNE across the upper fifth in one line of heavy, condensed capitals with rough, torch-cut edges. Use chalk yellow with a black outline and a rust red offset shadow. The whole name stands in the violet sky, and her head stays a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Draw one loose ring of chalk around the last letter.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+84   Mirela Quince   /   White Heat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+She turns hard away from the furnace with long iron tongs in both hands and swings a white-hot blade out of the fire. Her feet are wide apart, her back is bent into the turn, and the glowing steel draws one bright arc through the dark beside her. Sparks break off its tip and scatter over the floor.
+
+EXPRESSION
+Her amber-orange eyes read the color of the steel. Hard brows and a firm, closed mouth. Two more seconds, and it would have been too hot.
+
+APPEARANCE
+A lean adult woman of about thirty with narrow shoulders, wiry arms and quick, sure hands. Light skin with soot on one cheek and small old burn marks on both forearms.
+
+HAIR
+Long brown hair, loose and uneven at the ends, thrown out behind her by the turn. The front pieces are pushed behind one ear. The outer strands glow orange against the fire.
+
+EYES & FACE
+Sharp amber-orange eyes under thick dark brows. A straight, narrow nose, hollow cheeks, thin dry lips and a long jaw. A shine of heat lies on the forehead.
+
+CLOTHING
+A heavy brown leather apron with steel buttons and a stiff, scorched edge, over a black short-sleeved shirt. The apron bends in broad planes over the forward knee. Black work trousers with a patched knee and high, worn boots. A tear at the hip has been closed with brass wire.
+
+GEAR & DETAILS
+Welding goggles with round orange lenses are pushed up on her head, with a row of blunt spikes along the strap. Thick fingerless leather gloves. A plain steel watch sits on the right wrist. The tongs are as long as her arm, black at the grips and red at the jaws.
+
+CAMERA
+Use a 35 mm lens at hip height, three steps from the furnace and off to one side. Show her from the boots up, with a wide band of dark brick above her head. Freeze the face and both hands, and let only the glowing blade leave a trail.
+
+SETTING
+An underground repair shop in a brick tunnel. A round furnace door stands open in the wall behind her. An anvil on a block, a water barrel and racks of tongs and hammers fill the dark around it. Finished work hangs in rows under the arch.
+
+LIGHTING
+The furnace throws a full circle of orange behind her. The white blade is the second light and moves with her. It shines up on her chin, the goggles and the front of the apron. Far from the fire, the bricks sink into deep brown and blue. The eyes stay bright and readable.
+
+COMPOSITION
+The round mouth of the furnace frames her head and shoulders. The arc of the blade sweeps around the front of the body and ends at the lower right. Her face sits just above the middle, inside the bright circle. Dark brick fills the top of the picture, where the name stands.
+
+DETAIL AT CLOSE RANGE
+Both goggle lenses carry a tiny picture of the fire. A spark has landed on the apron and gone out in a thin thread of smoke. The watch glass has a crack across it. The water in the barrel trembles in rings.
+
+MASTHEAD
+Stretch the name MIRELA QUINCE across the upper fifth in one line of tall, plain, condensed capitals with square ends. Use hot orange that turns nearly white along the lower edge, with a black outline and a dark red offset shadow. The whole name stands in front of the dark bricks, and her head stays a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Run one thin brass seam through the Q, as if the letter had been broken and mended.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+85   Maribel Santos   /   Fire Under the Pan
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+She tosses a wide iron pan with one strong pull of her right arm, and a whole wave of noodles, peppers and shrimp rolls through the air above it. A tall orange flame has jumped up around the pan. Her other hand is raised beside her ear and lets a pinch of chopped herbs rain down. She leans back from the heat with one foot forward, and the towel flies from her shoulder.
+
+EXPRESSION
+She laughs with her mouth open in the middle of a sentence, brown eyes on the food in the air. Not one noodle is going to miss that pan.
+
+APPEARANCE
+A strong, full-figured adult woman in her late thirties with round shoulders, solid forearms and a broad, comfortable stance. Warm brown skin with a light sheen from the heat.
+
+HAIR
+Black hair pulled up into a practical bun, with a dark cloth tied around it. A white streak, two fingers wide, runs back from the forehead on her left side. A few loose strands curl at the temples and the neck.
+
+EYES & FACE
+Rich brown eyes with full lashes and broad, soft brows. A rounded nose, full lips, firm cheeks and fine laugh lines beside the eyes.
+
+CLOTHING
+A dark cotton robe crossed high at the chest, with wide sleeves rolled to the elbow. Over it a brown apron with a faint pattern of leaves, darkened by use. A yellow sash holds both at the waist in a flat bow, and its ends swing with the toss.
+
+GEAR & DETAILS
+A white kitchen towel, just sliding off the left shoulder. The pan is black iron with a long wooden handle. Small gold hoops in the ears. A wooden spoon and a bunch of dried chilies are tucked into the sash.
+
+CAMERA
+Stand at the counter with a 35 mm lens, a little below her elbow, looking slightly up. Show her from the knees to a wide band of night sky above her head. The face, both hands and the food in the air stay sharp.
+
+SETTING
+A small wooden food stall on a street corner, long after midnight. Two big pots steam beside the gas ring. Bowls stand in stacks on the counter, and one paper lantern hangs from the roof beam. Behind the roof, the sky is full of stars.
+
+LIGHTING
+The flame lights her from below in strong orange and makes the food in the air glow. The paper lantern adds a soft gold from above. A thin cool blue from the night sky draws the edge of the bun, the shoulder and the flying towel. Her skin stays a true, warm brown.
+
+COMPOSITION
+The wave of food makes a high curve from the pan to her raised hand, and her laughing face sits right behind it, just above the middle. The flame fills the lower left. Steam drifts up on the right and thins out before it reaches the name.
+
+DETAIL AT CLOSE RANGE
+One shrimp has flown higher than all the rest. Drops of oil shine like beads around the rim of the pan. Flour marks the back of one hand. The flame is blue at the root and shows through the steam.
+
+MASTHEAD
+Stretch the name MARIBEL SANTOS across the upper fifth in two lines of round, sturdy capitals with soft brush ends. Use cream with a brown outline and a deep blue offset shadow. The whole name stands in the night sky, and her head and hand stay a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Fill the opening of the O with golden broth and one small round light.
+
+FINISH
+One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+86   Mirek Velvet Kross   /   The Room Goes Quiet
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, flat to the page. The headings are instructions. Print only the character’s name, once, and no other text.
+
+POSE
+She walks through a pair of heavy violet curtains and opens them with both arms stretched out to the sides. One foot is already in the room. Her long white hair and the thin silk wrap float behind her in the draft, and the cloth swings away from her hands in deep folds. She does not hurry, and her shoulders stay low.
+
+EXPRESSION
+Heavy-lidded violet eyes look along the room, past the light. Her lips are closed in the beginning of a smile that she has decided to keep.
+
+APPEARANCE
+A tall, statuesque adult woman in her early thirties with a full figure, long limbs and an upright, elegant carriage. Pale, even skin with a cool undertone.
+
+HAIR
+Very long white hair with a soft violet tint in the shadows. It falls in wide, loose waves far past the waist and lifts at the ends with her step. One thick lock lies in front of the right shoulder.
+
+EYES & FACE
+Violet eyes under heavy lids, with long dark lashes and a fine smoky line. Thin pale brows, high cheekbones, a straight nose and lips in muted plum.
+
+CLOTHING
+A floor-length evening dress in black satin with a high halter neck and a narrow gathered waist. The skirt falls straight and heavy and opens into folds at the front step. A long wrap of thin violet silk has slipped to her elbows and trails behind her.
+
+GEAR & DETAILS
+Long dark silk gloves reach past the elbows. A small choker of dark cloth flowers sits at the throat. No rings and no bag. The curtains hang from a brass rail and have thick braided edges.
+
+CAMERA
+Use a 50 mm lens at waist height, a few steps to the left of her path. Show the full figure down to the hem, with a wide band of dark curtain above her head.
+
+SETTING
+The entrance to a dim private lounge. The violet curtain covers the whole wall. A polished black floor reflects the cloth and her first step. A low chair and a small round table wait at the edge of the light.
+
+LIGHTING
+Blue and violet light pours through the gap behind her and draws a glowing outline around the hair, the gloves and the silk. A soft warm lamp on the left opens her face. The satin takes narrow, sharp highlights, and the heavy curtain swallows the rest. The hair stays a clean white.
+
+COMPOSITION
+Her stretched arms make one long level line, and the opened curtains fall from it on both sides like the edges of a stage. Her face sits just above the middle, in the brightest part of the gap. The trailing silk and the reflection on the floor lead back up to her.
+
+DETAIL AT CLOSE RANGE
+Fine dust from the curtain glitters in the blue light. One flower of the choker has a silver edge. The braided trim still swings on one side. A single white hair lies across a black glove.
+
+MASTHEAD
+Stretch the name MIREK VELVET KROSS across the upper fifth in two lines of slender capitals with fine, sharp serifs, the last word larger and centered below. Use pale violet with a black outline and a deep blue offset shadow. The whole name stands in front of the dark curtain, and her head stays a hand’s width below it, so that every letter can be read. Keep both ends inside the trim. Set a thin gold ring inside the curve of the O.
 
 FINISH
 One candid portrait of a single adult absorbed in the scene. Keep the gaze off camera. No reaching, signaling, aiming or presenting objects to the viewer. Keep the face and hands clear of the lettering. Print the name once and nothing else. Leave all environmental text illegible. No other people, captions, watermark, graphic logo, stat panels, outer frame or footer.

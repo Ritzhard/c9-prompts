@@ -1,4 +1,4 @@
-CITADEL NINE    /    80 NPC PORTRAIT PROMPTS
+CITADEL NINE    /    86 NPC PORTRAIT PROMPTS
 
 Copy each prompt from FORMAT through PRINT FINISH. Each prints the character’s name and nothing else.
 
@@ -85,6 +85,14 @@ THE NUMBERED
 78   Robin Olsen (Numbered form)
 79   Valeria Nocturne (cover identity)
 80   Valeria Nocturne (Numbered form)
+
+MORE DISTRICT NPCS
+81   Mirella
+82   Leah
+83   Milia Renne
+84   Mirela Quince
+85   Maribel Santos
+86   Mirek Velvet Kross
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -5525,3 +5533,411 @@ Her eyes are met first, each in its gold ring. The pointing arm sends the viewer
 
 PRINT FINISH
 Heavy, smooth stock with a deep neutral black. Gold foil as thin as a thread for the ring in each iris, and nowhere else. A satin varnish makes the road wet and leaves the shutters dry. Show a single adult woman, alone, in a single portrait. The lettering stays away from her eyes, her mouth, the pointing hand and the open one. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+81   Mirella
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+The rain has stopped, and she is exactly on time, as on every evening. Behind her, one window after another has opened. She is in the middle of a step and in the middle of a phrase, and she will break off neither for a puddle. The wet street is writing down what she plays.
+
+POSE
+Catch her in a long, unhurried step toward frame right. The left foot has just landed heel first at the edge of the puddle, and the right one pushes off from the toes. The hips follow the walk. The ribcage turns back toward the lens, so the violin opens to us. It rests on the left collarbone under the jaw, its scroll pointing up toward the right trim. Four fingers of the left hand stand on the strings, the thumb loose against the neck. The right arm has drawn the bow to its very tip, elbow long, wrist a little dropped, and the stick lies level across the picture. Lean the whole body a few degrees backward against the step.
+
+APPEARANCE
+A slim adult woman in her middle twenties, narrow in the shoulders and long in the forearms, with the straight back of somebody who walks all day. Fair skin, cool from the wet air, with a light scatter of freckles over the nose and both cheeks. Two more sit on the left collarbone, beside the small pink mark that the instrument has rubbed there.
+
+EXPRESSION
+Her eyes are lowered to the point where the bow meets the strings, the lids at half height, both brows soft. The mouth is closed. Its left corner goes up a little higher than the right, the way people smile at an old joke. She has heard every single window open behind her. One cheek, rounder than the other, is the only proof.
+
+HAIR
+Orange-red hair to the waist, heavy and smooth, worn loose except for one braid on her right side. The braid is as thick as two fingers, tied off with black thread, and hangs in front of the shoulder. Everything else swings back toward frame left behind the bow arm, because she is walking. One long strand has caught on the cuff of the bow hand and draws a thin copper line to it.
+
+EYES & FACE
+Warm amber irises with a darker copper rim, half covered by the lids. Pale copper lashes, and thin, slightly arched brows in the same color. A small straight nose, a soft chin that disappears behind the chinrest, lips in their own rose without gloss. The last of the rain has left four or five tiny drops on the cheek that faces the lens.
+
+CLOTHING
+A white cotton blouse, cut very wide and gathered on a cord at the collar, stands off the body in a loose bell. The sleeves end below the elbow in broad cuffs, and the wet air has made them heavy. A black sash, as wide as a hand is long, goes twice around the waist and is tucked in without a knot. The skirt is light black wool to the ankles. Her step has thrown it forward and opened it in deep folds, each with a teal edge from the sky and an amber one from the windows. The hem is wet to the height of a finger. Low black boots, laced, with worn toes.
+
+ACCESSORIES
+The violin is old and red-brown, darker at the edges, its varnish worn pale beside the chinrest. It has four strings, and each one catches its own thin light. The bow has a dark stick and a silver ferrule, and one broken hair floats from its tip. She carries no case, no hat and no bag, nothing that asks for money.
+
+CAMERA
+Set a 35 mm lens a hand’s width above the wet stones, on the far side of the puddle, and tilt it up until the sky fills the top quarter. Crop so that the toe of the front boot just stays in. Hold the strings, the bow hand and the lowered eyes in one plane. The far half of the puddle, with the reflection, stays sharp.
+
+SETTING
+Bar Row in District 2, a narrow old street right after the rain. Timber shopfronts lean in from both sides, and the paving runs downhill behind her. Four overhead wires cross the street from wall to wall, high above her head. At frame left the windows are open and lit as far back as she has walked. At frame right, where she is going, they are still dark. Nobody stands in any of them. The shop signs hang edge-on to the lens.
+
+LIGHTING
+The sky is the large source, a deep teal dusk that comes from above and behind and lies on everything wet. Warm amber falls out of the windows at frame left, level with her shoulders. It reaches the bow arm first, crosses the blouse and turns the outer hair into copper wire. By the time it meets the violin, only one thin line per string is left of it. The cheek toward the lens gets its light from below, from the puddle, soft and a little green. The blouse stays white where the two colors meet on it.
+
+PHOTO EDIT
+Hold teal and amber apart, with no brown mixture between them. The varnish of the violin must stay redder than her hair, and her hair more orange than the lamps. Put one small amber light high in each eye. Retouch nothing on the pink mark at the collarbone. One drop is falling from the lowest wire, and it may stay in the air as a short bright dash.
+
+COMPOSITION
+Everything that matters lies in level bands. The wires hold the top quarter, the bow crosses the middle and the puddle closes the bottom. Her body is the one leaning line between them. The face comes a little above the center and to the right of it, far below the wires.
+
+POSTER DESIGN
+Deep teal, amber, soot black and the white of the blouse. The design owns one thing, a set of thin level lines, and whatever is added has to sit on them or hang from them. There are four above and four below. The fifth is always the bow. Leave out clefs, printed notes, hearts and any swirl of music in the air.
+
+MASTHEAD
+Set “MIRELLA” in one line across the upper fifth, in tall, lightly slanted capitals with soft serifs and a clear change from thick to thin. The seven letters stand on the second wire from the top, each foot touching it, and the wire sags by a hair under the wide M. Fill them with warm white, outline them in soot black and drop a narrow amber shadow to the right. Drag the tail of the R forward under the E in one thin stroke. Keep both ends a finger’s width inside the trim.
+
+PORTRAIT OVERLAP
+Nothing of her enters the letters. Leave an open strip of sky, as high as her hand is long, between the crown of her head and the lowest wire. The scroll of the violin comes closest and stops two fingers below that wire at frame right. The one falling drop has let go exactly under the first L.
+
+GRAPHIC EFFECTS
+Print the reflection in the puddle as fine level hatching in amber and teal, each line as thin as a violin string. It begins at the far edge of the water and ends before the near one. Under the front boot it breaks into two rings. The blouse, the skin and the sky carry no hatching.
+
+DETAIL AT CLOSE RANGE
+The pale patch beside the chinrest has the shape of a thumb. A tiny fold of paper, somebody’s tip, is tucked under the strings behind the bridge, and she has left it there. In the puddle the four wires lie as four bright lines, and the reflected bow makes a fifth. Three small coins have been dropped into the water. They lie on the lines like notes, in the order of the phrase she is playing.
+
+READING ORDER
+The bow comes first, since it is the longest bright line. It leads to the strings, the lowered eyes and the half smile. The leaning body then carries the gaze down to the boot and into the water. There the viewer counts five lines and finds the coins.
+
+PRINT FINISH
+Matte stock, with a clear gloss on wet things only, which means the paving, the puddle, the drops on her cheek and the hem of the skirt. Print the wires in soot black and their reflections in a thin amber metallic ink. One adult musician, one portrait. The name stays off her eyes, her mouth and both playing hands. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+82   Leah
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+Closing time was four minutes ago. The shutter is coming down at the same speed as on every other evening, and no excuse has ever slowed it. Behind her hang the orders, each in its turn. All of them belong to somebody who is waiting. One does not.
+
+POSE
+Let her hang her weight on the chain. The right arm goes straight up at frame left, and the hand has closed around the links, knuckles toward us, thumb locked over the fingers. Below it everything drops in one line, shoulder, ribs and hip, to the left foot, which stands flat at frame right. The right foot has slid back, and only its toes touch the floor. Her left forearm presses the clipboard against the lower ribs, three fingers under its edge and the forefinger marking a place on the sheet. Turn the pelvis toward the chain and the shoulders toward the lens. Her head stays level and looks back over the left shoulder, down to the gap under the shutter.
+
+APPEARANCE
+A slim adult woman in her late twenties, of middle height, plain in bearing and exact in everything she does with her hands. Narrow shoulders, long fingers, fair skin with a little tiredness under the eyes. The pull shows in one place only. Where the sleeve has slipped from the raised wrist, two tendons stand out under the skin.
+
+EXPRESSION
+Her eyes rest on the strip of street with the patience of a person counting to ten. The upper lids hang level, neither tired nor sharp. The mouth is closed in a line so even that the smallest change would show. At its left end there is one, a dent no deeper than a pencil mark. It is the beginning of a no.
+
+HAIR
+Dark brown hair in a low, loose bun at the nape, wound once and tied with brown parcel string, the same string that holds the order tags. Shorter pieces have worked free all day. They fall from a side parting across the right eye to the cheekbone. The drop of her weight has swung them forward, and they hang a finger’s width off the skin.
+
+EYES & FACE
+Gray-brown eyes, closer to gray around the pupil, with a thin dark rim. Only the left one is fully in view. The other looks through the strands. Short straight lashes without makeup, level brows a shade darker than the hair. A narrow nose and pale lips. On the jaw sits a small smudge of pencil lead, where she has rested her hand.
+
+CLOTHING
+A long apron in heavy green canvas over a dark plum top of washed cotton. The top has full sleeves that gather into ribbed cuffs, and the raised one has slid a hand’s width down the forearm. The ties of the apron are knotted in front, left of the middle. The skirt of the apron swings toward the chain. Oil, flux and coffee have left three kinds of brown on it. A round workshop mark without letters, stitched in darker green, sits high on the chest. Below it, one wide pocket sags under a folding rule. Narrow dark trousers, flat black shoes.
+
+ACCESSORIES
+The clipboard is a thin wooden board, its corners rounded by use, with a steel clip and a stack of blank sheets that curl at the edges. A short pencil hangs from it on a piece of the same brown string and swings. The chain is plain galvanized link, as thick as a finger, and runs in a double strand from the ceiling to the floor.
+
+CAMERA
+Use a 35 mm lens at the height of the clipboard, two steps in front of her, tilted up by a few degrees. Crop below the knees, so that the strip of evening light still shows behind her legs. Put the raised hand, the face and the row of tags inside the depth of field. The loose end of the chain comes so close to the lens that it blurs into a gray rope at frame left.
+
+SETTING
+The loading bay of a workshop in District 3, seen from the inside. A steel shutter fills the whole wall behind her. It has come down to the height of her knees, and a strip of blue street lies open below it. A wire runs through the width of the room just behind her shoulders. Brown paper tags hang from it in a row, evenly spaced and blank. Finished work stands below in the same order, a wrapped blade, a helmet box, a coil of cable. Nobody is in the gap.
+
+LIGHTING
+The forge in the next room burns low and sends its orange in from frame right, at the height of her waist. It warms the apron, runs up the left side of the neck and fills the cheek she has turned toward it. One caged work lamp hangs above the lens and a little to the left. It draws every tag a second time, as a larger shadow on the steel slats. The blue of the street comes in flat below the shutter, touches the backs of her legs and gets thinner by the second.
+
+PHOTO EDIT
+The apron is the only strong green, so do not let the orange turn it yellow. Separate plum cotton from dark trousers by texture and a slightly warmer shadow. The slats of the shutter run straight across the entire picture. One small orange light belongs in the visible eye, none in the covered one. Leave the faint double edge on the raised hand, because the chain has not stopped.
+
+COMPOSITION
+The picture is built from uprights and levels, chain, tags, slats, strip of light. She is the one long slant between them, from the fist at upper left to the standing leg at lower right. Her face comes right of center and just above the middle. The row of tags passes behind her at the height of the collarbones. The bare steel above it belongs to the name.
+
+POSTER DESIGN
+Canvas green, parcel brown, steel gray and one forge orange. The shape behind the design is the order tag, a rectangle with two clipped corners and a round hole. It may appear as paper, as shadow and in the lettering, always upright and always in line. Leave out gears, sparks, stamps and checklists.
+
+MASTHEAD
+Print “LEAH” in one line in the upper fifth, four broad, upright capitals of even weight, set as far apart as the tags below them. Fill them with light parcel paper, its fine fiber visible, and outline them in dark green. A deep brown shadow falls straight down. Clip the upper corners of the L, the E and the H the way the tags are clipped. In the A, replace the triangular opening with a small round hole and pass a loop of string through it, hanging down by half a letter. Both ends stand well inside the trim.
+
+PORTRAIT OVERLAP
+Her fist on the chain ends two hands below the L, and her hair stays far under the E and the A. The chain climbs past the lettering at frame left, in the free space between the L and the trim. Only the loop of string comes down toward her. It ends a hand’s width above her head and swings to the right, as the tags do.
+
+GRAPHIC EFFECTS
+Give the row of shadows on the shutter a coarse paper grain, as if the tags had been rubbed onto the steel with the side of a pencil. The grain is strongest in the middle and fades before it reaches either trim. No grain on her skin, the apron or the letters.
+
+DETAIL AT CLOSE RANGE
+The forefinger on the clipboard has a callus where the pencil rests. The draft from the shutter has set all the tags swinging to the right, every one at the same angle. Only the last of them, at frame right, hangs still. No parcel stands below it. Somebody with very strong hands has wired a small flower to it, bent from a strip of steel, five petals, still blue from the heat.
+
+READING ORDER
+First the raised fist and the long slope of the arm, then the half-covered eyes. They look down to the strip of street, which is nearly gone. From there the tags lead the gaze to the right, one by one, until it stops at the one that does not swing.
+
+PRINT FINISH
+Uncoated natural stock, slightly warm, with a visible fiber that becomes the paper of the letters. Print the steel in a cool gray with a hint of metallic. The flower gets the single spot of gloss on the sheet. One adult at work, one portrait. The lettering stays clear of her eyes, her mouth and both hands. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+83   Milia Renne
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+The wheel came off a ship, or a mill, or something nobody has a word for. She has walked around it twice and knocked on it once. Now she has climbed inside to feel whether it will still turn. Whatever she keeps gets a ring of yellow chalk. Only one thing here got its ring long before the yard was hers.
+
+POSE
+Stand her upright inside the rim of a gear wheel taller than she is, arms and legs spread to its edge. Both boots are wedged against the lower curve, the left a little higher than the right, knees bent and pressed outward. The left arm is stretched up to frame right, the palm of the glove flat against the inside of the iron. The right arm is bent at frame left, elbow out, the fist closed around the stump of a broken spoke at the height of her ear. She pushes with the left side and pulls with the right, so the shoulders tilt and the ribs twist a few degrees toward the stump. The wheel has given way by a hand’s width. Her chin is down and turned toward the right arm, after the sound.
+
+APPEARANCE
+An adult woman of about thirty, broad in the shoulders and thick through the upper arms, with a strong neck and a hard, flat waist. Shoulders and forearms stand out in clear planes, and two veins run down to the gloves. Old scars cross her skin in pale lines, a long one on the left upper arm, a hooked one on the right shoulder, a short one over the bridge of the nose. Light tan, dusty to the elbows.
+
+EXPRESSION
+She is listening with her whole face. One brow is up, the other pressed low over an eye that has narrowed to a green slit. The mouth has opened at one side into a crooked grin that shows the eye tooth. Somebody has made a mistake in the price, and it is in her favor. Her gaze stays on the stump of the spoke, where the iron is still ringing.
+
+HAIR
+Short auburn hair, hacked off around the jaw, thick and dry. The evening wind comes from frame left and throws all of it to the right. It covers half of the forehead and one cheek and stands away from the neck. With the sun behind it, the outer layer is bright orange and the inner one dark rust.
+
+EYES & FACE
+Light green eyes with a darker ring around the iris, sharp even when half closed. Straight, heavy brows in dark auburn. A short nose with the scar across it, a wide mouth, a lower lip that has been split once and healed, a square chin. Rust dust sits in the fine lines beside the eyes. No makeup.
+
+CLOTHING
+A black ribbed tank top, close-fitting and washed to charcoal along the seams. Over it, loose dungarees in dark denim, bib up, both straps short, the brass buckles scratched. The legs are rolled twice above the boots and pull tight over the bent knees. A wide utility belt sits crooked on the hips, dragged down on the right by its pouches. Brown leather boots, the steel showing through at the toes, laces wound twice around the ankle. The sun from behind draws a thin orange seam along the right shoulder, the bib and the outside of the right leg.
+
+ACCESSORIES
+Heavy yellow work gloves with long cuffs, black in the palms, the left thumb patched with a square of lighter leather. A dog tag on a ball chain has swung out from the collarbone and hangs free in the air. A stub of yellow chalk is pushed behind the buckle of the right strap. The belt holds a wrench, a small hammer and a magnet on a cord.
+
+CAMERA
+Shoot from below, the lens at the height of her boots and three steps away. A 28 mm focal length lets the wheel curve in at both sides of the picture. Everything from the front teeth of the wheel to her face is in focus. The hills of scrap behind fall off softly and keep their outlines.
+
+SETTING
+The salvage yard in District 3, on top of its highest heap. The wheel stands upright where a crane has set it down, its hub and nearly all of its spokes broken out, its lower teeth sunk into crushed car bodies. Behind it the yard drops away in long ridges of hulls, propellers and cable drums, sorted in an order that only one person understands. A leaning power pole stands at frame left. A flat strip of sea closes the horizon. Nobody else is there.
+
+LIGHTING
+The sun stands two fingers above the sea. We see it through the ring at frame left, in the open space between her bent arm and her waist. From there it breaks past her in wide bars that run toward the lens, and dust makes them solid. It puts an orange line around every tooth of the wheel. Her front is lit by what comes back from the scrap, a low coppery glow without a clear direction. The gloves are the lightest thing on this side of the iron.
+
+PHOTO EDIT
+Three yellows must stay apart, the lemon of the gloves, the pale chalk and the gold of the sun. Keep rust brown out of her skin. The sun may burn out in its center and nowhere else. One green glint, small and low, sits in the narrowed eye. Leave the black thumbprint that she has wiped across the bib.
+
+COMPOSITION
+One big circle and one X inside it. The ring fills the width of the sheet and is cut slightly by both trims. Her four limbs reach its edge, and their lines cross at the belt. The face lies above the middle, left of the axis, tilted toward the bent arm. The upper arc of iron passes below the lettering and gives it a floor to stand on.
+
+POSTER DESIGN
+Rust, charcoal, burning orange and one chalk yellow. The ring is the only figure in the design. Draw it by hand and never quite closed, as she does when she has decided to keep something. It appears three times in the whole sheet, on iron, on a letter and in one place that takes longer to find. Leave out gear patterns, warning stripes and price tags.
+
+MASTHEAD
+Put “MILIA RENNE” on one line in the upper fifth, heavy condensed capitals that look cut from plate with a torch, their edges slightly burred. Give them the hot orange of the sky near the sun, a charcoal outline and a rust-brown shadow above and behind them. Let the line follow the arc of the iron below, its middle a thumb’s width higher than its ends. Draw one loose ring of yellow chalk around the L, the middle letter of the first word, and leave it open at the upper right. Both ends stay inside the trim.
+
+PORTRAIT OVERLAP
+The left glove is the highest part of her. It stops under the arc of iron, a full hand below the letters, and her hair blows to the right beneath it. Between lettering and wheel lies only sky, orange at the bottom and violet at the top. One tooth of the wheel rises into the gap between the two words and touches neither.
+
+GRAPHIC EFFECTS
+Give the chalk lines a dry, broken texture, with gaps where the iron is rough. In addition, turn the farthest ridges of scrap into flat shapes in two tones of rust, without outlines. The change begins behind the power pole and does not touch the wheel.
+
+DETAIL AT CLOSE RANGE
+Flakes of rust fall from the place where the wheel has moved, and they hang in the light. On the inside of the rim, next to her left glove, is a ring of yellow chalk, so the decision has already been made. The dog tag has turned its back to the lens. A small ring is scratched into the metal, worn almost smooth, and it is not quite closed.
+
+READING ORDER
+The wheel comes first, then the two yellow gloves that hold it open. From the left one the gaze slides down the arm to the grin. The chain below the chin leads on to the swinging tag. What is scratched there has been drawn twice before in this picture.
+
+PRINT FINISH
+Rough board with an open, sandy surface. Print the chalk in an opaque yellow that stands a little above the paper, so that a thumb can feel it. Spot gloss only on the worn edge of the tag. One strong adult, one portrait. The name stays off her eyes, the grin and both gloves. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+84   Mirela Quince
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+The sword came in yesterday in two pieces. She did not ask how. Now she holds it up against the open furnace, because fire finds every mistake, and lets her eye climb along the seam. If one thread of light comes through, she starts again. None does. There is still one bright line in this picture that should not be there.
+
+POSE
+She faces frame right in profile, the right side of the body toward us. The left boot stands on a low anvil block, the knee high. The right leg is straight and carries the weight on its heel. Both fists are closed around the long grip in front of her breastbone, the right one on top, and hold a blade taller than she is upright at half an arm’s length. It is heavy. Her back leans away from it by a few degrees, the elbows press into the ribs and the shoulders stay low. Stretch the neck and lift the chin a little, because the eyes have already climbed a hand’s width above the guard. Nothing moves except the muscle in the right forearm.
+
+APPEARANCE
+A lean adult woman of about thirty, narrow and hard in outline, with ropes of muscle from the elbow to the wrist. Light skin under an even layer of soot, cleaner in a band across the eyes where the goggles sit at other times. Small burns, old and pale, dot both forearms. A long jaw, hollow cheeks and a straight back.
+
+EXPRESSION
+The mouth is shut firmly, and one muscle shows at the corner of the jaw. The brows are down, close to the eyes, without anger. The near eye is wide open and does not blink against the heat. She reads the steel the way other people read the last line of a letter. The answer is good. No part of her face says so, apart from the lids, which have relaxed by a hair.
+
+HAIR
+Long brown hair, loose and heavy, pushed behind the right ear so that it cannot hang into the work. It falls down the back to the shoulder blades in uneven lengths. Heat from the furnace lifts the front pieces and carries them away from the fire, toward frame left. Every hair that stands off the outline glows orange for half of its length.
+
+EYES & FACE
+Amber-orange eyes, and the furnace makes the near one almost transparent around a small black pupil. Thick dark brows, the right one broken by a bare spot. A narrow, straight nose and thin, dry lips. Soot lies in the crease beside the nostril. One thin, crooked line of light runs over the cheekbone toward the lens.
+
+CLOTHING
+A heavy apron of brown leather hangs from two short straps over a black short-sleeved shirt. Years of heat have stiffened it, and it bends in three broad planes from the chest to the raised knee. Steel buttons hold the straps. A round maker’s stamp without letters is pressed into the bib. A tear at the hip has been closed with brass wire in short, even stitches. The shirt is thin cotton, gray at the shoulders from washing and damp along the spine. Black work trousers, patched on the standing knee, and a high boot with a scorched toe on the block.
+
+ACCESSORIES
+Welding goggles sit high on the forehead, orange lenses in a black frame, a row of blunt spikes along the strap. Each lens carries the furnace as a small bright coin. Thick fingerless gloves in scuffed hide. A plain steel watch on the right wrist, worn over the edge of the glove, its glass turned toward the fire. No jewelry and no mask. The hammer is out of reach, and she does not need it any longer.
+
+CAMERA
+Bring a 50 mm lens to the height of her elbow and stand exactly opposite the furnace, so that the blade falls on the middle of the sheet. Crop just below the standing knee. Focus on the near eye and on the seam in the steel, which lie at the same distance.
+
+SETTING
+A repair stall at the far end of the Underpass, the deepest shop in District 5. An iron furnace is built into the brick wall behind her, and its round door stands open. The mouth is as wide as her stretched arm is long. Tongs and hammers hang on the bricks at frame left, each over its own painted outline. At frame right a shelf holds finished jobs wrapped in oilcloth. No customer and no counter.
+
+LIGHTING
+The furnace does nearly all of it. Its mouth is a full disc of orange and white behind the blade and the profile, and everything in front of it goes dark with a burning edge. Draw the nose, the lips and the chin in one unbroken bright line. The near side of her gets only what the brick gives back, a deep red, enough to read the eye and the hands. The steel stays black from the guard upward. A thin seam of brass crosses it at the height of her eyes and shines from the front alone, never from behind.
+
+PHOTO EDIT
+Let the center of the fire burn out to white and keep its rim orange. A third of the creases in the leather may sink into black. Hold the brass yellower than the fire behind it, so that nobody mistakes one for the other. The eye toward us keeps its full color and one small point of light. No smoke in front of the face.
+
+COMPOSITION
+Put the blade on the center axis, upright, from the lower third to the top trim. The furnace is a circle centered on it. She stands in the left half, her profile cutting into the circle, the raised knee crossing under the blade to the right. That leaves the right half of the fire empty, a place for the eye to rest. Her forehead lies just above the middle of the sheet.
+
+POSTER DESIGN
+Soot black, furnace orange, leather brown and a thread of brass. The design consists of a line that divides and a line that joins. The blade divides the sheet in two. The brass joins whatever has been broken, and it always runs in the same short zigzag. Leave out flames as ornament, cogwheels and rust textures.
+
+MASTHEAD
+Run “MIRELA QUINCE” across the upper fifth in one line, six letters on each side of the blade. Use tall, plain capitals with square ends, spaced so that both words come out equally wide. Fill them with bright furnace orange, outline them in black and leave out any shadow, because the light stands behind them. The Q has been broken. A crack runs through its bowl from the upper left to the tail, closed with a zigzag of brass. The A and the Q keep the same distance from the steel, two fingers each. Leave the width of one letter I free inside the trim on both sides.
+
+PORTRAIT OVERLAP
+The blade is the only thing that enters the lettering. It passes upward through the space between the two words and leaves the sheet at the top, so its point is not seen. The goggles stop a hand’s width under the R and the E.
+
+GRAPHIC EFFECTS
+Print the disc of the furnace with a fine radial grain, as if somebody had scratched it outward from the center with a needle. It stops a finger’s width before the profile and leaves a clean glowing line there. The right half shows it more strongly than the left. None of it may appear on the blade, the skin or the letters.
+
+DETAIL AT CLOSE RANGE
+The brass in the sword has been filed so flat that a fingernail would not find it. Her thumb has left a clean oval in the soot on the grip. One of the painted outlines on the wall has no hammer. The bright line on her cheekbone has a corner in it. It is the shape of the crack in the glass of her watch, the only broken thing in the shop that nobody has brought in for repair.
+
+READING ORDER
+The black blade comes first, then the burning profile beside it. Her eye leads back to the brass seam, which lets nothing through. Only then does the thin line on her cheek ask where it comes from. The answer sits on her right wrist.
+
+PRINT FINISH
+Heavy black-dyed stock, printed from dark to light, with the fire in two layers of opaque orange and one of white. A single strip of brass foil for the seam in the sword and the one in the Q. One adult, one portrait. The lettering keeps away from her eyes, her mouth and both fists. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+85   Maribel Santos
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+Nobody has ordered yet. She knows who comes at this hour and what they will say, and the ladle is already out of the pot. The broth is in the air, and she is not even looking at it. Every full bowl on the counter holds a small gold moon. The last one in the row has been waiting the longest.
+
+POSE
+She has thrown the broth, and it is still flying. The right arm has finished its swing high at frame left, elbow bent, wrist turned over, the long ladle tipped toward the sky. The left arm reaches low to frame right and holds a bowl on four fingertips, the thumb clear of the rim. Between them the broth hangs in one smooth golden arc and has just found the bowl. The hips have gone to the right to meet it, and the weight has followed them onto the left leg. Lean the ribs the other way, so that the whole body makes a shallow S behind the arc. Turn the head away from all this, toward the far end of the counter at frame right, and lower it a little.
+
+APPEARANCE
+An adult woman in her late thirties, full and strong in build, with round shoulders, solid forearms and a broad, comfortable stance. Warm brown skin with a light sheen from the pots. A round face with firm cheeks and fine lines at the outer corners of the eyes. The raised sleeve has slid down and shows the strength in the upper arm.
+
+EXPRESSION
+She is talking. The lips are parted in the middle of a word, and the left corner is already on its way into a smile. The brows are lifted together, friendly and a little strict. Mothers make that face when somebody claims not to be hungry. Her eyes have gone to the last stool in the row and stay there.
+
+HAIR
+Black hair, thick and slightly wavy, pulled up into a practical bun. A dark cloth is tied around it and knotted above the nape. One white streak, two fingers wide, starts at the left temple and runs back under the cloth. Steam and work have loosened three or four strands, and they stick to the temple and the neck in small curves.
+
+EYES & FACE
+Deep brown eyes, nearly black in the shade and lit to amber by the lantern. Full dark lashes, broad brows with a soft arch. A short, rounded nose and full lips in their own dark rose. Two laugh lines frame the mouth. A little flour has stayed on the right cheekbone, in the shape of the back of a hand.
+
+CLOTHING
+A dark robe in heavy cotton, crossed high at the chest, with wide sleeves folded back to the elbows. Over it hangs a brown apron printed with a faint pattern of leaves and stems, its lower half darkened by years of wiping hands. A yellow sash, a hand wide, holds both at the waist and is tied at the front in a flat bow. Its ends swing with the hips. On the left shoulder lies a white kitchen towel, folded lengthwise, and in spite of everything it has not slipped. The lantern turns the folds of the robe from black to a deep plum.
+
+ACCESSORIES
+The ladle has a cup of beaten iron and a wooden handle as long as her forearm, dark where the hand goes. The bowl on her fingertips is cream-colored, with a green rim and one small chip. Small gold hoops in both ears. A plain matchbox and a bunch of dried chilies are tucked into the sash.
+
+CAMERA
+Stand where a guest would sit, with a 35 mm lens just above the rims of the bowls. Their row runs along the lower edge of the picture from left to right and gets smaller toward the last stool. Crop her at the thighs, where the counter hides the rest. Focus on the face and let the sharpness carry to the farthest bowl. The nearest one, at frame left, is a warm blur.
+
+SETTING
+A food stall on a corner in District 6, long after midnight. The counter is one thick plank. Two iron pots steam behind it at frame left over a blue ring of gas. A single paper lantern hangs from the roof beam at upper right, under a sky full of stars. Five bowls stand in a row, and no two are alike, a blue one, a dented tin one, one with a mended foot. At the far right end a stool has been pulled out. It is empty, and so is the street.
+
+LIGHTING
+One paper lantern gives the light. It hangs above the counter, slightly in front of her, and pours warm gold over the face, the towel and the raised arm. The arc of broth is the brightest shape in the picture, because the light goes straight through it. In every full bowl the lantern appears again as a small round moon. From behind comes the blue of a clear night, thin and cold, along the shoulders and the bun. Steam from the pots takes the gold below and the blue above, and the change happens at the height of her ear.
+
+PHOTO EDIT
+Her skin stays a deep, warm brown, and the lantern must not turn it orange. The broth is golden and clear. Separate the black hair from the night sky with the thin blue edge alone. Give each eye one round light, the same shape as the moons in the bowls. Leave the single drop that has missed and sits on the plank.
+
+COMPOSITION
+The arc makes the picture. It starts at upper left, passes in front of the apron and ends at lower right, and the row of bowls continues it along the counter. Her face stands above the middle of the curve and looks toward its end. The upper quarter is only dark sky.
+
+POSTER DESIGN
+Night blue, lantern gold, clay brown and the yellow of the sash. The design knows one shape, the round light that floats in a full bowl. It may sit in a bowl, in an eye or in a letter. An empty bowl stays dark. Leave out chopsticks, menus, price signs and curls of cartoon steam.
+
+MASTHEAD
+Set “MARIBEL SANTOS” in two lines in the upper fifth, in round, sturdy capitals with the soft ends of a brush. Cream letters, a clay-brown outline and a deep blue shadow to the lower right. Stretch the second word until it is as wide as the first. Its O is a bowl seen from above. Fill the opening with clear broth and float the small moon of the lantern in it, slightly off center. All other letters stay plain. A thin line of steam rises from the O and ends in the gap between the lines. Leave a finger’s width free inside the trim on either side.
+
+PORTRAIT OVERLAP
+Ladle, bun and lantern all end below the second line, with a strip of dark sky as high as her hand above them. Only steam goes higher. It passes behind the first S of the lower word and thins out before it reaches the upper one. Nothing solid covers any letter.
+
+GRAPHIC EFFECTS
+Turn the stars into a very fine grid of dots, all of the same size, with some of them missing, so that the sky does not look printed at first sight. The grid ends at the roof beam. Steam wipes it away wherever it rises. No dots on the lettering, the broth or her skin.
+
+DETAIL AT CLOSE RANGE
+The plank has a shallow dip in front of every stool, worn by years of elbows. One chili is missing from the bunch in her sash. A moth has settled on the paper lantern and shows as a small shadow, and the same small shadow swims in each of the moons. Beside the last bowl, in front of the empty stool, lies a roll of clean bandage. It is meant for a shoulder that was still sore three weeks ago.
+
+READING ORDER
+The golden arc comes first and carries the gaze down to the bowl. From there the little moons lead along the counter, each smaller than the one before. Her eyes are already at the end of the row. A full bowl stands there, an empty stool, and something that is not food.
+
+PRINT FINISH
+Soft, slightly absorbent stock in a warm white. Gloss varnish on everything liquid, the arc, the broth in the bowls and the one in the letter, and on nothing else. Print the night in two blues. One adult cook, one portrait. The name stays clear of her eyes, her mouth and both hands. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+86   Mirek Velvet Kross
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMAT
+Masterpiece, best quality, ultra-detailed, sharp focus, clean expressive lineart, detailed material shading, subtle skin texture, individual hair strands, polished anime fashion illustration, natural adult proportions, high resolution, 8k, Rsty. Create one English-language Citadel Nine character portrait with a single adult character. Vertical 4:5, 1600 × 2000 px, full bleed, square to the viewer. The headings are instructions. Print only the one quoted string, once, without quotation marks.
+
+STORY
+The tall clock in the lounge has a loud voice, and tonight she has heard enough of it. One fingertip was all it took. The pendulum stands where she has stopped it, at the far end of its swing, and the evening waits with it. She has already turned away and seems not to care. The clock case knows better.
+
+POSE
+Let her stand beside the clock in her full height, hips toward frame left, the weight resting in the right hip. The left arm is stretched out level to frame right, through the open door of the clock case, and the tip of the middle finger holds a brass disc at the highest point of its swing. The other fingers are spread and relaxed. The right arm hangs, and its hand has gathered a fold of the long wrap. Both shoulders are low, the left one drawn back a little by the reach. Turn the head away from the arm, over the right shoulder, and tip it back by a few degrees.
+
+APPEARANCE
+A tall adult woman in her early thirties, full-figured and long in the limbs, who fills the height of the picture without effort. Pale, even skin with a cool undertone. Broad, smooth shoulders, a long neck and a spine that stays upright even now. The stretched arm makes one clean line from the collarbone to the fingertip, and nothing along it is tense.
+
+EXPRESSION
+The eyelids cover nearly half of the iris, and the gaze has wandered to frame left, to the dark end of the room. Both brows rest. The lips are closed and full, the corners level, with a faint pressure at the left one that could still become anything. It is the calm of a person who has never had to say a sentence twice.
+
+HAIR
+White hair with a breath of violet in the shadows, loose, in soft, wide waves that fall far past the waist. One half lies over the right shoulder in front. The other has slid down the back and swings free at frame right, under the outstretched arm. It has not finished moving, so the longest wave hangs in the same curve as the path of the pendulum. Blue light sits in the outer strands.
+
+EYES & FACE
+Violet eyes, dark at the rim and lighter around the pupil, under heavy lids with a fine smoky line. Long dark lashes and thin, pale brows. A straight, narrow nose, high cheekbones, lips in a muted plum. The skin is powdered to a soft matte, apart from one highlight on the lower lip.
+
+CLOTHING
+A floor-length evening dress in black satin, fastened behind the neck and gathered at the waist into a narrow band. The front is high and smooth. Below the band the cloth falls straight and heavy and breaks once over the right hip, where her weight rests. Every fold has a violet side and a blue side. A long wrap of thin violet silk has slipped from both shoulders to the elbows. One end is gathered in the right hand. The other has been drawn along by the reaching arm and hangs between her and the clock in a wide, shallow curve.
+
+ACCESSORIES
+Long gloves in dark silk reach past both elbows, smooth except for two creases at each wrist. A small choker of dark cloth flowers closes around the throat, five blossoms and one bud. The clock is taller than she is, black wood with a narrow glass door. Its brass disc is as large as her spread hand. The dial lies in shadow and has plain strokes in place of figures.
+
+CAMERA
+Put a 50 mm lens at the height of her waist, four steps back, without any tilt, so that the woman and the clock stand equally straight. Crop a hand above the hem. Focus on the fingertip and the face, which lie at the same distance. The arm of a low chair comes in at the lower left, out of focus.
+
+SETTING
+A private lounge in Casa Dourada, District 7, before the first guest. Dark paneled walls, a tall window at frame left with neon behind its closed curtain, one low chair in plum plush. The clock stands at frame right with its case open. Inside it, two chains and two weights hang beside the pendulum. On the back panel, years of swinging have kept a curved stripe free of dust.
+
+LIGHTING
+Two colors of night come through the curtain at frame left, a blue one and, lower down, a violet one. They travel along her from the right shoulder to the outstretched hand and get darker on the way. A small lamp burns inside the clock case, hidden by the frame of the door. It lights the brass from the side, and the brass throws one round gold spot onto the wall behind the clock. That spot and the disc are the only warm things in the room. Her hair takes whatever it is given, blue on the outside, violet within, and a thread of gold beside the reaching arm.
+
+PHOTO EDIT
+The satin needs hard, narrow highlights, the silk of the gloves soft and broad ones, and the plush of the chair none at all. White hair must not go gray, and its faint violet has to survive. Her skin stays pale and alive under the blue. A very light blur lies on the end of the longest wave of hair. Nothing else in the picture is moving.
+
+COMPOSITION
+Two uprights, the woman and the clock, and one level line between them, which is her arm. Under the arm the violet silk draws the arc that the pendulum is not allowed to finish. Her face comes above the middle and left of center, and it looks out toward the side with the most empty space. A wide field of dark paneling above both of them is kept for the name.
+
+POSTER DESIGN
+Black, cold violet, night blue and a single gold. The one figure in the design is a shallow arc, the path of a pendulum, and it may be drawn in silk, hair, dust or type. Gold belongs to the brass disc, to its light on the wall and to one letter. Leave out roses, masks, champagne and clock faces used as ornament.
+
+MASTHEAD
+Hang “MIREK VELVET KROSS” in two lines in the upper fifth, the first two words above, the last one large and centered below. Use slender capitals with fine, sharp serifs and a strong change of weight. Fill them with pale violet, give them a thin black outline and a night-blue shadow to the lower left. The lower line follows a shallow arc, its middle deeper than its ends, as if the word were hanging from two points. The O is a true circle, the size of the brass disc, and only that letter is gold. It sits at the lowest point, where the pendulum would hang if she let it go. Leave a finger’s width to the trim on both sides.
+
+PORTRAIT OVERLAP
+Hair, clock and lettering never meet. The top of the clock case ends a hand’s width under the last S, and her head stays as far under the K. The dark paneling between them is left completely empty, so that the lower line has room to hang.
+
+GRAPHIC EFFECTS
+Repeat the arc as three hair-thin lines in violet ink, one below the other, from the brass disc toward the left. They show where the pendulum would have swung. Each is fainter than the one above it, and the third breaks off behind her waist. None of them crosses the face, the hand or the letters.
+
+DETAIL AT CLOSE RANGE
+The fingertip has left a dull spot on the polished brass. One of the flowers at her throat is real, a small dark violet, still fresh. Where the lamplight reaches the floor of the clock case, behind the chains and the weights, stand two small glasses. Both have been filled, and exactly to the same height.
+
+READING ORDER
+First the white hair and the lowered eyes, which look away. The arm leads in the other direction, to the gold disc under one finger. From there the chains run down into the small lit space at the bottom of the case. Two glasses are waiting there.
+
+PRINT FINISH
+Smooth black stock with a silk surface. Print the violet and the blue as transparent inks, so that the satin keeps its depth. Gold foil on the disc and on the one letter. A clear gloss lies on the two glasses, small enough to be missed. One adult woman, one portrait. The lettering stays away from her eyes, her mouth and both hands. Print the name once and nothing else. Exclude extra people, captions, numbers, logos, watermarks, borders, tickets and mockup scenery.

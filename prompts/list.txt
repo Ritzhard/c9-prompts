@@ -1,15 +1,31 @@
-# One line for each prompt file, in the order the page shows them:
-# file name | name on the page | colour
-# Add "| pieces" at the end to give every section its own copy button.
+# This file tells the page what to show, in this order.
+#
+# [Name]                           starts a section
+# file | list | colour | version   adds a prompt file to a list in that section
+# SR = Costume | colour            names a rarity that stands in the headings of the files
+#
+# Files with the same list name share one list. If they have a version, or a rarity in
+# their headings, each person gets one card with a copy button for every version.
 
-1_Bespectacled_Sleepover.txt | Bespectacled Sleepover | #9a86d8
-2_Office_Romance.txt | Office Romance | #4a6fb5
-3_Oriental_Collection.txt | Oriental Collection | #c8372d
-4_Summer_Heartthrob.txt | Summer Heartthrob | #14a3a8
-5_Ballroom_Opulence.txt | Ballroom Opulence | #c2942f
-C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
+[C9]
 C9_Polished_57_Player_Prompts.txt | Player cards | #2f8f5b
-C9_NPC_Portrait_Prompts.txt | NPC portraits | #5b8fb0
-Character_Portraits_80_Looks_Only.txt | Portraits, looks only | #a2568f
+Character_Portraits_80_Looks_Only.txt | NPC portraits | #5b8fb0 | Looks only
+C9_NPC_Portrait_Prompts.txt | NPC portraits | #a2568f | With lore
 C9_World_Anvil_Headers_16x9.txt | World Anvil headers | #d9772b
-C9_Event_Fits_95_Women.txt | Event outfits | #8d6e55 | pieces
+1_Bespectacled_Sleepover.txt | Event cards | #9a86d8 | Bespectacled Sleepover
+2_Office_Romance.txt | Event cards | #4a6fb5 | Office Romance
+3_Oriental_Collection.txt | Event cards | #c8372d | Oriental Collection
+4_Summer_Heartthrob.txt | Event cards | #14a3a8 | Summer Heartthrob
+5_Ballroom_Opulence.txt | Event cards | #c2942f | Ballroom Opulence
+C9_Event_Group_Pictures_16x9.txt | Event group pictures | #d86a92
+
+[TCG]
+C = Chill | #7d889b
+R = Work or hobby | #3f7fc1
+SR = Costume | #8a5cc7
+UR = Grand version | #d98a1f
+SPR = Signature look | #d4488e
+TCG_1_Players_001-029.txt | Players | #2f8f5b
+TCG_2_Players_030-058.txt | Players | #2f8f5b
+TCG_3_NPCs_101-137.txt | NPCs | #5b8fb0
+TCG_4_NPCs_138-174.txt | NPCs | #5b8fb0
