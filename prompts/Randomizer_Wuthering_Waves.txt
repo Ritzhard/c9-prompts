@@ -1,0 +1,357 @@
+WUTHERING WAVES    /    31 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# WW 01 | Jinhsi | Jinzhou | female, unsure
+tag: (jinhsi \(wuthering waves\), wuthering waves:1.1),
+face: (light smile, closed mouth), (yellow eyes), (white hair, very long hair), (hair ornament, horn ornament), (eyelashes)
+clothes: (white dress, gold dress, long dress, wide sleeves, gold trim), (gloves, high heels)
+pose: (straight-on), standing, contrapposto, holding sword, sword, (light particles, dragon print)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, serene, regal, closed mouth), (yellow eyes, gold eyes), (white hair, very long hair, gold accents), (gold hair ornament, dragon horn ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and gold dress, long dress, wide sleeves, gold embroidery), (gloves, heels)
+creative pose: (from front), standing, graceful pose, holding sword, (golden light, dragon motif)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 02 | Changli | Jinzhou | female, unsure
+tag: (changli \(wuthering waves\), wuthering waves:1.1),
+face: (smirk, half-closed eyes), (yellow eyes, orange eyes), (red hair, white hair, long hair, two-tone hair), (hair ornament), (eyelashes)
+clothes: (chinese clothes, cleavage, side slit, wide sleeves), (gloves, high heels)
+pose: (straight-on), standing, contrapposto, holding sword, sword, (fire, chess piece)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (sly smile, half-closed eyes, alluring), (yellow eyes, orange eyes), (red hair, white hair, long hair, two-tone hair), (hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and white chinese outfit, cleavage, side slit, wide sleeves), (gloves, heels)
+creative pose: (from front), standing, elegant pose, holding sword, (flames, chess pieces)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# WW 03 | Jiyan | Jinzhou | male, unsure
+tag: (jiyan \(wuthering waves\), wuthering waves:1.1),
+face: (serious, closed mouth), (aqua eyes), (green hair, long hair, ponytail)
+clothes: (green coat, armor, gold trim), (gloves, boots)
+pose: (straight-on), standing, holding polearm, polearm, (spear, wind)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (serious expression, stern, closed mouth), (teal eyes), (green hair, dark green hair, long hair, ponytail), handsome
+creative body: (fair skin)
+creative clothes: (general's outfit, dark green coat, armor pieces, gold trim), (gloves, boots)
+creative pose: (from front, straight on), standing, general stance, holding polearm, (long spear, wind)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# WW 04 | Yinlin | Jinzhou | female, unsure
+tag: (yinlin \(wuthering waves\), wuthering waves:1.1),
+face: (smirk, teasing, half-closed eyes), (purple eyes), (red hair, long hair, braid), (eyelashes)
+clothes: (cleavage, gloves, puppet strings), (thighhighs, high heels)
+pose: (straight-on), standing, hand up, (puppet, lightning)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (sly smile, teasing, half-closed eyes), (purple eyes), (red hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and red outfit, cleavage, gloves, puppet strings), (thighhighs, heels)
+creative pose: (from front), standing, puppeteer pose, hand raised, (puppet, purple lightning)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# WW 05 | Calcharo | Jinzhou | male, unsure
+tag: (calcharo \(wuthering waves\), wuthering waves:1.1),
+face: (expressionless, scowl, closed mouth), (red eyes), (white hair, short hair, messy hair), (scar)
+clothes: (black coat, belt), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, greatsword, (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (cold expression, scowl, closed mouth), (red eyes), (white hair, short hair, messy hair), (scar)
+creative body: (fair skin)
+creative clothes: (black coat, mercenary outfit, belts), (gloves, boots)
+creative pose: (from front, straight on), standing, menacing stance, holding greatsword, (purple lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# WW 06 | Sanhua | Jinzhou | female, unsure
+tag: (sanhua \(wuthering waves\), wuthering waves:1.1),
+face: (closed mouth, cold), (blue eyes), (white hair, grey hair, long hair, braid), (eyelashes)
+clothes: (maid, gold trim), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, (ice crystal), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, cold, closed mouth), (blue eyes), (white hair, silver hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue outfit, maid-like outfit, gold trim), (gloves, boots)
+creative pose: (from front), standing, still, holding sword, (ice crystals), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 07 | Danjin | Jinzhou | female, safe, unsure
+tag: (danjin \(wuthering waves\), wuthering waves:1.1),
+face: (smile, determined, closed mouth), (red eyes), (white hair, long hair, ponytail), (eyelashes)
+clothes: (short dress, belt), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, determined, closed mouth), (red eyes), (white hair, long hair, ponytail), (red mark on face), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and black outfit, short dress, belts), (gloves, boots)
+creative pose: (from front), standing, ready stance, holding sword, (crimson energy), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# WW 08 | Baizhi | Jinzhou | female, unsure
+tag: (baizhi \(wuthering waves\), wuthering waves:1.1),
+face: (closed mouth), (blue eyes), (white hair, light blue hair, long hair), (glasses), (eyelashes)
+clothes: (long sleeves), (boots)
+pose: (straight-on), standing, contrapposto, (sparkle), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, quiet, closed mouth), (blue eyes), (white hair, light blue hair, long hair), (glasses), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue outfit, lab coat style, long sleeves), (boots)
+creative pose: (from front), standing, calm pose, (small floating creature, ice sparkles), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 09 | Camellya | Black Shores | female, unsure
+tag: (camellya \(wuthering waves\), wuthering waves:1.1),
+face: (smile, smirk, half-closed eyes), (red eyes), (black hair, white hair, long hair, two-tone hair), (eyelashes)
+clothes: (black dress, red dress, cleavage, floral print), (gloves, high heels)
+pose: (straight-on), standing, head tilt, holding sword, sword, (red petals, vines)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (playful smile, sly, half-closed eyes), (red eyes), (black hair, white hair, long hair, two-tone hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and red dress, cleavage, flower motifs), (gloves, heels)
+creative pose: (from front), standing, playful pose, holding sword, (red petals, thorny vines)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# WW 10 | Shorekeeper | Black Shores | female, unsure
+tag: (shorekeeper \(wuthering waves\), wuthering waves:1.1),
+face: (light smile, closed mouth), (yellow eyes), (black hair, very long hair, colored tips), (star hair ornament), (eyelashes)
+body: (pale skin)
+clothes: (white dress, black dress, long dress, star print), (gloves)
+pose: (straight-on), standing, contrapposto, own hands together, (butterfly), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, serene, closed mouth), (yellow eyes), (black hair, very long hair, blue hair tips), (star hair ornaments), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and black dress, long dress, starry pattern), (gloves)
+creative pose: (from front), standing, serene pose, hands together, (butterflies, starlight), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 11 | Carlotta | Rinascita | female, unsure
+tag: (carlotta \(wuthering waves\), wuthering waves:1.1),
+face: (light smile, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (hat), (eyelashes)
+clothes: (white dress, blue dress, cleavage, gold trim), (gloves, high heels)
+pose: (straight-on), standing, contrapposto, holding gun, gun, handgun, (ice crystal), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (elegant smile, confident, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue dress, cleavage, gold trim), (gloves, heels)
+creative pose: (from front), standing, elegant pose, holding pistol, (ice crystals), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# WW 12 | Rover (female) | Protagonist | female, unsure
+tag: (rover \(wuthering waves\), wuthering waves:1.1),
+face: (closed mouth), (yellow eyes), (black hair, long hair), (eyelashes)
+clothes: (long coat, gold trim), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (glowing), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, quiet, closed mouth), (yellow eyes), (dark hair, black hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and white outfit, long coat, gold trim), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, ready stance, holding sword, (glowing light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 13 | Rover (male) |  | male, unsure
+tag: (rover \(wuthering waves\), wuthering waves:1.1),
+face: (closed mouth), (yellow eyes), (black hair, short hair)
+clothes: (long coat, gold trim), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, (glowing), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, quiet), (yellow eyes), (dark hair, short hair)
+creative clothes: (black and white outfit, long coat, gold trim), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, holding sword, (glowing light), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 14 | Encore |  | female, safe, unsure
+tag: (encore \(wuthering waves\), wuthering waves:1.1),
+face: (grin), (pink eyes), (pink hair, twintails, hair ornament), (eyelashes)
+clothes: (white dress, pink dress, frills, ribbon), (boots)
+pose: (straight-on), standing, head tilt, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, energetic), (pink eyes), (pink hair, twintails, sheep-like hair ornaments), (eyelashes, eyebrows)
+creative clothes: (white and pink dress, frills, ribbons), (boots)
+creative pose: (from front), standing, playful pose, (two wool plush companions, flames), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# WW 15 | Verina |  | female, safe, unsure
+tag: (verina \(wuthering waves\), wuthering waves:1.1),
+face: (light smile, tareme), (green eyes), (white hair, long hair), (eyelashes)
+clothes: (white dress, green dress, cape)
+pose: (straight-on), standing, holding staff, staff, (flower), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (gentle smile, kind eyes), (green eyes), (white hair, long hair, flowers in hair), (eyelashes, eyebrows)
+creative clothes: (white and green botanist dress, cape)
+creative pose: (from front), standing, holding staff, (flowers, light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# WW 16 | Chixia |  | female, safe, unsure
+tag: (chixia \(wuthering waves\), wuthering waves:1.1),
+face: (grin), (yellow eyes), (orange hair, ponytail), (eyelashes)
+clothes: (jacket, shorts, belt), (boots)
+pose: (straight-on), standing, dual wielding, (handgun), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, energetic), (yellow eyes), (orange hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (patrol outfit, jacket, shorts, belts), (boots)
+creative pose: (from front), standing, dual wielding, (pistols), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# WW 17 | Yangyang |  | female, unsure
+tag: (yangyang \(wuthering waves\), wuthering waves:1.1),
+face: (light smile), (blue eyes), (white hair, long hair, blue streaks), (eyelashes)
+clothes: (white robe, blue robe, wide sleeves)
+pose: (straight-on), standing, holding sword, sword, (bird, wind), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, calm), (blue eyes), (white hair, long hair, blue streaks), (eyelashes, eyebrows)
+creative clothes: (white and blue robes, wide sleeves)
+creative pose: (from front), standing, holding sword, (birds, wind), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 18 | Taoqi |  | female, unsure
+tag: (taoqi \(wuthering waves\), wuthering waves:1.1),
+face: (sleepy, half-closed eyes), (purple eyes), (black hair, long hair), (eyelashes)
+clothes: (armor, gauntlets), (pauldrons, breastplate)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (sleepy expression, half-closed eyes), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (heavy armor, shield gauntlets), (pauldrons, gauntlets, breastplate)
+creative pose: (from front), standing, holding broadblade, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# WW 19 | Jianxin |  | female, unsure
+tag: (jianxin \(wuthering waves\), wuthering waves:1.1),
+face: (light smile), (brown eyes), (black hair, long hair, braid), (eyelashes)
+clothes: (robe), (long sleeves)
+pose: (straight-on), fighting stance, open hand, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, serene), (brown eyes), (black hair, long hair, braid), (eyelashes, eyebrows)
+creative clothes: (martial arts robes, white and red), (long sleeves)
+creative pose: (from front), fighting stance, open palm, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 20 | Zhezhi |  | female, unsure
+tag: (zhezhi \(wuthering waves\), wuthering waves:1.1),
+face: (shy, closed mouth), (blue eyes), (light blue hair, long hair), (eyelashes)
+pose: (straight-on), standing, holding brush, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (shy expression, quiet), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative clothes: (painter outfit, white and blue, ink-stained sleeves)
+creative pose: (from front), standing, holding brush, (ink creatures), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 21 | Xiangli Yao |  | male, unsure
+tag: (xiangli yao, wuthering waves:1.1),
+face: (closed mouth), (yellow eyes), (black hair, ponytail)
+body: (single mechanical arm)
+pose: (straight-on), standing, arm up, (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, intellectual), (yellow eyes), (black hair, ponytail)
+creative body: (mechanical arm)
+creative clothes: (scholar outfit)
+creative pose: (from front), standing, mechanical arm raised, (lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 22 | Lingyang |  | male, safe, unsure
+tag: (lingyang \(wuthering waves\), wuthering waves:1.1),
+face: (grin), (blue eyes), (white hair, short hair)
+clothes: (white jacket, blue shirt, pants)
+pose: (straight-on), fighting stance, (spirit), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (white hair, short hair), (lion dance motifs)
+creative clothes: (white and blue outfit, lion dance costume pieces)
+creative pose: (from front), fighting stance, (lion spirit), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 23 | Aalto |  | male, unsure
+tag: (aalto \(wuthering waves\), wuthering waves:1.1),
+face: (smirk), (blue eyes), (blonde hair, short hair)
+clothes: (jacket, scarf), (boots)
+pose: (straight-on), standing, holding gun, gun, handgun, (fog), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (sly smile, relaxed), (blue eyes), (blonde hair, short hair)
+creative clothes: (casual jacket, scarf), (boots)
+creative pose: (from front), standing, holding pistol, (mist), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 24 | Mortefi |  | male, unsure
+tag: (mortefi \(wuthering waves\), wuthering waves:1.1),
+face: (serious, glasses), (red eyes), (black hair, short hair)
+clothes: (coat, long coat, gloves), (long sleeves)
+pose: (straight-on), standing, dual wielding, (handgun, fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (stern expression, glasses), (red eyes), (dark hair, short hair)
+creative clothes: (dark coat, long coat, gloves), (long sleeves)
+creative pose: (from front), standing, dual wielding, (pistols, flames), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 25 | Phoebe |  | female, safe, unsure
+tag: (phoebe \(wuthering waves\), wuthering waves:1.1),
+face: (light smile), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (nun, veil)
+pose: (straight-on), standing, praying, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, devout), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold nun-like outfit, veil)
+creative pose: (from front), standing, prayerful pose, (light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# WW 26 | Zani |  | female, unsure
+tag: (zani \(wuthering waves\), wuthering waves:1.1),
+face: (closed mouth, half-closed eyes), (grey eyes), (black hair, short hair), (eyelashes)
+clothes: (black suit, jacket)
+pose: (straight-on), fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (calm expression, tired), (grey eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative clothes: (black office suit, jacket)
+creative pose: (from front), fighting stance, (light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# WW 27 | Cartethyia |  | female, safe, unsure
+tag: (cartethyia \(wuthering waves\), wuthering waves:1.1),
+face: (light smile), (blue eyes), (blonde hair, very long hair), (eyelashes)
+clothes: (white dress, blue dress, armor)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gentle smile, serene), (blue eyes), (blonde hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue dress, armor pieces)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, adult woman, colored extremities
+
+# WW 28 | Ciaccona |  | female, unsure
+tag: (ciaccona \(wuthering waves\), wuthering waves:1.1),
+face: (light smile), (purple eyes), (black hair, long hair), (eyelashes)
+clothes: (bard, cape)
+pose: (straight-on), standing, holding instrument, instrument, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, musician), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (bard outfit, cape)
+creative pose: (from front), standing, holding instrument, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# WW 29 | Brant |  | male, unsure
+tag: (brant \(wuthering waves\), wuthering waves:1.1),
+face: (grin), (yellow eyes), (orange hair, short hair)
+clothes: (coat, hat), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (dramatic grin, pirate captain), (yellow eyes), (orange hair, short hair)
+creative clothes: (pirate captain coat, hat), (long sleeves)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# WW 30 | Cantarella |  | female, unsure
+tag: (cantarella \(wuthering waves\), wuthering waves:1.1),
+face: (smirk), (purple eyes), (purple hair, long hair), (eyelashes)
+clothes: (purple dress, black dress)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, elegant), (purple eyes), (purple hair, long hair), (eyelashes, eyebrows)
+creative clothes: (purple and black dress, jellyfish motifs)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# WW 31 | Phrolova |  | female, unsure
+tag: (phrolova \(wuthering waves\), wuthering waves:1.1),
+face: (sad smile, conductor), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (black dress, red dress, hat)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (melancholic smile, conductor), (red eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and red gothic dress, hat)
+creative pose: (from front), standing, conducting pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities

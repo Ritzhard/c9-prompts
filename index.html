@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Copy Citadel Nine image prompts with one click.">
-<title>Citadel Nine prompts</title>
+<meta name="description" content="Image prompts to copy with one click, and a randomizer for new ones.">
+<title>Genning Standards</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c8372d' d='M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6z'/%3E%3Cpath stroke='%23fff' stroke-width='2' stroke-dasharray='3 2.4' d='M20 8v16'/%3E%3C/svg%3E">
 <style>
 * { box-sizing: border-box; }
@@ -43,8 +43,9 @@
 }
 
 body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.45 system-ui, "Segoe UI", sans-serif; }
-button, input, select { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 h1, h2, h3 { margin: 0; font-family: var(--names); font-weight: 600; line-height: 1.15; text-wrap: balance; }
 ul { margin: 0; padding: 0; list-style: none; }
@@ -54,45 +55,49 @@ ul { margin: 0; padding: 0; list-style: none; }
 .side { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 16px 16px 4px; }
 .side h1 { font-size: 1.5rem; margin-right: auto; }
 .lists { display: none; }
-.options { display: flex; align-items: center; gap: 16px; min-height: 32px; font-size: .925rem; }
-.options label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.options { order: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; font-size: .925rem; }
+.options > span { display: flex; align-items: center; gap: 12px; min-height: 32px; }
+.options label { display: flex; align-items: center; gap: 8px; white-space: nowrap; cursor: pointer; }
 .options input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
 .plain { padding: 4px 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; }
 
-.tabs { flex: 1 0 100%; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: 11px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
-.tabs a { display: flex; align-items: baseline; justify-content: center; gap: 8px; min-height: 42px; padding: 7px 12px; border-radius: 8px; color: inherit; font: 600 1.25rem/1.3 var(--names); text-decoration: none; }
+.tabs { flex: 1 0 100%; display: flex; gap: 4px; padding: 4px; border-radius: 11px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.tabs a { flex: 1 1 auto; display: grid; align-content: center; justify-items: center; min-height: 50px; padding: 5px 4px; border-radius: 8px; color: inherit; font: 600 1.12rem/1.2 var(--names); text-decoration: none; }
 .tabs a:hover { background: color-mix(in srgb, var(--card) 55%, transparent); }
 .tabs a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.tabs .count { min-height: 1.25em; font-size: .8rem; line-height: 1.25; }
 
 main { padding: 0 16px; }
 .tools { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; background: var(--page); }
-.tools input, .tools select { height: 46px; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
-.tools input { flex: 1 1 50%; padding: 0 12px; }
-.tools select { flex: 1 1 40%; padding: 0 8px; text-overflow: ellipsis; }
-.versions { flex: 1 0 100%; display: flex; gap: 6px; margin: 0 -16px; padding: 3px 16px; overflow-x: auto; scrollbar-width: none; }
-.versions button { flex: none; display: flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 13px; border: 1px solid var(--line); border-radius: 19px; background: var(--card); font-size: .925rem; white-space: nowrap; }
-.versions button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
-.versions .every::before { content: none; }
-.versions button:hover { border-color: var(--soft); }
-.versions button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-tint); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 600; }
+#find, #pick { height: 46px; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+#find { flex: 1 1 50%; padding: 0 12px; }
+#pick { flex: 1 1 40%; padding: 0 8px; text-overflow: ellipsis; }
+.filters { order: 2; flex: 1 0 100%; display: flex; gap: 6px; margin: 0 -16px; padding: 3px 16px; overflow-x: auto; scrollbar-width: none; }
+.filters button { flex: none; display: flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 13px; border: 1px solid var(--line); border-radius: 19px; background: var(--card); font-size: .925rem; white-space: nowrap; }
+.filters button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.filters .every::before { content: none; }
+.filters button:hover { border-color: var(--soft); }
+.filters button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-tint); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 600; }
 .note { max-width: 60ch; margin: 24px 0; }
 .note input { display: block; margin-top: 14px; }
+.note a { color: inherit; }
 
 @media (min-width: 900px) {
   .frame { display: grid; grid-template-columns: 276px minmax(0, 1fr); max-width: 1600px; margin: 0 auto; }
-  .side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; flex-flow: column nowrap; align-items: stretch; gap: 18px; padding: 22px 12px 22px 24px; }
-  .side h1 { margin: 0 0 0 10px; font-size: 1.7rem; }
-  .tabs { flex: none; }
+  .side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; flex-flow: column nowrap; align-items: stretch; gap: 16px; padding: 22px 12px 18px 24px; }
+  .side h1 { margin: 0 0 0 10px; font-size: 1.6rem; white-space: nowrap; }
+  .tabs { flex: none; display: grid; grid-template-columns: 1fr 1fr; }
   .lists { display: block; }
-  .options { justify-content: space-between; margin: 0 10px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .tools .options { margin-left: auto; gap: 2px 22px; }
   .tools { padding: 20px 0 12px; }
-  .tools select { display: none; }
-  .tools input { flex: 0 1 460px; }
-  .versions { flex-wrap: wrap; margin: 0; padding: 3px 0; overflow: visible; }
+  #pick { display: none; }
+  #find { flex: 0 1 460px; }
+  .filters { flex-wrap: wrap; margin: 0; padding: 3px 0; overflow: visible; }
   main { padding: 0 24px 0 16px; }
 }
 
 .lists a { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 7px; color: inherit; text-decoration: none; }
+.lists .many a { padding-block: 3px; }
 .lists a::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--accent); }
 .lists a:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .lists a[aria-current] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
@@ -106,15 +111,16 @@ main { padding: 0 16px; }
 .progress { color: var(--soft); font: 400 .925rem system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 305px), 1fr)); gap: 10px; }
 
-.ticket { position: relative; overflow: hidden; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.ticket { position: relative; overflow: hidden; border-radius: 8px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); content-visibility: auto; contain-intrinsic-size: auto 66px; }
 .ticket :focus-visible { outline-offset: -4px; }
 .single { display: grid; grid-template-columns: minmax(0, 1fr) 96px; min-height: 66px; }
-.single .open, .who { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; padding: 9px 12px; }
 .open { border: 0; background: none; text-align: left; }
-.num { grid-row: span 2; padding-top: .22em; color: var(--soft); font: 400 .85rem/1.45 system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.single .open, .who { display: grid; align-content: center; padding: 9px 12px; }
+.numbered { grid-template-columns: 2.1rem minmax(0, 1fr); }
+.num { grid-row: span 3; padding-top: .22em; color: var(--soft); font: 400 .85rem/1.45 system-ui, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
 .name { font: 600 1.18rem/1.2 var(--names); overflow-wrap: anywhere; }
 .title { color: var(--soft); font-size: .9rem; line-height: 1.3; overflow-wrap: anywhere; }
-.open:hover .name, .open:hover .tag { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.open:hover .name, .row .open:hover > :first-child { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 /* The copy button is the ticket's tear-off stub. */
 .copy { position: relative; border: 0; border-left: 2px dashed var(--line); background: none; color: var(--accent-ink); font: 600 1.08rem var(--names); }
@@ -124,7 +130,7 @@ main { padding: 0 16px; }
 .copy:hover, .done > .copy { background: var(--accent-tint); }
 .done > .open { opacity: .6; }
 
-/* One person, several versions: a strip of tickets under one name. */
+/* One person, several prompts: a strip of tickets under one name. */
 .set { align-self: start; }
 .who { padding: 10px 12px 8px; }
 .row { display: grid; grid-template-columns: minmax(0, 1fr) 84px; min-height: 40px; border-top: 1px solid var(--line); }
@@ -132,6 +138,8 @@ main { padding: 0 16px; }
 .row .open:has(.code) { grid-template-columns: 2.4rem minmax(0, 1fr); align-items: baseline; }
 .row .copy { font-size: 1rem; }
 .tag { color: var(--accent-ink); font: 600 1rem/1.3 var(--names); }
+.title .tag { font-size: .96rem; white-space: nowrap; }
+.title .accented .tag { margin-right: 8px; }
 @media (pointer: coarse) { .row { min-height: 46px; } }
 
 .hit { animation: hit .4s ease-out; }
@@ -141,53 +149,72 @@ main { padding: 0 16px; }
 /* ---- bar at the bottom ---- */
 .bar { position: sticky; bottom: 0; z-index: 2; display: flex; align-items: center; gap: 8px 16px; margin: 0 -16px; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--bar); color: var(--on-bar); }
 .bar p { flex: 1 1 0; min-width: 0; margin: 0; overflow-wrap: anywhere; }
-.bar .next { flex: 0 1 auto; min-width: 0; min-height: 46px; max-width: 60%; padding: 0 18px; overflow: hidden; border: 0; border-radius: 8px; background: var(--on-bar); color: #1a2130; font: 600 1.1rem var(--names); text-overflow: ellipsis; white-space: nowrap; }
+.bar .solid { background: var(--on-bar); color: #1a2130; }
 .bar :focus-visible { outline-color: #8fb0ff; }
-@media (max-width: 899px) { .bar .next { padding: 6px 14px; font-size: 1rem; line-height: 1.2; white-space: normal; } }
+#next { flex: 0 1 auto; min-width: 0; max-width: 60%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rolls { display: flex; gap: 8px; }
+@media (max-width: 899px) {
+  .bar #next { padding: 6px 14px; font-size: 1rem; line-height: 1.2; white-space: normal; }
+  .rolling { flex-wrap: wrap; }
+  .rolling .rolls { flex: 1 0 100%; }
+  .rolling .rolls button { flex: 1; }
+}
 @media (min-width: 900px) { .bar { bottom: 14px; margin: 0 0 14px; padding: 10px 10px 10px 18px; border-radius: 12px; box-shadow: 0 12px 0 10px var(--page); } }
 
 /* ---- reading a prompt ---- */
 dialog { width: min(780px, 100vw); max-width: none; height: 88dvh; max-height: none; padding: 0; border: 0; border-radius: 12px; background: var(--card); color: var(--ink); }
 dialog::backdrop { background: rgb(10 13 19 / .6); }
 dialog[open] { display: flex; flex-direction: column; }
-dialog header, dialog footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; }
+dialog header, dialog footer { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 20px; }
 dialog header { border-bottom: 1px solid var(--line); }
-dialog footer { border-top: 1px solid var(--line); }
+dialog footer { flex-wrap: wrap; border-top: 1px solid var(--line); }
 dialog h2 { font-size: 1.5rem; }
-dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem; }
+dialog header p { margin: 2px 0 0; color: var(--soft); font-size: .925rem; }
 .text { flex: 1; overflow-y: auto; padding: 4px 20px 20px; }
-.text h3 { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 2px; font-size: .95rem; color: var(--accent-ink); }
-.text p { max-width: 70ch; margin: 0; white-space: pre-wrap; }
+.text h3 { display: flex; align-items: center; gap: 4px; margin: 18px 0 2px; font-size: .95rem; color: var(--accent-ink); }
+.text h3 span { flex: 1; }
+.text p { max-width: 70ch; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .text p:first-child { margin-top: 14px; }
-.solid { min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: var(--ink); color: var(--page); font: 600 1.05rem var(--names); }
+.solid { min-height: 46px; padding: 0 18px; border: 0; border-radius: 8px; background: var(--ink); color: var(--page); font: 600 1.1rem var(--names); }
+.quiet { min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px; background: none; font: 600 1.05rem var(--names); }
+.quiet:hover { border-color: var(--soft); }
 .small { min-height: 32px; padding: 0 8px; border: 0; border-radius: 6px; background: none; color: var(--soft); font: 400 .875rem system-ui, "Segoe UI", sans-serif; text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 899px) { dialog { height: 100dvh; margin: 0; border-radius: 0; } }
+#extras { height: auto; max-height: 100dvh; }
+#extras textarea { display: block; width: 100%; margin-top: 4px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--page); line-height: 1.4; resize: vertical; }
+@media (max-width: 899px) {
+  dialog { height: 100dvh; margin: 0; border-radius: 0; }
+  #r-copy { flex: 1 0 100%; }
+  dialog .rolls { flex: 1; }
+  dialog .rolls button { flex: 1 1 auto; padding: 0 8px; }
+}
 </style>
 </head>
 <body>
 <div class="frame">
-  <header class="side">
-    <h1>Citadel Nine prompts</h1>
+  <header class="side" id="side">
+    <h1>Genning Standards</h1>
     <nav class="tabs" id="tabs" aria-label="Sections"></nav>
     <nav class="lists" aria-label="Prompt lists"><ul id="lists"></ul></nav>
-    <div class="options">
-      <label><input type="checkbox" id="hide"> Hide copied</label>
-      <button type="button" class="plain" id="clear" hidden>Clear ticks</button>
+    <div class="options" id="options">
+      <span><label><input type="checkbox" id="hide"> Hide copied</label><button type="button" class="plain" id="clear" hidden>Clear ticks</button></span>
+      <span class="character" hidden><label><input type="checkbox" id="danbooru"> Danbooru tags only</label></span>
+      <span class="character" hidden><label><input type="checkbox" id="quality"> Add quality tags</label><button type="button" class="plain" id="edit">Edit</button></span>
     </div>
   </header>
 
   <main>
-    <div class="tools">
+    <div class="tools" id="tools">
       <select id="pick" aria-label="Prompt list"></select>
-      <input type="search" id="find" placeholder="Name or title" aria-label="Search a name or title" autocomplete="off" spellcheck="false">
-      <div class="versions" id="versions" role="group" aria-label="Versions" hidden></div>
+      <input type="search" id="find" aria-label="Search" autocomplete="off" spellcheck="false">
+      <div class="filters" id="filters" role="group" aria-label="Show only" hidden></div>
     </div>
     <div class="note" id="note">Loading the prompts…</div>
     <div id="out"></div>
     <div class="bar" id="bar" hidden>
-      <p id="said" role="status">Press Copy, then paste into the other site.</p>
+      <p id="said" role="status"></p>
       <button type="button" class="plain" id="undo" hidden>Undo</button>
-      <button type="button" class="next" id="next"></button>
+      <button type="button" class="solid" id="next" hidden></button>
+      <div class="rolls" id="rolls" hidden><button type="button" class="solid random">Random</button><button type="button" class="solid mix">True random</button></div>
     </div>
   </main>
 </div>
@@ -195,58 +222,126 @@ dialog header p, .size { margin: 2px 0 0; color: var(--soft); font-size: .925rem
 <dialog id="reader" class="accented" aria-labelledby="r-name">
   <header>
     <div><h2 id="r-name"></h2><p id="r-about"></p></div>
-    <button type="button" class="small" id="r-close">Close</button>
+    <button type="button" class="small close">Close</button>
   </header>
   <div class="text" id="r-text" tabindex="0"></div>
   <footer>
     <button type="button" class="solid" id="r-copy">Copy whole prompt</button>
-    <span class="size" id="r-size"></span>
+    <div class="rolls" id="r-rolls"><button type="button" class="quiet" id="back">Back</button><button type="button" class="quiet random">Random</button><button type="button" class="quiet mix">True random</button></div>
   </footer>
+</dialog>
+
+<dialog id="extras" aria-labelledby="e-name">
+  <header>
+    <h2 id="e-name">Quality tags and negative prompt</h2>
+    <button type="button" class="small close">Close</button>
+  </header>
+  <div class="text">
+    <h3><span id="q-name">Quality tags, at the start of every prompt</span><button type="button" class="small" id="q-reset">Original text</button></h3>
+    <textarea id="q-text" rows="8" spellcheck="false" aria-labelledby="q-name"></textarea>
+    <h3><span id="n-name">Negative prompt</span><button type="button" class="small" id="n-reset">Original text</button><button type="button" class="small" id="n-copy">Copy</button></h3>
+    <textarea id="n-text" rows="4" spellcheck="false" aria-labelledby="n-name"></textarea>
+  </div>
 </dialog>
 
 <script>
 const $ = id => document.getElementById(id);
+const every = selector => document.querySelectorAll(selector);
 const RULE = /^\u2501{10,}\s*$/;        // the ━━━━ lines around each heading
 const HEAD = /^[A-Z][A-Z &]+$/;         // section names such as POSE or EYES & FACE
 
-const sections = [];                    // C9 and TCG, each with its lists
+const sections = [];                    // C9, TCG, Glenn and the randomizer, each with its lists
 const files = new Map();                // file name to its place on the page, for links from the older page
-let view = {};                          // { section, list, version }; no list or version means all of them
+let view = {};                          // { section, list, filter }; no list or filter means all of them
 let last = null;                        // the entry copied most recently
 let cleared = [];                       // ticks that Undo can bring back
 
-const store = {
-  get(key, otherwise) { try { return JSON.parse(localStorage.getItem(key)) ?? otherwise; } catch { return otherwise; } },
-  set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
-};
-const copied = new Set(store.get('c9-copied', []));
+function saved(key, value) {
+  try { return value === undefined ? localStorage.getItem(key) : localStorage.setItem(key, value); } catch { return null; }
+}
+const copied = new Set();
+try { for (const id of JSON.parse(saved('c9-copied')) ?? []) copied.add(id); } catch {}
 
 const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();   // Céline = celine
 const slug = text => fold(text).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const capital = text => text && text[0].toUpperCase() + text.slice(1);
+const pick = items => items[Math.floor(Math.random() * items.length)];
 
 function make(tag, props = {}, ...children) {
   const el = Object.assign(document.createElement(tag), props);
-  el.append(...children);
+  el.append(...children.filter(Boolean));
+  return el;
+}
+
+function tint(el, colour) {
+  el.style.setProperty('--accent', colour);
   return el;
 }
 
 /* ---------- reading the files ---------- */
 
-// Every prompt sits under a heading between two ━━━━ lines:
-//   "01   Artie   /   The Cape of Doom"   or, with a rarity,   "C9-001 SR   Artie   /   Phantom Thief"
+// Every parser returns prompts: { number, name, title, text } and, where there is one, a code such as SPR or Skimpy.
 function parseFile(text) {
   const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
-  const blocks = [];
-  for (let i = 1; i < lines.length - 1; i++) {
-    if (!RULE.test(lines[i - 1]) || !RULE.test(lines[i + 1]) || RULE.test(lines[i]) || !lines[i].trim()) continue;
-    let end = i + 2;
-    while (end < lines.length && !RULE.test(lines[end])) end++;
-    const [first, ...rest] = lines[i].trim().split(/\s{2,}\/\s{2,}/);
-    const [, number, code, name] = first.match(/^(\S*\d)(?: ([A-Z]+))?\s{2,}(.+)$/) || [, '', undefined, first];
-    blocks.push({ number, code, name, title: rest.join(' / '), text: lines.slice(i + 2, end).join('\n').trim() });
+  return lines.some(line => line.startsWith('creative ')) ? parseCharacters(lines) : parsePrompts(lines);
+}
+
+// Prompts stand under a heading between two ━━━━ lines:
+//   "01   Artie   /   The Cape of Doom"   or, with a rarity,   "C9-001 SPR   Artie   /   Encore of Evil"
+// Magazine covers have one ━━━━ line and more in their heading:
+//   "B24    /    Beatrice Glenn    /    TAKE    /    SECOND TURN    /    Suggestive"
+function parsePrompts(lines) {
+  const prompts = [], blurbs = new Map();
+  const top = lines.findIndex(line => RULE.test(line));
+  for (let i = 0; i < top; i++) {                          // a cover file starts with a list, a short line under each cover
+    const cover = lines[i].match(/^(?:\d+)?\s+([A-Z]\d+)\s{2,}/);
+    if (cover) blurbs.set(cover[1], lines[i + 1].trim());
   }
-  return blocks;
+  for (let i = top + 1; i < lines.length - 1; i++) {
+    if (!RULE.test(lines[i - 1]) || RULE.test(lines[i]) || !lines[i].trim()) continue;
+    const framed = RULE.test(lines[i + 1]);
+    const [first, ...rest] = lines[i].trim().split(/\s{2,}\/\s{2,}/);
+    if (!framed && rest.length < 4) continue;
+    const start = i + (framed ? 2 : 1);
+    let end = start;
+    while (end < lines.length && !RULE.test(lines[end])) end++;
+    const text = lines.slice(start, end).join('\n').trim();
+    if (framed) {
+      const [, number, code, name] = first.match(/^(\S*\d)(?: ([A-Z]+))?\s{2,}(.+)$/) || [, '', undefined, first];
+      prompts.push({ number, code, name, title: rest.join(' / '), text });
+    } else {
+      const [person, magazine, name] = rest;
+      prompts.push({ number: first, person, name, title: magazine, code: rest.at(-1), blurb: blurbs.get(first), text });
+    }
+  }
+  return prompts;
+}
+
+// "# GI 07 | Keqing | Liyue | female" starts a character, then come the parts as "face: ..." and "creative face: ...".
+// "outfit: name | clothes | pose" is another outfit of the same character and a prompt of its own.
+function parseCharacters(lines) {
+  const people = [];
+  for (const line of lines) {
+    if (line.startsWith('# ')) {
+      const [number, name, group = '', about = ''] = line.slice(2).split('|').map(part => part.trim());
+      const facts = about.split(', ');
+      people.push({ number, name, group, gender: facts[0], safe: facts.includes('safe'), single: !facts.includes('several people') && !facts.includes('unmixed'), unsure: facts.includes('unsure'), tag: '', note: '', wordings: [{ outfits: [] }, { outfits: [] }] });
+    }
+    const [, creative, key, value] = line.match(/^(creative )?(note|tag|face|body|clothes|pose|scene|outfit): (.*)$/) || [];
+    if (!key || !people.length) continue;
+    const who = people.at(-1), wording = who.wordings[creative ? 1 : 0];
+    if (key === 'note' || key === 'tag') who[key] = value;
+    else if (key !== 'outfit') wording[key] = value;
+    else {
+      const parts = value.split('|').map(part => part.trim());
+      const name = creative ? '' : parts.shift();          // the creative line leaves out the name
+      wording.outfits.push({ name, clothes: parts[0], pose: parts[1] });
+    }
+  }
+  return people.flatMap(who => [
+    { who, number: who.number, name: who.name, title: '', code: who.gender },
+    ...who.wordings[0].outfits.map((outfit, i) => ({ who, outfit: i, number: who.number, name: who.name, title: outfit.name, code: who.gender }))
+  ]);
 }
 
 function splitParts(text) {
@@ -259,32 +354,50 @@ function splitParts(text) {
   return parts.map(part => ({ head: part.head, text: part.lines.join('\n').trim() }));
 }
 
-// prompts/list.txt explains itself: [section], "SR = name | colour" and "file | list | colour | version"
-function parseIndex(text) {
-  const rows = [];
-  let section = 'Prompts', codes = new Map();
+// prompts/list.txt explains itself: [section], "SPR = Signature | colour" and "file | list | colour | version"
+function outline(text) {
+  let section, codes;
   for (const line of text.replace(/^\uFEFF/, '').split(/\r?\n/).map(line => line.trim())) {
     if (!line || line.startsWith('#')) continue;
     const heading = line.match(/^\[(.+)\]$/);
-    if (heading) { section = heading[1].trim(); codes = new Map(); continue; }
+    if (heading || !section) {
+      const name = heading?.[1].trim() ?? 'Prompts';
+      sections.push(section = { slug: slug(name), name, lists: [], rows: [] });
+      codes = [];
+      if (heading) continue;
+    }
     const [file, label, colour, version] = line.split('|').map(part => part.trim());
-    const code = file.match(/^([A-Z]+) = (.+)$/);
-    if (code) codes.set(code[1], { code: code[1], label: code[2], colour: label });
-    else rows.push({ section, codes, file, label, colour, version });
+    const code = file.match(/^([^=.]+) = (.+)$/);
+    if (code) { codes.push({ code: code[1], label: code[2], colour: label }); continue; }
+    const row = { file };
+    section.rows.push(row);
+    if (label === '-') { section.rolling = true; continue; }        // only body features for True random, not a list
+    const name = label || file.replace(/\.txt$/i, '').replace(/_/g, ' ');
+    row.list = section.lists.find(list => list.label === name);
+    if (!row.list) section.lists.push(row.list = { slug: slug(name), label: name, section, colour: colour || '#6b7684', filters: [...codes], items: [], people: new Map() });
+    if (version) row.list.filters.push(row.version = { code: version, label: version, colour });
+    files.set(file.replace(/\.txt$/i, ''), { section, list: row.list, filter: row.version });
   }
-  return rows;
+  for (const section of sections) {
+    section.count = make('span', { className: 'count' });
+    section.link = make('a', {}, section.name, section.count);
+    $('tabs').append(section.link);
+  }
 }
 
+// The section on show loads first, the others follow in the background.
 async function load() {
-  const get = async path => {
-    const answer = await fetch(path, { cache: 'no-cache' });
-    if (!answer.ok) throw new Error(path);
-    return answer.text();
+  const answers = new Map();
+  const get = path => {
+    if (!answers.has(path)) answers.set(path, fetch(path, { cache: 'no-cache' }).then(answer => answer.ok ? answer.text() : Promise.reject(new Error(path))));
+    return answers.get(path);
   };
-  let rows;
-  try { rows = parseIndex(await get('prompts/list.txt')); } catch { return askForFiles(); }
-  await Promise.all(rows.map(async row => { row.text = await get('prompts/' + encodeURIComponent(row.file)).catch(() => null); }));
-  build(rows);
+  try { outline(await get('prompts/list.txt')); } catch { return askForFiles(); }
+  choose();
+  for (const section of [view.section, ...sections.filter(section => section !== view.section)]) {
+    await Promise.all(section.rows.map(async row => { row.text = await get('prompts/' + encodeURIComponent(row.file)).catch(() => ''); }));
+    fill(section);
+  }
 }
 
 // A page opened straight from a folder may not read its neighbours, so ask for the files instead.
@@ -293,58 +406,57 @@ function askForFiles() {
   input.setAttribute('aria-label', 'Prompt files');
   input.onchange = async () => {
     const texts = new Map(await Promise.all([...input.files].map(async file => [file.name, await file.text()])));
-    const rows = parseIndex(texts.get('list.txt') ?? '').filter(row => texts.has(row.file));
-    texts.delete('list.txt');
-    for (const row of rows) { row.text = texts.get(row.file); texts.delete(row.file); }
-    build([...rows, ...[...texts].map(([file, text]) => ({ section: 'Other files', codes: new Map(), file, text }))]);
+    outline(texts.get('list.txt') ?? [...texts.keys()].join('\n'));
+    for (const section of sections) {
+      for (const row of section.rows) row.text = texts.get(row.file) ?? '';
+      fill(section);
+    }
   };
   $('note').replaceChildren('The prompt files didn’t load. If you’re online, reload the page. If you opened it from a folder on your computer, choose all the files in the “prompts” folder:', input);
 }
 
-/* ---------- sorting the prompts into sections and lists ---------- */
+/* ---------- sorting the prompts into lists ---------- */
 
-function build(rows) {
+let features = [];                      // body features that only True random uses
+
+function fill(section) {
   const failed = [];
-  for (const row of rows) {
-    const blocks = row.text ? parseFile(row.text) : [];
-    if (!blocks.length) { failed.push(row.file); continue; }
-    const file = row.file.replace(/\.txt$/i, '');
-    const label = row.label || file.replace(/_/g, ' ');
-
-    let section = sections.find(other => other.name === row.section);
-    if (!section) sections.push(section = { slug: slug(row.section), name: row.section, lists: [] });
-    let list = section.lists.find(other => other.label === label);
-    if (!list) section.lists.push(list = { slug: slug(label), label, section, colour: row.colour || '#6b7684', versions: [...row.codes.values()], people: new Map(), items: [] });
-
-    const own = row.version && { code: row.version, label: row.version, colour: row.colour };
-    if (own) list.versions.push(own);
-    files.set(file, { section, list, version: own });
-
-    for (const block of blocks) {
-      const version = own || list.versions.find(other => other.code === block.code);
-      let item = version && list.people.get(block.number);      // the same number in one list is the same person
-      if (!item) {
-        item = { list, number: block.number, name: block.name, entries: [] };
-        list.items.push(item);
-        if (version) list.people.set(block.number, item);
-      }
-      const number = block.code ? `${block.number} ${block.code}` : block.number;
-      const entry = { item, version, title: capital(block.title), text: block.text };
-      entry.id = [file, number, block.name, block.title, ''].join('|');         // ticks are saved under this
-      entry.key = fold([number, block.name, block.title, version?.label ?? ''].join(' '));
-      entry.label = version ? `${item.name}, ${version.code}` : `${block.number} ${item.name}`.trim();
-      item.entries.push(entry);
-    }
+  for (const { file, list, version, text } of section.rows) {
+    const prompts = text ? parseFile(text) : [];
+    if (!prompts.length) failed.push(file);
+    else if (!list) features = prompts.map(prompt => prompt.who);
+    else for (const prompt of prompts) if (!prompt.person || prompt.person.startsWith(list.label)) add(prompt, list, version, file.replace(/\.txt$/i, ''));
   }
-  for (const section of sections) {
-    section.count = make('span', { className: 'count' });
-    section.link = make('a', {}, section.name, section.count);
-    $('tabs').append(section.link);
+  section.rows = [];                                       // the texts are in the entries now
+  section.ready = true;
+  if (failed.length) $('out').before(make('p', { className: 'note', textContent: `Couldn’t read: ${failed.join(', ')}. Check that the name in prompts/list.txt matches the file.` }));
+  if (view.section === section || !view.section) choose();
+  else refresh();
+}
+
+function add(prompt, list, version, file) {
+  const { who, code } = prompt;
+  const filter = version || list.filters.find(other => other.code === code);
+  let item = !who && filter && list.people.get(prompt.number);                 // the same number in one list is the same person
+  if (!item) {
+    item = { list, number: who ? '' : prompt.number.split('-').pop(), name: prompt.name, entries: [] };
+    list.items.push(item);
+    list.people.set(prompt.number, item);
   }
-  $('problem')?.remove();
-  if (failed.length) $('out').before(make('p', { id: 'problem', className: 'note', textContent: `Couldn’t read: ${failed.join(', ')}. Check that the name in prompts/list.txt matches the file.` }));
-  $('bar').hidden = false;
-  choose();
+  const number = code && !who && !prompt.person ? `${prompt.number} ${code}` : prompt.number;
+  const entry = { item, who, outfit: prompt.outfit, text: prompt.text, title: capital(prompt.title), blurb: prompt.blurb, codes: [filter?.code] };
+  if (who) {
+    entry.mixable = !who.safe && who.single && who.gender !== 'other';
+    entry.label = [who.name, entry.title].filter(Boolean).join(', ');
+    if (entry.title) entry.codes.push('outfit');
+  } else {
+    entry.tag = filter;
+    if (prompt.person) entry.label = item.name;
+    else entry.label = filter ? `${item.name}, ${filter.code}` : `${prompt.number} ${item.name}`.trim();
+  }
+  entry.id = [file, number, prompt.name, prompt.title, ''].join('|');          // ticks are saved under this
+  entry.key = fold([number, prompt.name, prompt.title, prompt.person, prompt.blurb, filter?.label, who && `${who.group} ${list.label}`].filter(Boolean).join(' '));
+  item.entries.push(entry);
 }
 
 /* ---------- drawing ---------- */
@@ -353,31 +465,35 @@ function draw(list) {
   if (list.el) return list.el;
   list.progress = make('span', { className: 'progress' });
   list.el = make('section', { className: 'list accented' }, make('h2', {}, list.label, list.progress), make('ul', { className: 'grid' }, ...list.items.map(ticket)));
-  list.el.style.setProperty('--accent', list.colour);
-  return list.el;
+  return tint(list.el, list.colour);
 }
 
 function ticket(item) {
-  const number = make('span', { className: 'num', textContent: item.number.split('-').pop() });
-  const name = make('span', { className: 'name', textContent: item.name });
-  if (!item.entries[0].version) {
-    const [entry] = item.entries;
-    item.el = entry.el = make('li', { className: 'ticket single' }, opener(entry, number, name, make('span', { className: 'title', textContent: entry.title })), stub(entry));
+  const { number, name, entries } = item;
+  const numbered = number ? ' numbered' : '';
+  const head = [number && make('span', { className: 'num', textContent: number }), make('span', { className: 'name', textContent: name })];
+  const named = ({ code, label }) => make('span', { className: code === label ? 'tag' : 'tag code', textContent: code, title: label });
+  if (entries.length === 1) {
+    const [entry] = entries;
+    const { tag, title, blurb, who } = entry;
+    const line = who ? (title ? make('span', { className: 'tag', textContent: title }) : who.group) : title;
+    item.el = entry.el = make('li', { className: 'ticket single' }, opener(entry, `open${numbered}`, ...head,
+      (tag || line) && make('span', { className: 'title' }, tag && tint(make('span', { className: 'accented' }, named(tag)), tag.colour), line),
+      blurb && make('span', { className: 'title', textContent: blurb })), stub(entry));
   } else {
-    item.el = make('li', { className: 'ticket set' }, make('h3', { className: 'who' }, number, name), ...item.entries.map(entry => {
-      const { code, label, colour } = entry.version;
-      const tag = make('span', { className: code === label ? 'tag' : 'tag code', textContent: code, title: label });
-      entry.el = make('div', { className: 'row accented' }, opener(entry, tag, make('span', { className: 'title', textContent: entry.title })), stub(entry));
-      entry.el.style.setProperty('--accent', colour);
-      return entry.el;
+    item.el = make('li', { className: 'ticket set' }, make('h3', { className: `who${numbered}` }, ...head), ...entries.map(entry => {
+      const { tag, title } = entry;
+      entry.el = make('div', { className: 'row accented' }, opener(entry, 'open', named(tag), make('span', { className: 'title', textContent: title })), stub(entry));
+      return tint(entry.el, tag.colour);
     }));
+    item.el.style.containIntrinsicSize = `auto ${46 + 41 * entries.length}px`;
   }
-  item.entries.forEach(paint);
+  entries.forEach(paint);
   return item.el;
 }
 
-function opener(entry, ...content) {
-  const button = make('button', { type: 'button', className: 'open' }, ...content);
+function opener(entry, className, ...content) {
+  const button = make('button', { type: 'button', className }, ...content);
   button.onclick = () => read(entry);
   return button;
 }
@@ -389,6 +505,7 @@ function stub(entry) {
 }
 
 function paint(entry) {
+  if (!entry.el) return;
   const done = copied.has(entry.id);
   entry.button.replaceChildren(done ? '✓ Copied' : 'Copy', make('span', { className: 'vh', textContent: ` ${entry.label}` }));
   entry.el.classList.toggle('done', done);
@@ -396,62 +513,72 @@ function paint(entry) {
 
 /* ---------- what is on show ---------- */
 
-// The address is #section/list/version, for example #tcg/players/sr
-function address(section, list, version) {
-  return '#' + [section.slug, list?.slug ?? (version ? 'all' : ''), version ? slug(version.code) : ''].filter(Boolean).join('/');
+// The address is #section/list/filter, for example #randomizer/genshin-impact/female
+function address(section, list, filter) {
+  return '#' + [section.slug, list?.slug ?? (filter ? 'all' : ''), filter ? slug(filter.code) : ''].filter(Boolean).join('/');
 }
 
 const listsOn = ({ section, list }) => list ? [list] : section.lists;
+const entriesOf = lists => lists.flatMap(list => list.items).flatMap(item => item.entries);
+const onShow = entry => !view.filter || entry.codes.includes(view.filter.code);
 
-// Versions can be picked when every list on show has the same ones. Those without a prompt here are left out.
-function versionsOn(where) {
-  const [first, ...others] = listsOn(where).map(list => list.versions);
-  const names = versions => versions.map(version => version.code).join();
-  if (others.some(versions => names(versions) !== names(first))) return [];
-  const here = new Set(entriesOf(listsOn(where)).map(entry => entry.version?.code));
-  const used = first.filter(version => here.has(version.code));
+// Filters can be picked when every list on show has the same ones. Those without a prompt here are left out.
+function filtersOn(where) {
+  const [first = [], ...others] = listsOn(where).map(list => list.filters);
+  const names = filters => filters.map(filter => filter.code).join();
+  if (others.some(filters => names(filters) !== names(first))) return [];
+  const here = new Set(entriesOf(listsOn(where)).flatMap(entry => entry.codes));
+  const used = first.filter(filter => here.has(filter.code));
   return used.length > 1 ? used : [];
 }
 
 function choose() {
   const words = decodeURIComponent(location.hash.slice(1));
   const [one, two, three] = words.split('/');
+  const before = view.section;
   view = files.get(words) ?? { section: sections.find(section => section.slug === one) ?? sections[0] };
   view = { ...view, list: view.list ?? view.section.lists.find(list => list.slug === two) };
-  view.version ||= versionsOn(view).find(version => slug(version.code) === three);
-  view.section.address = address(view.section, view.list, view.version);
-  if (words && !words.startsWith(view.section.slug)) history.replaceState(null, '', view.section.address);
+  view.filter ||= filtersOn(view).find(filter => slug(filter.code) === three);
+  const { section, list: open } = view;
+  if (section.ready) {
+    section.address = address(section, open, view.filter);
+    if (words && !words.startsWith(section.slug)) history.replaceState(null, '', section.address);
+  }
 
-  // Going back to the other section opens the list that was on show there.
-  for (const section of sections) { section.link.href = section.address ?? '#' + section.slug; mark(section.link, section === view.section); }
+  // Going back to another section opens the list that was on show there.
+  for (const other of sections) { other.link.href = other.address ?? '#' + other.slug; mark(other.link, other === section); }
 
   const entry = (list, label, colour) => {
-    const where = { section: view.section, list };
-    const version = view.version && versionsOn(where).find(other => other.code === view.version.code);
+    const filter = view.filter && filtersOn({ section, list }).find(other => other.code === view.filter.code);
     const count = make('span', { className: 'count' });
-    const link = make('a', { href: address(view.section, list, version) }, make('span', { textContent: label }), count);
-    link.style.setProperty('--accent', colour);
-    mark(link, list === view.list);
-    const option = make('option', { value: link.getAttribute('href'), textContent: label, selected: list === view.list });
-    return { list, label, link, count, option };
+    const link = tint(make('a', { href: address(section, list, filter) }, make('span', { textContent: label }), count), colour);
+    mark(link, list === open);
+    return { list, label, link, count, option: make('option', { value: link.getAttribute('href'), textContent: label, selected: list === open }) };
   };
-  view.menu = view.section.lists.map(list => entry(list, list.label, list.colour));
+  view.menu = section.lists.map(list => entry(list, list.label, list.colour));
   if (view.menu.length > 1) view.menu.unshift(entry(undefined, 'Everything', 'var(--soft)'));
+  $('lists').classList.toggle('many', view.menu.length > 12);
   $('lists').replaceChildren(...view.menu.map(({ link }) => make('li', {}, link)));
   $('pick').replaceChildren(...view.menu.map(({ option }) => option));
 
-  const versions = versionsOn(view);
-  $('versions').hidden = !versions.length;
-  $('versions').replaceChildren(...[undefined, ...versions].map(version => {
-    const text = !version ? 'All versions' : version.code === version.label ? version.label : `${version.code} ${version.label}`;
-    const button = make('button', { type: 'button', className: version ? 'accented' : 'accented every', textContent: text });
-    button.style.setProperty('--accent', version?.colour ?? 'var(--soft)');
-    button.setAttribute('aria-pressed', version?.code === view.version?.code);
-    button.onclick = () => { location.hash = address(view.section, view.list, version); };
+  const filters = filtersOn(view);
+  $('filters').hidden = !filters.length;
+  $('filters').replaceChildren(...[undefined, ...filters].map(filter => {
+    const text = !filter ? 'All' : /^[A-Z]+$/.test(filter.code) && filter.code !== filter.label ? `${filter.code} ${filter.label}` : filter.label;
+    const button = tint(make('button', { type: 'button', className: filter ? 'accented' : 'accented every', textContent: text }), filter?.colour ?? 'var(--soft)');
+    button.setAttribute('aria-pressed', filter?.code === view.filter?.code);
+    button.onclick = () => { location.hash = address(section, open, filter); };
     return button;
   }));
 
-  $('out').replaceChildren(...listsOn(view).map(draw));
+  const rolling = Boolean(section.rolling);
+  $('find').placeholder = rolling ? 'Name or looks: white hair, glasses' : 'Name or title';
+  $('bar').hidden = !section.ready;
+  $('bar').classList.toggle('rolling', rolling);
+  $('rolls').hidden = !rolling;
+  for (const el of every('.character')) el.hidden = !rolling;
+  if (section !== before) say(rolling ? 'Random picks one of these. True random mixes a new character. Both copy right away.' : 'Press Copy, then paste into the other site.');
+  $('out').replaceChildren(...(section.ready ? listsOn(view).map(draw) : []));
   refresh();
 }
 
@@ -460,16 +587,30 @@ function mark(link, on) {
   else link.removeAttribute('aria-current');
 }
 
-const entriesOf = lists => lists.flatMap(list => list.items).flatMap(item => item.entries);
-const onShow = entry => !view.version || entry.version?.code === view.version.code;
+// "white hair, glasses" asks for two things. Each can be in the name or, for the randomizer's characters, in the looks.
+// A single word has to be whole there, so that "rin" doesn't find everybody with a ring.
+function searchTerms() {
+  return fold($('find').value).split(',').map(term => term.trim()).filter(Boolean).map(term => {
+    const plain = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return { words: term.split(/\s+/), looks: new RegExp(`(^|[^a-z0-9])${plain}${term.includes(' ') ? '' : '($|[^a-z0-9])'}`) };
+  });
+}
+
+function looksOf(entry) {
+  return entry.looks ??= fold(entry.who.wordings.map(({ face, body, scene, clothes, pose, outfits }) => {
+    const other = outfits[entry.outfit];
+    return [face, body, scene, other?.clothes ?? clothes, other?.pose || pose].filter(Boolean).join(' , ');
+  }).join(' , ').replace(/\\/g, ''));
+}
 
 function refresh() {
-  const words = fold($('find').value).split(/\s+/).filter(Boolean);
-  const matching = lists => entriesOf(lists).filter(entry => entry.match).length;
-  for (const entry of entriesOf(sections.flatMap(section => section.lists))) entry.match = words.every(word => entry.key.includes(word));
+  const terms = searchTerms();
+  for (const entry of entriesOf(sections.flatMap(section => section.lists))) {
+    entry.match = terms.every(({ words, looks }) => words.every(word => entry.key.includes(word)) || (entry.who && looks.test(looksOf(entry))));
+  }
 
-  let matches = 0, shown = 0, ticks = 0;
-  for (const list of listsOn(view)) {
+  let shown = 0, ticks = 0, matches = 0;
+  if (view.section.ready) for (const list of listsOn(view)) {
     let done = 0, total = 0, visible = 0;
     for (const item of list.items) {
       let rows = 0;
@@ -477,9 +618,9 @@ function refresh() {
         const here = onShow(entry), ticked = copied.has(entry.id);
         if (here) { total++; done += ticked; matches += entry.match; }
         // The one copied last stays put, so nothing moves under the pointer.
-        const show = here && entry.match && !($('hide').checked && ticked && entry !== last);
-        entry.el.hidden = !show;
-        rows += show;
+        entry.shown = here && entry.match && !($('hide').checked && ticked && entry !== last);
+        entry.el.hidden = !entry.shown;
+        rows += entry.shown;
       }
       item.el.hidden = !rows;
       visible += rows;
@@ -489,25 +630,30 @@ function refresh() {
     shown += visible;
     ticks += done;
   }
-  const label = (el, count, hits) => { count.textContent = hits; el.classList.toggle('none', !hits); };
-  let everywhere = 0;
-  for (const section of sections) { const hits = matching(section.lists); everywhere += hits; label(section.link, section.count, hits); }
+
+  const hitsIn = lists => entriesOf(lists).filter(entry => entry.match).length;
+  const label = (el, count, hits, ready) => { count.textContent = ready ? hits.toLocaleString('en') : ''; el.classList.toggle('none', Boolean(ready) && !hits); };
+  for (const section of sections) { section.hits = hitsIn(section.lists); label(section.link, section.count, section.hits, section.ready); }
   for (const row of view.menu) {
-    const hits = matching(row.list ? [row.list] : view.section.lists);
-    label(row.link, row.count, hits);
-    row.option.textContent = words.length ? `${row.label} (${hits})` : row.label;
+    const hits = row.list ? hitsIn([row.list]) : view.section.hits;
+    label(row.link, row.count, hits, view.section.ready);
+    row.option.textContent = terms.length ? `${row.label} (${hits})` : row.label;
   }
 
   $('clear').hidden = !ticks;
   $('note').hidden = shown > 0;
-  if (!shown) {
-    const elsewhere = everywhere - matches;
-    $('note').textContent = matches ? 'Everything here is copied. Turn off “Hide copied” to see it again.'
-      : `Nothing called “${$('find').value.trim()}” here.` + (elsewhere ? ` There ${elsewhere === 1 ? 'is 1 match' : `are ${elsewhere} matches`} in the other lists.` : '');
+  if (!view.section.ready) $('note').textContent = 'Loading the prompts…';
+  else if (matches) $('note').textContent = 'Everything here is copied. Turn off “Hide copied” to see it again.';
+  else {
+    const elsewhere = sections.filter(section => section.hits && section !== view.section);
+    $('note').replaceChildren(`Nothing called “${$('find').value.trim()}” here.`, ...elsewhere.flatMap(section => [' ', make('a', { href: section.link.getAttribute('href'), textContent: `${section.name} has ${section.hits}.` })]));
   }
-  const next = upNext();
+
+  const next = !view.section.rolling && upNext();
   $('next').hidden = !next;
   if (next) $('next').textContent = `Copy next: ${next.label}`;
+  for (const button of every('.random')) button.disabled = !shown;
+  for (const button of every('.mix')) button.disabled = !mixPool().length;
 }
 
 // The first unticked prompt after the one copied last, going back to the top at the end.
@@ -523,7 +669,7 @@ async function toClipboard(text) {
   try { await navigator.clipboard.writeText(text); return true; } catch {}
   const box = make('textarea', { value: text });          // older browsers
   box.style.cssText = 'position:fixed;top:0;opacity:0';
-  ($('reader').open ? $('reader') : document.body).append(box);
+  ([...every('dialog')].find(dialog => dialog.open) ?? document.body).append(box);
   box.select();
   let ok = false;
   try { ok = document.execCommand('copy'); } catch {}
@@ -542,37 +688,21 @@ function flash(el) {
   el.classList.add('hit');
 }
 
-async function copy(entry) {
-  if (!await toClipboard(entry.text)) {
+const textOf = entry => entry.who ? compose(partsOf(entry), entry.who.safe) : entry.text;
+
+async function copy(entry, text = textOf(entry)) {
+  if (!await toClipboard(text)) {
     say('The browser blocked the copy. Press the name to open the prompt and copy it by hand.');
     return false;
   }
   copied.add(entry.id);
-  store.set('c9-copied', [...copied]);
+  saved('c9-copied', JSON.stringify([...copied]));
   last = entry;
   paint(entry);
   refresh();
-  flash(entry.button);
+  if (entry.button) flash(entry.button);
   say(`Copied ${entry.label}`);
   return true;
-}
-
-function read(entry) {
-  const { item, version, text } = entry;
-  $('reader').style.setProperty('--accent', version?.colour ?? item.list.colour);
-  $('r-name').textContent = item.name;
-  $('r-about').textContent = [version?.code, entry.title, item.list.label].filter(Boolean).join(', ');
-  $('r-text').replaceChildren(...splitParts(text).flatMap(part => {
-    const body = make('p', { textContent: part.text });
-    if (!part.head) return [body];
-    const button = make('button', { type: 'button', className: 'small', textContent: 'Copy this part' });
-    button.onclick = async () => answer(button, await toClipboard(part.text));
-    return [make('h3', {}, part.head, button), body];
-  }));
-  $('r-size').textContent = `${text.length.toLocaleString('en')} characters`;
-  $('r-copy').onclick = async () => answer($('r-copy'), await copy(entry));
-  $('reader').showModal();
-  $('r-text').scrollTop = 0;
 }
 
 function answer(button, ok) {
@@ -582,13 +712,153 @@ function answer(button, ok) {
   button.timer = setTimeout(() => { button.textContent = button.dataset.label; }, 1600);
 }
 
+/* ---------- reading a prompt ---------- */
+
+const small = (textContent, onclick) => make('button', { type: 'button', className: 'small', textContent, onclick });
+
+function show({ name, about, colour, parts, copyAll }) {
+  tint($('reader'), colour);
+  $('r-name').textContent = name;
+  $('r-about').textContent = about;
+  $('r-text').replaceChildren(...parts.flatMap(({ head, text, buttons = [] }) => {
+    const body = make('p', { textContent: text || 'None' });
+    if (!head) return [body];
+    const button = small('Copy this part', async () => answer(button, await toClipboard(text)));
+    return [make('h3', {}, make('span', { textContent: head }), ...buttons, text && button), body];
+  }));
+  $('r-copy').onclick = async () => answer($('r-copy'), await copyAll());
+  $('r-rolls').hidden = !roll;
+  $('back').hidden = !earlier.length;
+  if (!$('reader').open) $('reader').showModal();
+  $('r-text').scrollTop = 0;
+}
+
+function read(entry) {
+  if (entry.who) return showRoll(rollOf(entry));
+  const { item, tag, title, text } = entry;
+  roll = null;
+  show({ name: item.name, about: [tag?.code, title, item.list.label].filter(Boolean).join(', '), colour: tag?.colour ?? item.list.colour, parts: splitParts(text), copyAll: () => copy(entry) });
+}
+
+/* ---------- the randomizer ---------- */
+
+const PARTS = ['face', 'body', 'clothes', 'pose', 'scene'];
+const SKIN = ['skin texture', 'soft lips', 'smooth skin', 'glossy skin'];      // quality tags that "safe" characters don't get
+const QUALITY = '(masterpiece:1.4), (best quality:1.3), (ultra detail:1.3), (8k resolution:1.2), absurdres, highres, sharp focus, skin texture, detailed shading, volumetric lighting, dramatic lighting, depth of field, vibrant colors, aesthetic, studio anime style, anime screencap style, clean lineart, awe-inspiring, amazing quality, ultra-detailed, detailed hair, individual hair strands, beautiful face, intricate face, soft lips, smooth skin, glossy skin, (artist:mazjojo:0.75), (artist:pigeon666:0.70),(artist:zawar379:0.80), (artist:remsrar:0.65),(artist:chimmyming:0.72), (artist:yoneyama mai:0.73), TAxStyle, Pixie_eyelashes, Wada Arco style,';
+const NEGATIVE = '(worst quality, low quality:1.4), lowres, bad anatomy, bad hands, missing fingers, extra fingers, fewer digits, extra digits, cropped, jpeg artifacts, blurry, signature, watermark, username, artist name, text, error';
+
+const tidy = text => (text ?? '').trim().replace(/[,\s]+$/, '');
+const oneLine = (box, original) => box.value.replace(/\s*\n\s*/g, ' ').trim() || original;
+const wordingOf = who => who.wordings[$('danbooru').checked ? 0 : 1];
+
+function partsOf({ who, outfit }) {
+  const wording = wordingOf(who), other = wording.outfits[outfit];
+  return { ...wording, face: `${who.tag} ${wording.face}`.trim(), clothes: other?.clothes ?? wording.clothes, pose: other?.pose || wording.pose };
+}
+
+function compose(parts, safe) {
+  const lines = PARTS.filter(part => tidy(parts[part])).map(part => `BREAK ${tidy(parts[part])}${part === 'scene' ? '' : ','}`);
+  if ($('quality').checked) lines.unshift(qualityTags(safe));
+  return lines.join('\n');
+}
+
+function qualityTags(safe) {
+  let text = oneLine($('q-text'), QUALITY);
+  if (safe) text = splitTags(text).filter(tag => !SKIN.includes(tag.toLowerCase())).join(', ');
+  return tidy(text) + ',';
+}
+
+// For "safe" characters, most of them minors, the negative prompt always has nsfw in it.
+function negativePrompt(safe) {
+  const text = oneLine($('n-text'), NEGATIVE);
+  return safe && !/(^|[,(\s])nsfw\s*(,|$|:)/i.test(text) ? `nsfw, ${text}` : text;
+}
+
+// Splits at the commas outside brackets. "\(" and "\)" are part of a tag.
+function splitTags(text) {
+  const tags = [];
+  let depth = 0, tag = '';
+  for (const piece of text.match(/\\.|[^\\]|\\$/gs) ?? []) {
+    if (piece === '(') depth++;
+    else if (piece === ')') depth = Math.max(0, depth - 1);
+    if (piece === ',' && !depth) { tags.push(tag.trim()); tag = ''; } else tag += piece;
+  }
+  return [...tags, tag.trim()].filter(Boolean);
+}
+
+let roll = null;                        // the character in the reader: { name, label, about, colour, parts, safe, mixable, entry }
+const earlier = [];                     // the ones before it, for Back
+
+function rollOf(entry) {
+  const { who, title, label, mixable, item: { list } } = entry;
+  const about = [title, list.label, who.group, who.unsure && 'some details may be off'].filter(Boolean).join(', ');
+  return { entry, name: who.name, label, about: [about, who.note].filter(Boolean).join('. '), colour: list.colour, parts: partsOf(entry), safe: who.safe, mixable };
+}
+
+function showRoll(next, back = false) {
+  if (roll && !back) earlier.push(roll);
+  roll = next;
+  const { name, about, colour, parts, safe, mixable } = roll;
+  const buttons = part => !mixable ? [] : [
+    part === 'body' && parts.body && small('Leave out', () => change('body', '')),
+    small(parts[part] ? 'Change' : 'Add', () => change(part))
+  ];
+  show({
+    name, about, colour, copyAll: copyRoll,
+    parts: [...PARTS.filter(part => mixable || parts[part]).map(part => ({ head: part.toUpperCase(), text: tidy(parts[part]), buttons: buttons(part) })), { head: 'NEGATIVE PROMPT', text: negativePrompt(safe) }]
+  });
+}
+
+async function copyRoll() {
+  const { entry, label, parts, safe } = roll;
+  const text = compose(parts, safe);
+  if (entry) return copy(entry, text);
+  const ok = await toClipboard(text);
+  say(ok ? `Copied ${label}` : 'The browser blocked the copy.');
+  return ok;
+}
+
+async function rollAndCopy(next, back) {
+  showRoll(next, back);
+  answer($('r-copy'), await copyRoll());
+}
+
+// Random takes any prompt on show. True random builds somebody new from the single adults of the open list, one part from each.
+function random() {
+  const pool = entriesOf(listsOn(view)).filter(entry => entry.shown);
+  const others = pool.filter(entry => entry !== roll?.entry);
+  rollAndCopy(rollOf(pick(others.length ? others : pool)));
+}
+
+function mix() {
+  const parts = Object.fromEntries(PARTS.map(part => [part, part === 'body' && Math.random() < .5 ? '' : takePart(part)]));
+  rollAndCopy({ name: 'True random', label: 'a true random mix', about: '', colour: '#8b6fd0', parts, safe: false, mixable: true });
+}
+
+function change(part, text = takePart(part)) {
+  const name = roll.entry ? `${roll.name}, changed` : roll.name;
+  rollAndCopy({ ...roll, entry: undefined, name, label: roll.entry ? name : roll.label, parts: { ...roll.parts, [part]: text } });
+}
+
+const mixPool = () => entriesOf(listsOn(view)).filter(entry => entry.mixable && onShow(entry));
+
+// The face comes without the name tag of its character, so a mix is somebody new. "(fair skin)" alone is no body feature.
+function takePart(part) {
+  const texts = mixPool().map(entry => part === 'face' ? wordingOf(entry.who).face : partsOf(entry)[part]).filter(text => tidy(text) && text !== roll?.parts[part]);
+  if (part !== 'body') return pick(texts) ?? '';
+  const extras = features.map(who => wordingOf(who).body);
+  const text = pick([...texts.filter(text => !/^\(?\s*(fair|pale|light|porcelain|tan|tanned)( skin)?\s*\)?,?$/i.test(text)), ...extras]) ?? '';
+  const second = pick(extras);
+  return second && second !== text && Math.random() < .3 ? `${text}, ${second}` : text;
+}
+
 /* ---------- controls ---------- */
 
 $('find').oninput = refresh;
 $('pick').onchange = () => { location.hash = $('pick').value; };
 window.onhashchange = () => { choose(); scrollTo(0, 0); };
-$('hide').checked = store.get('c9-hide', false);
-$('hide').onchange = () => { last = null; store.set('c9-hide', $('hide').checked); refresh(); };
+$('hide').checked = saved('c9-hide') === 'true';
+$('hide').onchange = () => { last = null; saved('c9-hide', $('hide').checked); refresh(); };
 $('next').onclick = async () => {
   const entry = upNext();
   if (entry && await copy(entry)) entry.el.scrollIntoView({ block: 'nearest' });
@@ -600,16 +870,41 @@ $('clear').onclick = () => {
   say(`Cleared ${entries.length} ${entries.length === 1 ? 'tick' : 'ticks'}.`, true);
 };
 $('undo').onclick = () => { setTicks(cleared, true); say('Ticks are back.'); };
-$('r-close').onclick = () => $('reader').close();
-$('reader').onclick = event => { if (event.target === $('reader')) $('reader').close(); };
 
 function setTicks(entries, on) {
   for (const entry of entries) copied[on ? 'add' : 'delete'](entry.id);
-  store.set('c9-copied', [...copied]);
+  saved('c9-copied', JSON.stringify([...copied]));
   entries.forEach(paint);
   last = null;
   refresh();
 }
+
+const wide = matchMedia('(min-width: 900px)');
+const placeOptions = () => (wide.matches ? $('tools') : $('side')).append($('options'));      // next to the search, or above it on phones
+wide.onchange = placeOptions;
+placeOptions();
+
+for (const button of every('.random')) button.onclick = random;
+for (const button of every('.mix')) button.onclick = mix;
+$('back').onclick = () => rollAndCopy(earlier.pop(), true);
+for (const dialog of every('dialog')) {
+  dialog.querySelector('.close').onclick = () => dialog.close();
+  dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+}
+
+// Saved under the names the old randomizer page used, so changed quality tags come along.
+for (const [id, key] of [['danbooru', 'pp_danbooru'], ['quality', 'pp_incfixed']]) {
+  $(id).checked = saved(key) !== '0';
+  $(id).onchange = () => saved(key, $(id).checked ? '1' : '0');
+}
+for (const [id, key, original] of [['q', 'pp_fixed', QUALITY], ['n', 'pp_neg', NEGATIVE]]) {
+  const box = $(`${id}-text`);
+  box.value = saved(key) || original;
+  box.oninput = () => saved(key, box.value);
+  $(`${id}-reset`).onclick = () => { box.value = original; saved(key, original); };
+}
+$('edit').onclick = () => $('extras').showModal();
+$('n-copy').onclick = async () => answer($('n-copy'), await toClipboard(negativePrompt(last?.who?.safe)));
 
 load();
 </script>

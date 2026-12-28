@@ -1,0 +1,1084 @@
+UMA MUSUME    /    81 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# UM 01 | Special Week | Tracen Academy | female, safe
+tag: (special week \(umamusume\), umamusume:1.1),
+face: (smile, open mouth), (brown hair, long hair, streaked hair), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, clenched hand, arm up, (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic, earnest), (brown hair, dark brown hair, long hair, white streak in bangs), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, lively pose, fist raised, (cherry blossom petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (white dress, purple dress, jacket, ribbon, gloves, boots) | (straight-on), standing, running
+creative outfit: (white and purple racing dress, short jacket, ribbon, gloves, boots) | (from front), standing, running pose
+
+# UM 02 | Silence Suzuka | Tracen Academy | female, safe
+tag: (silence suzuka \(umamusume\), umamusume:1.1),
+face: (closed mouth, light smile, tareme), (orange hair, brown hair, very long hair, straight hair), (ear covers), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, contrapposto, wind
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, gentle smile, quiet, closed mouth, soft eyes), (orange hair, chestnut hair, very long hair, straight hair), (ear covers), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, calm pose, hair blowing in wind, (soft breeze)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (racing, jacket, miniskirt, boots) | (straight-on), standing, running
+creative outfit: (green and white racing outfit, jacket, short skirt, boots) | (from front), standing, running pose
+
+# UM 03 | Tokai Teio | Tracen Academy | female, safe
+tag: (tokai teio \(umamusume\), umamusume:1.1),
+face: (grin, open mouth), (brown hair, high ponytail, streaked hair), (eyelashes), (ponytail, blue eyes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, v, head tilt
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident grin, cheeky, bright eyes, energetic, open mouth), (brown hair, high ponytail, white streak in bangs), (eyelashes, eyebrows), (ponytail, white streak, blue eyes)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, peace sign, playful pose
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, petite, colored extremities
+outfit: Racing outfit | (white jacket, blue jacket, cape, gloves, boots) | (straight-on), standing, hand on own hip
+creative outfit: (white and blue military-style racing jacket, short cape, gloves, boots) | (from front), standing, proud pose
+
+# UM 04 | Mejiro McQueen | Tracen Academy | female, safe
+tag: (mejiro mcqueen \(umamusume\), umamusume:1.1),
+face: (smug, closed mouth), (purple hair, long hair, straight hair, swept bangs), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, contrapposto, hand on own chest, (teacup, sweets)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (proud expression, elegant, composed, closed mouth, refined), (purple hair, lilac hair, long hair, straight hair, swept bangs), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, elegant pose, hand at chest, (teacup, sweets)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (black dress, white dress, ribbon, gloves, boots) | (straight-on), standing, contrapposto
+creative outfit: (black and white elegant racing dress, ribbons, gloves, boots) | (from front), standing, elegant pose
+
+# UM 05 | Gold Ship | Tracen Academy | female, safe
+tag: (gold ship \(umamusume\), umamusume:1.1),
+face: (grin, crazy eyes, open mouth), (grey hair, very long hair, straight hair), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, dynamic pose, pointing at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (mischievous grin, wild eyes, playful, open mouth, chaotic), (grey hair, silver hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, dramatic pose, pointing at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, tall, colored extremities
+outfit: Racing outfit | (racing, jacket, hat, boots) | (straight-on), standing, dynamic pose
+creative outfit: (red and white racing outfit, jacket, cap, boots) | (from front), standing, dynamic pose
+
+# UM 06 | Oguri Cap | Tracen Academy | female, safe
+tag: (oguri cap \(umamusume\), umamusume:1.1),
+face: (expressionless, closed mouth), (grey hair, white hair, very long hair, straight hair), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, contrapposto, holding, onigiri, (food)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, calm, quiet, closed mouth, steady gaze), (grey hair, white hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, calm pose, holding rice ball, (onigiri, food)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (racing, jacket, headband) | (straight-on), standing, clenched hand
+creative outfit: (white and blue racing outfit, jacket, headband) | (from front), standing, determined pose
+
+# UM 07 | Rice Shower | Tracen Academy | female, safe
+tag: (rice shower \(umamusume\), umamusume:1.1),
+face: (shy, light blush, nervous, closed mouth), (black hair, long hair, hair over one eye), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, own hands together, (rose petals, blue petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy expression, timid, soft blush, nervous, closed mouth), (black hair, dark hair, long hair, hair over one eye), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, timid pose, hands together at chest, (blue rose petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, petite, colored extremities
+outfit: Racing outfit | (dress, hat, blue rose, gloves, boots) | (straight-on), standing, holding dagger, dagger
+creative outfit: (dark blue racing dress, hat with blue rose, gloves, boots) | (from front), standing, holding dagger
+
+# UM 08 | Symboli Rudolf | Tracen Academy | female, safe
+tag: (symboli rudolf \(umamusume\), umamusume:1.1),
+face: (closed mouth, serious), (brown hair, long hair), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, crossed arms, (armband)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (dignified expression, calm, composed, closed mouth, commanding), (brown hair, dark brown hair, long hair, white crescent streak in bangs), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, upright, arms folded, (student council armband)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, tall, colored extremities
+outfit: Racing outfit | (military uniform, cape, medal, gloves, boots) | (straight-on), standing, hand on own hip
+creative outfit: (green military-style racing uniform, cape, medals, gloves, boots) | (from front), standing, commanding pose
+
+# UM 09 | Daiwa Scarlet | Tracen Academy | female, safe
+tag: (daiwa scarlet \(umamusume\), umamusume:1.1),
+face: (smile, closed mouth), (red hair, very long hair, twintails), (tiara), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, hand on own hip
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident smile, proud, competitive, closed mouth, bright eyes), (red hair, very long hair, twintails), (tiara, small tiara), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, proud pose, hand on hip
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (red dress, white dress, tiara, gloves, boots) | (straight-on), standing, hand on own hip
+creative outfit: (red and white racing dress, tiara, gloves, boots) | (from front), standing, proud pose
+
+# UM 10 | Vodka | Tracen Academy | female, safe
+tag: (vodka \(umamusume\), umamusume:1.1),
+face: (expressionless, smirk, tomboy, closed mouth), (black hair, short hair, messy hair), (eyelashes)
+body: (horse tail, horse ears, animal ears)
+clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+pose: (straight-on), standing, hands in pockets
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cool expression, confident smirk, tomboy, closed mouth, bold), (black hair, short hair, messy hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, animal ears)
+creative clothes: (tracen school uniform, school uniform, sailor collar, pleated skirt), (shoes)
+creative pose: (from front), standing, cool pose, hands in pockets
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Racing outfit | (leather jacket, black jacket, racing, boots) | (straight-on), standing, crossed arms
+creative outfit: (black leather jacket, white racing outfit, boots) | (from front), standing, cool pose
+
+# UM 11 | Agnes Tachyon |  | female, safe
+tag: (agnes tachyon \(umamusume\), umamusume:1.1),
+face: (smirk, half-closed eyes, scientist), (red eyes, pink eyes), (brown hair, medium hair, messy hair), (eyelashes)
+body: (horse tail, brown tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, lab coat, white coat, sleeves past fingers), (socks, shoes)
+pose: (straight-on), standing, holding test tube, (liquid)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sly smile, half-closed eyes, mad scientist, smirk), (red eyes, pink eyes), (brown hair, medium hair, messy hair), (eyelashes, eyebrows)
+creative body: (horse tail, brown tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white lab coat over uniform, sleeves past fingers), (socks, shoes)
+creative pose: (from front), standing, scientist pose, holding test tube, (glowing liquid)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: Racing outfit | (lab coat, white coat, yellow vest, black shirt), (racing, sleeves past fingers) | (straight-on), standing, holding test tube
+creative outfit: (lab coat over yellow and black racing outfit, sleeves past fingers) | (from front), standing, holding test tube
+
+# UM 12 | Haru Urara |  | female, safe
+tag: (haru urara \(umamusume\), umamusume:1.1),
+face: (smile, open mouth, happy), (pink eyes), (pink hair, medium hair, ponytail), (headband), (eyelashes)
+body: (horse tail, pink tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, arms up
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, happy), (pink eyes), (pink hair, medium hair, ponytail), (headband), (eyelashes, eyebrows)
+creative body: (horse tail, pink tail, horse ears, pink ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cheerful pose, both arms raised
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: Racing outfit | (pink shirt, white shirt, shorts), (racing, cherry blossom print, headband) | (straight-on), standing, arm up
+creative outfit: (pink and white racing outfit, cherry blossom motifs, headband) | (from front), standing, cheerful pose
+
+# UM 13 | El Condor Pasa |  | female, safe
+tag: (el condor pasa \(umamusume\), umamusume:1.1),
+face: (grin, open mouth), (blue eyes), (brown hair, long hair), (luchador mask, red mask, white mask), (eyelashes)
+body: (horse tail, brown tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, flexing
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident grin, energetic, open mouth), (blue eyes), (brown hair, long hair), (luchador mask, red and white mask), (eyelashes, eyebrows)
+creative body: (horse tail, brown tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, wrestler pose, flexing
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: Racing outfit | (red jacket, white shirt, shorts), (luchador, cape, mask, boots) | (straight-on), standing, flexing
+creative outfit: (red and white luchador racing outfit, cape, mask, boots) | (from front), standing, wrestler pose
+
+# UM 14 | Grass Wonder |  | female, safe
+tag: (grass wonder \(umamusume\), umamusume:1.1),
+face: (light smile, closed eyes), (blue eyes), (brown hair, orange hair, long hair, straight hair), (eyelashes)
+body: (horse tail, brown tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, own hands together
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, calm, closed eyes, polite), (blue eyes), (chestnut hair, orange hair, long hair, straight hair), (eyelashes, eyebrows)
+creative body: (horse tail, chestnut tail, horse ears, chestnut ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, polite pose, hands together
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 15 | Taiki Shuttle |  | female, safe
+tag: (taiki shuttle \(umamusume\), umamusume:1.1),
+face: (grin, open mouth, one eye closed), (blue eyes), (blonde hair, long hair, wavy hair), (eyelashes)
+body: (horse tail, tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, thumbs up
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cheerful grin, open mouth, energetic, wink), (blue eyes), (blonde hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (horse tail, blonde tail, horse ears, blonde ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cheerful pose, thumbs up
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+
+# UM 16 | Manhattan Cafe |  | female, safe
+tag: (manhattan cafe \(umamusume\), umamusume:1.1),
+face: (closed mouth), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes)
+body: (horse tail, black tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, contrapposto, holding cup, cup
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, quiet, mysterious, closed mouth), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (horse tail, black tail, horse ears, black ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, calm pose, holding coffee cup
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 17 | Kitasan Black |  | female, safe
+tag: (kitasan black \(umamusume\), umamusume:1.1),
+face: (smile, open mouth), (red eyes), (black hair, long hair, double bun), (eyelashes)
+body: (horse tail, black tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, clenched hand, arm up
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic), (red eyes), (black hair, long hair, twin buns), (eyelashes, eyebrows)
+creative body: (horse tail, black tail, horse ears, black ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cheerful pose, fist raised
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: Racing outfit | (festival, coat, headband) | (straight-on), standing, arm up
+creative outfit: (black and red festival-style racing outfit, happi coat, headband) | (from front), standing, cheerful pose
+
+# UM 18 | Twin Turbo |  | female, safe
+tag: (twin turbo \(umamusume\), umamusume:1.1),
+face: (determined, shouting, open mouth), (heterochromia), (blue hair, long hair, twintails), (eyelashes)
+body: (horse tail, blue tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, pointing forward
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (determined expression, shouting, open mouth, energetic), (heterochromia), (blue hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, blue tail, horse ears, blue ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, energetic pose, pointing forward
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 19 | Narita Brian | Student Council | female, safe
+tag: (narita brian \(umamusume\), umamusume:1.1),
+face: (expressionless, serious, tsurime, closed mouth), (yellow eyes), (black hair, very long hair, messy hair), (nose), (eyelashes)
+body: (horse tail, black tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, crossed arms
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cool expression, fierce, sharp gaze, closed mouth), (yellow eyes), (black hair, very long hair, messy hair), (bandage on nose), (eyelashes, eyebrows)
+creative body: (horse tail, black tail, horse ears, black ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cool pose, arms crossed, (leaf in mouth)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 20 | Air Groove | Student Council | female, safe
+tag: (air groove \(umamusume\), umamusume:1.1),
+face: (serious, closed mouth), (blue eyes), (brown hair, short hair), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, hand on own hip
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (stern expression, serious, disciplined, closed mouth), (blue eyes), (dark brown hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, dark tail, horse ears, dark ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, strict pose, hand on hip
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 21 | Maruzensky |  | female, safe
+tag: (maruzensky \(umamusume\), umamusume:1.1),
+face: (light smile, one eye closed, smile, closed mouth), (blue eyes), (brown hair, orange hair, long hair, wavy hair), (eyelashes)
+body: (horse tail, brown tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, v, (car keys)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gentle smile, wink, cheerful, closed mouth), (blue eyes), (brown hair, orange-brown hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (horse tail, brown tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cheerful pose, peace sign, (car keys)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+outfit: Racing outfit | (red dress, gloves, boots) | (straight-on), standing, one eye closed
+creative outfit: (red racing dress, gloves, boots) | (from front), standing, wink
+
+# UM 22 | Satono Diamond |  | female, safe, unsure
+tag: (satono diamond \(umamusume\), umamusume:1.1),
+face: (light smile, closed mouth), (green eyes), (brown hair, long hair), (ear ornament), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, own hands together
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, polite, closed mouth), (green eyes), (brown hair, long hair), (ear ornament), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, polite pose, hands together
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 23 | Seiun Sky |  | female, safe, unsure
+tag: (seiun sky \(umamusume\), umamusume:1.1),
+face: (smile, half-closed eyes), (blue eyes), (grey hair, white hair, short hair), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, contrapposto, holding fishing rod, fishing rod
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy smile, lazy, half-closed eyes), (blue eyes), (grey hair, white hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, grey ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, relaxed pose, holding fishing rod
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 24 | Nice Nature |  | female, safe, unsure
+tag: (nice nature \(umamusume\), umamusume:1.1),
+face: (nervous smile, closed mouth), (green eyes), (brown hair, long hair, twintails), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, arm behind head
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (awkward smile, modest, closed mouth), (green eyes), (brown hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, modest pose, hand behind head
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 25 | Mihono Bourbon |  | female, safe, unsure
+tag: (mihono bourbon \(umamusume\), umamusume:1.1),
+face: (expressionless, closed mouth), (blue eyes), (brown hair, very long hair), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, salute
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (expressionless, robotic, calm, closed mouth), (blue eyes), (brown hair, very long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, stiff posture, salute
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 26 | King Halo |  | female, safe, unsure
+tag: (king halo \(umamusume\), umamusume:1.1),
+face: (smug, laughing, open mouth), (green eyes), (brown hair, long hair, wavy hair), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, hand on own hip
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (proud expression, ojou-sama laugh, open mouth), (green eyes), (brown hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, proud pose, hand at mouth
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 27 | Super Creek |  | female, safe, unsure
+tag: (super creek \(umamusume\), umamusume:1.1),
+face: (light smile, motherly, closed eyes), (blue eyes), (brown hair, long hair, braid), (eyelashes)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, own hands together
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gentle smile, motherly, closed eyes), (blue eyes), (brown hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears, brown ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, gentle pose, hands together
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+
+# UM 28 | Tamamo Cross |  | female, safe, unsure
+tag: (tamamo cross \(umamusume\), umamusume:1.1),
+face: (grin, fang), (blue eyes), (grey hair, white hair, long hair), (eyelashes), (short hair)
+body: (horse tail, horse ears, animal ear fluff)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, clenched hand, arm up
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident grin, fang, energetic), (blue eyes), (grey hair, white hair, long hair), (eyelashes, eyebrows), (short hair)
+creative body: (horse tail, horse ears, grey ear fur)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, energetic pose, fist raised
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 29 | Biwa Hayahide |  | female, safe, unsure
+tag: (biwa hayahide \(umamusume\), umamusume:1.1),
+face: (closed mouth), (blue eyes), (grey hair, long hair), (glasses), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, thinking, adjusting eyewear
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, intellectual, closed mouth), (blue eyes), (grey hair, long hair, very voluminous hair), (glasses), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, thinking pose, adjusting glasses
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 30 | Narita Taishin |  | female, safe, unsure
+tag: (narita taishin \(umamusume\), umamusume:1.1),
+face: (annoyed, frown), (purple eyes), (black hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, holding, game console, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (annoyed expression, frown, aloof), (purple eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, aloof pose, holding game console, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 31 | Winning Ticket |  | female, safe, unsure
+tag: (winning ticket \(umamusume\), umamusume:1.1),
+face: (smile, open mouth, happy tears), (blue eyes), (black hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, clenched hand, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, energetic, crying happy tears), (blue eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, energetic pose, fist raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 32 | Smart Falcon |  | female, safe, unsure
+tag: (smart falcon \(umamusume\), umamusume:1.1),
+face: (smile, one eye closed), (red eyes), (brown hair, twintails), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, holding microphone, microphone, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (idol smile, wink, cheerful), (red eyes), (brown hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, idol pose, holding microphone, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 33 | Eishin Flash |  | female, safe, unsure
+tag: (eishin flash \(umamusume\), umamusume:1.1),
+face: (serious, closed mouth), (blue eyes), (black hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, holding pocket watch, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, calm, closed mouth), (blue eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, disciplined pose, holding pocket watch, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 34 | Sakura Bakushin O |  | female, safe, unsure
+tag: (sakura bakushin o \(umamusume\), umamusume:1.1),
+face: (grin, open mouth), (pink eyes), (brown hair, long hair), (hair ornament), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, pointing forward, (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (excited grin, open mouth, energetic), (pink eyes), (brown hair, long hair), (cherry blossom hair ornament), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, energetic pose, pointing forward, (cherry blossom petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 35 | Curren Chan |  | female, safe, unsure
+tag: (curren chan \(umamusume\), umamusume:1.1),
+face: (smile, one eye closed), (purple eyes), (grey hair, white hair, long hair), (hair ribbon), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, head tilt, holding phone, smartphone
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cute smile, wink, confident), (purple eyes), (grey hair, white hair, long hair), (hair ribbon), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, cute pose, holding smartphone
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 36 | Matikanefukukitaru |  | female, safe, unsure
+tag: (matikanefukukitaru \(umamusume\), umamusume:1.1),
+face: (smile, open mouth), (green eyes), (brown hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, arm up, (maneki-neko), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, superstitious), (green eyes), (brown hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, excited pose, holding lucky charm, (maneki-neko), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 37 | Mejiro Ryan |  | female, safe, unsure
+tag: (mejiro ryan \(umamusume\), umamusume:1.1),
+face: (grin, open mouth), (green eyes), (brown hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, sporty, open mouth), (green eyes), (brown hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, sporty pose, flexing arm, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, colored extremities
+
+# UM 38 | Jungle Pocket |  | female, safe, unsure
+tag: (jungle pocket \(umamusume\), umamusume:1.1),
+face: (grin, fang), (yellow eyes), (brown hair, short hair, messy hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, clenched hand, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (fierce grin, fang, bold), (yellow eyes), (brown hair, short hair, messy hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, bold pose, fist raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 39 | Admire Vega |  | female, safe, unsure
+tag: (admire vega \(umamusume\), umamusume:1.1),
+face: (expressionless, serious, closed mouth), (blue eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, crossed arms, (star \(symbol\)), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cold expression, serious, closed mouth), (blue eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, aloof pose, arms crossed, (stars), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 40 | Mejiro Dober |  | female, safe, unsure
+tag: (mejiro dober \(umamusume\), umamusume:1.1),
+face: (shy), (purple eyes), (black hair, long hair, hair over one eye), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, white serafuku, purple serafuku, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy expression, aloof), (purple eyes), (dark hair, long hair, hair over one eye), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, white and purple sailor uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, shy pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 41 | Mejiro Ardan |  | female, safe, unsure
+tag: (mejiro ardan \(umamusume\), umamusume:1.1),
+face: (light smile), (blue eyes), (light blue hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, elegant), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 42 | Mejiro Bright |  | female, safe, unsure
+tag: (mejiro bright \(umamusume\), umamusume:1.1),
+face: (light smile), (green eyes), (blonde hair, long hair, curly hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, airheaded), (green eyes), (blonde hair, long hair, curly hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 43 | Mejiro Palmer |  | female, safe, unsure
+tag: (mejiro palmer \(umamusume\), umamusume:1.1),
+face: (grin), (blue eyes), (orange hair, ponytail), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (orange hair, ponytail), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, energetic pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 44 | Daitaku Helios |  | female, safe, unsure
+tag: (daitaku helios \(umamusume\), umamusume:1.1),
+face: (grin, gyaru), (yellow eyes), (orange hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, v, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (energetic grin, gyaru), (yellow eyes), (orange hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, loose bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, peace sign, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 45 | Tosen Jordan |  | female, safe, unsure
+tag: (tosen jordan \(umamusume\), umamusume:1.1),
+face: (smug, gyaru), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, cardigan, cardigan around waist), (loose socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, holding phone, smartphone, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smug smile, gyaru), (yellow eyes), (blonde hair, long hair, gradient), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, cardigan tied at waist), (loose socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding smartphone, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 46 | Gold City |  | female, safe, unsure
+tag: (gold city \(umamusume\), umamusume:1.1),
+face: (smile, model), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (confident smile, model), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, model pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 47 | Fuji Kiseki |  | female, safe, unsure
+tag: (fuji kiseki \(umamusume\), umamusume:1.1),
+face: (smile, one eye closed), (blue eyes), (black hair, short hair, streaked hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, (playing card), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (charming smile, wink, princely), (blue eyes), (dark hair, short hair, white streak), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, magician pose, (playing cards), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 48 | Hishi Amazon |  | female, safe, unsure
+tag: (hishi amazon \(umamusume\), umamusume:1.1),
+face: (grin), (yellow eyes), (black hair, long hair, ponytail), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, clenched hand, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (fierce grin, competitive), (yellow eyes), (black hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, fist raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 49 | Hishi Akebono |  | female, safe, unsure
+tag: (hishi akebono \(umamusume\), umamusume:1.1),
+face: (smile), (blue eyes), (long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, arm up, (food), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cheerful smile, big), (blue eyes), (light hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cheerful pose, (food), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 50 | Inari One |  | female, safe, unsure
+tag: (inari one \(umamusume\), umamusume:1.1),
+face: (grin), (yellow eyes), (orange hair, short hair, double bun), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, clenched hand, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (energetic grin, edokko), (yellow eyes), (orange hair, short hair, twin buns), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, fist raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 51 | Sakura Chiyono O |  | female, safe, unsure
+tag: (sakura chiyono o \(umamusume\), umamusume:1.1),
+face: (smile), (pink eyes), (brown hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, (cherry blossoms), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, elegant), (pink eyes), (brown hair, long hair, cherry blossom ornament), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, polite pose, (cherry blossoms), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 52 | Biko Pegasus |  | female, safe, unsure
+tag: (biko pegasus \(umamusume\), umamusume:1.1),
+face: (grin, open mouth), (blue eyes), (white hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (excited grin, open mouth), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, hero pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 53 | Marvelous Sunday |  | female, safe, unsure
+tag: (marvelous sunday \(umamusume\), umamusume:1.1),
+face: (smile, sparkling eyes), (pink eyes), (pink hair, twintails), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, arm up, (sparkle), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, sparkling eyes), (pink eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cheerful pose, (sparkles), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 54 | Ikuno Dictus |  | female, safe, unsure
+tag: (ikuno dictus \(umamusume\), umamusume:1.1),
+face: (closed mouth, glasses), (blue eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, holding notebook, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, glasses), (blue eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding notebook, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 55 | Sweep Tosho |  | female, safe, unsure
+tag: (sweep tosho \(umamusume\), umamusume:1.1),
+face: (smug, witch), (purple eyes), (black hair, long hair), (witch hat), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, cape), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, holding wand, wand, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug smile, witch), (purple eyes), (dark hair, long hair), (witch hat), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, witch cape), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding wand, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 56 | Zenno Rob Roy |  | female, safe, unsure
+tag: (zenno rob roy \(umamusume\), umamusume:1.1),
+face: (shy, smile), (blue eyes), (brown hair, long hair), (glasses), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy smile, bookish), (blue eyes), (brown hair, long hair), (glasses), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 57 | Fine Motion |  | female, safe, unsure
+tag: (fine motion \(umamusume\), umamusume:1.1),
+face: (light smile, princess), (green eyes), (blonde hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, princess), (green eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 58 | Kawakami Princess |  | female, safe, unsure
+tag: (kawakami princess \(umamusume\), umamusume:1.1),
+face: (smug, princess), (pink eyes), (pink hair, long hair, tiara), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (proud smile, princess), (pink eyes), (pink hair, long hair, tiara), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, proud pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 59 | Nishino Flower |  | female, safe, unsure
+tag: (nishino flower \(umamusume\), umamusume:1.1),
+face: (shy, smile), (blue eyes), (light blue hair, short hair, flower ornament), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, holding watering can, (flower), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy smile, gentle), (blue eyes), (light blue hair, short hair, flower ornament), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding watering can, (flowers), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 60 | Air Shakur |  | female, safe, unsure
+tag: (air shakur \(umamusume\), umamusume:1.1),
+face: (expressionless, scowl), (red eyes), (black hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, jacket on shoulders), (white socks, sneakers), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cool expression, scowl), (red eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, jacket over shoulders), (white socks, sneakers), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, arms crossed, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 61 | Agnes Digital |  | female, safe, unsure
+tag: (agnes digital \(umamusume\), umamusume:1.1),
+face: (excited, otaku), (pink eyes), (pink hair, twintails), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, arm up, (sketchbook), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (excited expression, otaku), (pink eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, excited pose, (sketchbook), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 62 | Mayano Top Gun |  | female, safe, unsure
+tag: (mayano top gun \(umamusume\), umamusume:1.1),
+face: (grin), (blue eyes), (orange hair, ponytail), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, salute, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (orange hair, ponytail), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, pilot salute, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 63 | Matikane Tannhauser |  | female, safe, unsure
+tag: (matikane tannhauser \(umamusume\), umamusume:1.1),
+face: (smile), (blue eyes), (brown hair, short hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, ordinary), (blue eyes), (brown hair, short hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cheerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 64 | Meisho Doto |  | female, safe, unsure
+tag: (meisho doto \(umamusume\), umamusume:1.1),
+face: (nervous, clumsy), (blue eyes), (brown hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (nervous expression, clumsy), (blue eyes), (light brown hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, timid pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 65 | T.M. Opera O |  | female, safe, unsure
+tag: (t.m. opera o \(umamusume\), umamusume:1.1),
+face: (smile), (yellow eyes), (orange hair, short hair, crown), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, cape), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, dynamic pose, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (dramatic smile, proud), (yellow eyes), (orange hair, short hair, crown), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, cape), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, dramatic pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 66 | Narita Top Road |  | female, safe, unsure
+tag: (narita top road \(umamusume\), umamusume:1.1),
+face: (smile), (green eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, clenched hand, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (earnest smile, hardworking), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, determined pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 67 | Ines Fujin |  | female, safe, unsure
+tag: (ines fujin \(umamusume\), umamusume:1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, gentle), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 68 | Mr. C.B. |  | female, safe, unsure
+tag: (mr. c.b. \(umamusume\), umamusume:1.1),
+face: (light smile), (blue eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cool smile, mature), (blue eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cool pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 69 | Symboli Kris S |  | female, safe, unsure
+tag: (symboli kris s \(umamusume\), umamusume:1.1),
+face: (serious, closed mouth), (green eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (stoic expression, quiet), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, arms crossed, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 70 | Seeking the Pearl |  | female, safe, unsure
+tag: (seeking the pearl \(umamusume\), umamusume:1.1),
+face: (smile), (blue eyes), (blonde hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, global), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cheerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 71 | Yukino Bijin |  | female, safe, unsure
+tag: (yukino bijin \(umamusume\), umamusume:1.1),
+face: (light smile, rural), (blue eyes), (white hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, (snowflakes), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, rural), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, gentle pose, (snowflakes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 72 | Bamboo Memory |  | female, safe, unsure
+tag: (bamboo memory \(umamusume\), umamusume:1.1),
+face: (grin), (yellow eyes), (orange hair, short hair, headband), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, armband), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, pointing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (energetic grin, disciplinarian), (yellow eyes), (orange hair, short hair, headband), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, armband), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, pointing, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 73 | Tanino Gimlet |  | female, safe, unsure
+tag: (tanino gimlet \(umamusume\), umamusume:1.1),
+face: (smirk), (red eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, accessories), (white socks, boots), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cool smirk, rocker), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, studded accessories), (white socks, boots), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, cool pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 74 | Duramente |  | female, safe, unsure
+tag: (duramente \(umamusume\), umamusume:1.1),
+face: (closed mouth, serious), (yellow eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, clenched hand, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm expression, intense), (yellow eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, determined pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 75 | Cheval Grand |  | female, safe, unsure
+tag: (cheval grand \(umamusume\), umamusume:1.1),
+face: (shy, smile), (blue eyes), (brown hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy smile, gentle), (blue eyes), (brown hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, shy pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 76 | Verxina |  | female, safe, unsure
+tag: (verxina \(umamusume\), umamusume:1.1),
+face: (smile), (green eyes), (black hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident smile, elegant), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 77 | Vivlos |  | female, safe, unsure
+tag: (vivlos \(umamusume\), umamusume:1.1),
+face: (smile, idol), (pink eyes), (blonde hair, twintails), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, idol), (pink eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, idol pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UM 78 | Copano Rickey |  | female, safe, unsure
+tag: (copano rickey \(umamusume\), umamusume:1.1),
+face: (grin), (yellow eyes), (red hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, lucky), (yellow eyes), (red hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, charms), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, holding lucky charm, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 79 | Wonder Acute |  | female, safe, unsure
+tag: (wonder acute \(umamusume\), umamusume:1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gentle smile, mature), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow), (white socks, shoes), (serafuku, sailor collar, pleated skirt)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# UM 80 | Happy Meek |  | female, safe, unsure
+tag: (happy meek \(umamusume\), umamusume:1.1),
+face: (sleepy), (blue eyes), (white hair, long hair), (eyelashes)
+body: (horse tail, horse ears)
+clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, calm), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horse tail, horse ears)
+creative clothes: (tracen school uniform, purple bow, pleated skirt), (white socks, shoes), (serafuku, sailor collar)
+creative pose: (from front), standing, calm pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# UM 81 | Hayakawa Tazuna |  | female, unsure
+tag: (hayakawa tazuna, umamusume:1.1),
+face: (light smile), (green eyes), (brown hair, braid), (eyelashes)
+clothes: (green suit, green hat, white shirt, pencil skirt)
+pose: (straight-on), standing, holding clipboard, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, kind), (green eyes), (brown hair, braid), (eyelashes, eyebrows)
+creative clothes: (green suit, green hat, white shirt, pencil skirt)
+creative pose: (from front), standing, holding clipboard, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities

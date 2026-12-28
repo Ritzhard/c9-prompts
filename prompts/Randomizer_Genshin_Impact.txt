@@ -1,0 +1,1410 @@
+GENSHIN IMPACT    /    114 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# GI 01 | Jean | Mondstadt | female
+tag: (jean \(genshin impact\), genshin impact:1.1),
+face: (serious, closed mouth, tareme), (blue eyes, long eyelashes), (blonde hair, high ponytail, sidelocks, hair bow, black bow, swept bangs, hair between eyes), (eyelashes)
+clothes: (white shirt, high collar, ascot, cleavage, detached collar, cross pendant), (tailcoat, cropped jacket, gold trim, coattails, black belt, belt buckle), (white pants, tight pants), (knee boots, white footwear, high heel boots), (blue gloves, cuffs)
+pose: (straight-on), standing, hand on own hip, holding sword, arm up, (sword), (dandelion seed, wind, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (serious expression, calm, dignified, closed mouth, gentle eyes, composed), (blue eyes, long eyelashes), (blonde hair, high ponytail, sidelocks, black hair bow, swept bangs, long sidelocks framing face, hair between eyes), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white shirt, high collar, ascot, strapless white top, cleavage, detached collar, gold cross pendant), (dark blue tailcoat, cropped jacket, gold trim, long coattails, black corset belt, gold belt buckle, puffy upper sleeves, gold embroidery, favonius emblem), (white pants, tight pants), (white knee boots, high heel boots, gold boot trim), (dark blue gloves, white cuffs)
+creative pose: (from front), standing, knightly stance, one hand on hip, holding sword, sword raised, (slender knight sword, gold crossguard, blue grip, gleaming blade), (dandelion seeds, swirling wind, teal anemo glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, adult woman, colored extremities
+outfit: Sea Breeze Dandelion | (halter dress, white dress, skirt, blue ribbon, sandals) | (straight-on), standing, holding sword, sword, (dandelion seed, wind)
+creative outfit: (white halter dress, sheer skirt, blue ribbons, sandals) | (from front), standing, holding sword, (dandelion seeds, sea breeze)
+
+# GI 02 | Lisa | Mondstadt | female
+tag: (lisa \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, teasing, closed mouth), (green eyes, long eyelashes), (brown hair, long hair, wavy hair, swept bangs), (witch hat, purple hat, hat, pink rose, hat ornament, wide brim), (eyelashes)
+clothes: (purple dress, white shirt, cleavage, gold trim, bare shoulders, detached collar, purple capelet), (coattails, waist cape, lace, brooch), (black thighhighs, lace-trimmed legwear, pantyhose), (purple gloves, bracelet), (high heels, black footwear)
+pose: (straight-on), standing, contrapposto, hand up, holding lantern, (lantern, chain, electricity, sparks, open book)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, curvy, mature female, colored extremities
+creative face: (gentle smile, half-closed eyes, teasing, alluring, closed mouth, languid), (green eyes, long eyelashes), (light brown hair, long hair, wavy hair, hair tied low over one shoulder, side-swept bangs), (purple witch hat, rose on hat, pink rose, gold hat ornament, wide brim, pointed tip), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (purple dress, white corset top, cleavage, gold trim, bare shoulders, detached collar, purple capelet), (purple coattails, long waist cape, white lace, gold embroidery, purple gem brooch), (black thighhighs, lace-trimmed legwear, pantyhose), (purple gloves, gold bracelets), (black high heels, gold heel trim)
+creative pose: (from front), standing, hip cocked, one hand raised, holding lantern, (glowing purple lantern, ornate gold lamp on chain, electricity, purple lightning sparks, floating open book)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, curvy, mature woman, colored extremities
+outfit: A Sobriquet Under Shade | (white shirt, purple corset, skirt, glasses, book) | (straight-on), standing, holding book, book, (sparks)
+creative outfit: (white blouse, purple corset, dark skirt, glasses, books) | (from front), standing, holding book, (purple sparks)
+
+# GI 03 | Rosaria | Mondstadt | female
+tag: (rosaria \(genshin impact\), genshin impact:1.1),
+face: (expressionless, bored, half-closed eyes, closed mouth), (pink eyes, long eyelashes, eyeshadow), (red hair, short hair, hair over one eye, swept bangs), (black veil, headdress, crown), (eyelashes)
+body: (pale skin)
+clothes: (nun, red trim, side slit, backless outfit, bare shoulders, cleavage cutout, cross ornament), (cape, black capelet), (elbow gloves, white gloves, gloves, claw ring), (fishnet pantyhose, garter straps, thigh strap), (high heels, black footwear, knee boots)
+pose: (straight-on), standing, hand on own hip, holding polearm, polearm, (spear, lance, sword, tassel), (ice crystal, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (cold expression, expressionless, bored, half-closed eyes, closed mouth, aloof), (pink eyes, magenta eyes, long eyelashes, dark eyeshadow), (dark red hair, wine red hair, short hair, hair over one eye, swept bangs), (black nun veil, white veil lining, spiked headdress, silver thorn crown), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black nun outfit, red trim, high slit, backless, bare shoulders, cleavage cutout, silver cross ornaments, corset waist), (red-lined cape, short black capelet), (white elbow gloves, claw gloves, silver claw rings, metal fingertips), (fishnet pantyhose, garter straps, thigh strap), (black high heels, knee boots)
+creative pose: (from front), standing, leaning slightly, hand on hip, holding polearm, (spear, dark lance with silver cross-shaped blade, red tassel), (ice crystals, cold mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+outfit: To the Church's Free Spirit | (crop top, orange jacket, jeans, belt, boots) | (straight-on), standing, contrapposto, (ice crystal)
+creative outfit: (black crop top, orange jacket, jeans, belt, boots) | (from front), standing, casual pose, (ice crystals)
+
+# GI 04 | Eula | Mondstadt | female
+tag: (eula \(genshin impact\), genshin impact:1.1),
+face: (serious, smug, closed mouth, smirk), (yellow eyes, purple eyes, long eyelashes), (light blue hair, blue hair, medium hair, wavy hair, asymmetrical bangs), (black hairband, hair ornament), (eyelashes)
+clothes: (black leotard, highleg, long sleeves, white sleeves, puffy sleeves, white collar, blue necktie, cleavage cutout), (blue cape, black cape, cape, jewelry, gold chain), (black gloves, black belt), (thigh boots, black footwear, gold trim, high heels, thigh strap)
+pose: (straight-on), standing, contrapposto, holding sword, sword, greatsword, (golden sword), (ice crystal, ice shard, snowflakes, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (serious expression, haughty, cool, closed mouth, proud, slight smirk), (yellow eyes, purple-gold gradient eyes, long eyelashes), (light blue hair, pale ice blue hair, medium hair, wavy hair, asymmetrical bangs, hair over one side), (black hairband, blue and gold hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black leotard, high-cut, white long sleeves, puffy sleeves, white collar, blue necktie, cleavage cutout), (blue and black feathered cape, short asymmetrical cape, gold ornaments, lawrence clan emblem, gold chains), (black gloves, black corset belt), (black thigh boots, blue accents, gold trim, high heels, thigh strap)
+creative pose: (from front), standing, elegant fencer stance, holding greatsword, sword lowered, (ornate claymore, dark blue and gold blade), (ice crystals, floating ice shards, snowflakes, cryo glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 05 | Beidou | Liyue | female
+tag: (beidou \(genshin impact\), genshin impact:1.1),
+face: (grin, open mouth, teeth), (red eyes, tsurime, long eyelashes), (eyepatch, colored eyepatch), (brown hair, very long hair, hair bun, hairpin, hair stick, long sidelocks), (eyelashes)
+body: (tan)
+clothes: (china dress, red dress, black dress, sleeveless, high collar, cleavage, side slit, gold trim, pelvic curtain, embroidery), (coat on shoulders, black coat, red coat), (black shorts), (thigh boots, black footwear, tassel, high heels), (fingerless gloves, elbow gloves, black gloves, gold bracer, gold armlet)
+pose: (straight-on), standing, legs apart, hand on own hip, holding sword, sword, greatsword, (sword over shoulder, tassel), (sparks, sea spray)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, mature female, colored extremities
+creative face: (confident grin, open mouth, bold, teeth, hearty, fearless), (red eyes, sharp eyes, long eyelashes), (eyepatch, red eyepatch over left eye), (dark brown hair, very long hair, hair bun, gold hairpin, hair stick, long sidelocks, hair down back), (eyelashes, eyebrows)
+creative body: (tan skin)
+creative clothes: (red and black chinese dress, sleeveless, high collar, cleavage, high slit, gold trim, pelvic curtain, gold dragon embroidery), (fur-collared captain coat on shoulders, black and red coat), (black shorts), (black thigh boots, tassels, gold trim, high heels), (fingerless gloves, black elbow gloves, gold bracers, gold armlet)
+creative pose: (from front), standing, wide stance, hand on hip, holding greatsword, (huge sword over shoulder, heavy dark claymore, red tassel), (purple lightning sparks, sea spray)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, mature woman, colored extremities
+
+# GI 06 | Ningguang | Liyue | female
+tag: (ningguang \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, closed mouth), (red eyes, long eyelashes), (white hair, very long hair, straight hair, calves, parted bangs, hair bun), (hair ornament, hairpin, tassel), (eyelashes)
+body: (pale skin)
+clothes: (china dress, white dress, yellow dress, sleeveless, high collar, side slit, gold trim, phoenix print, cleavage cutout), (fur shawl, white shawl, detached sleeves), (elbow gloves, black gloves, claw ring, bracelet), (high heels, black footwear, bare legs, gold anklet, tassel)
+pose: (straight-on), standing, contrapposto, hand up, (gem, screen, crystal), (smoking pipe)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, elegant, half-closed eyes, composed, closed mouth, refined), (red eyes, long eyelashes), (white hair, very long hair, straight hair, hair reaching calves, parted bangs, hair bun), (gold hair ornament, hairpin, tassels, red tassel, fan-shaped hairpiece), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and gold chinese dress, qipao, sleeveless, high collar, high slit, gold embroidery, phoenix pattern, cleavage cutout, fitted), (white fur shawl, detached sleeves), (black elbow gloves, gold nail guards, long claw rings, gold bracelets), (black high heels, bare legs, gold anklet, red tassel at waist)
+creative pose: (from front), standing, graceful pose, hand up, fingers extended, (floating golden gems, jade screen, glowing amber crystals orbiting, translucent gold geo barrier), (smoking pipe, gold tobacco pipe)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+outfit: Orchid's Evening Gown | (evening gown, side slit, gold trim, gloves) | (straight-on), standing, contrapposto
+creative outfit: (blue and white evening gown, high slit, gold trim, gloves) | (from front), standing, elegant pose, (floating jade)
+
+# GI 07 | Keqing | Liyue | female
+tag: (keqing \(genshin impact\), genshin impact:1.1),
+face: (serious, determined, closed mouth, tsurime), (purple eyes, pink eyes, long eyelashes), (purple hair, twintails, double bun, cone hair bun, long hair, blunt bangs, braided sidelock), (hair ornament, hairpin), (eyelashes)
+clothes: (purple dress, short dress, sleeveless, high collar, frills, gold trim, bare shoulders, layered skirt, bubble skirt), (purple capelet, detached sleeves, diamond print, frilled sleeves), (black gloves, bracelet), (black pantyhose), (high heels, purple footwear), (back bow)
+pose: (straight-on), standing, fighting stance, holding sword, (sword, golden sword), (lightning, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, determined, focused, closed mouth, sharp gaze, proud), (purple eyes, pink-purple eyes, long eyelashes), (purple hair, twintails, double bun, cone hair bun, cat-ear shaped buns, long hair, blunt bangs, braided sidelocks), (gold hair ornament, purple gem hairpin), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (purple dress, short dress, sleeveless, high collar, white frills, gold trim, bare shoulders, layered skirt, bubble skirt), (purple capelet, detached sleeves, diamond pattern, frilled sleeves), (black gloves, gold bracelets), (black pantyhose), (purple high heels, gold heel ornaments), (purple bow at back, long ribbon tails)
+creative pose: (from front), standing, swordswoman stance, one arm back, holding sword, (slender sword, purple and gold blade), (purple lightning, electro sparks, thin lightning stiletto)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Opulent Splendor | (black dress, gold dress, off shoulder, chinese clothes, flower ornament, black thighhighs) | (straight-on), standing, contrapposto, (lightning)
+creative outfit: (black and gold dress, off-shoulder, chinese style, flower ornaments, black stockings) | (from front), standing, elegant pose, (purple lightning)
+
+# GI 08 | Ganyu | Liyue | female
+tag: (ganyu \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, light smile, shy, half-closed eyes), (purple eyes, gradient eyes, long eyelashes), (light blue hair, long hair, ahoge, low ponytail, wavy hair, sidelocks, blunt bangs), (eyelashes)
+body: (curled horns, black horns, red horns, goat horns)
+clothes: (black bodysuit, sleeveless, high collar, white tabard, white shirt, bare shoulders), (detached sleeves, white sleeves, wide sleeves, gold trim, black gloves), (neck bell, bell, cowbell), (waist cape, blue cape, tassel, chinese knot), (black pantyhose, bodystocking, high heels, white footwear)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (bow, blue bow, yellow bow), (lotus, flower, snowflakes, glowing, qingxin flower)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle, soft smile, shy, closed mouth, sleepy eyes), (purple eyes, gradient eyes, long eyelashes), (light blue hair, long hair, ahoge, low ponytail, wavy hair, sidelocks, blunt bangs), (eyelashes, eyebrows)
+creative body: (curled horns, black and red horns, goat horns, fair skin)
+creative clothes: (black bodysuit, sleeveless, high neck, white tabard, gold pattern, short white top, bare shoulders), (white detached sleeves, wide sleeves, blue gradient, gold trim, black gloves), (neck bell, gold bell, cowbell), (blue waist cape, red tassels, red rope knot, chinese knot), (black pantyhose, bodystocking, white high heels, gold trim)
+creative pose: (from front), standing, demure pose, holding bow, (ornate bow, blue and gold bow, glowing bowstring), (ice lotus, floating frost flower, snowflakes, cryo glow, qingxin flowers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Twilight Blossom | (white dress, purple dress, long sleeves, flower ornament, chinese clothes) | (straight-on), standing, contrapposto, (qingxin flower)
+creative outfit: (white and purple dress, long sleeves, flower ornaments, chinese style) | (from front), standing, graceful pose, (qingxin flowers)
+
+# GI 09 | Yanfei | Liyue | female
+tag: (yanfei \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth), (green eyes, aqua eyes, long eyelashes), (pink hair, long hair, low twintails, colored tips, blunt bangs), (antlers, deer antlers), (red hat, black hat, hat), (eyelashes)
+body: (holding scale, stomach tattoo)
+clothes: (crop top, bandeau, midriff, navel, gold trim), (wide sleeves, white sleeves, detached sleeves, two-sided fabric), (red skirt, miniskirt, pelvic curtain, yellow bow, pendant, black shorts), (red footwear, fur trim, white trim, thigh strap)
+pose: (straight-on), standing, hand up, (balance scale, book, pyrokinesis, seal \(animal\), swirl)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smile, open mouth, cheerful, bright eyes, confident, energetic), (green eyes, teal eyes, long eyelashes), (pink hair, salmon pink hair, long hair, low twintails, white hair tips, blunt bangs), (small antlers, white deer antlers), (red and black hat, scholar hat, gold ornament), (eyelashes, eyebrows)
+creative body: (holding scales, stomach tattoo, fair skin)
+creative clothes: (red crop top, bandeau, midriff, navel, gold trim), (white wide sleeves, detached sleeves, red lining, long hanging sleeves), (red skirt, short skirt, pelvic curtain, yellow bow, gold scales pendant, black shorts), (red boots, white fur trim, thigh strap)
+creative pose: (from front), standing, lively pose, one hand raised, (small gold balance scale, floating law book, fire magic, red seals, flame swirl)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 10 | Shenhe | Liyue | female
+tag: (shenhe \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, expressionless), (blue eyes, grey eyes, long eyelashes), (white hair, grey hair, very long hair, single braid, braid, hair over one eye, colored tips), (hair ornament, tassel, hair flower), (eyelashes)
+body: (pale skin)
+clothes: (white bodysuit, black bodysuit, high collar, sleeveless, hip vent, side cutout, cleavage cutout, gold trim, skin tight), (cropped jacket, shoulder cutout, puffy sleeves), (black pantyhose, toeless legwear, stirrup legwear), (fingerless gloves, black gloves, gloves), (detached sleeves, white sleeves, tassel)
+pose: (straight-on), standing, gesture, holding polearm, (spear, polearm, tassel), (talisman, spirit, snowflakes, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm expression, expressionless, serene, distant, closed mouth, cool), (light blue eyes, pale grey-blue eyes, long eyelashes), (white hair, silver hair, very long hair, single braid, long thick braid, hair over one eye, gradient dark hair tips), (red hair ornament, red cords, red rope tassel, hair flower), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and black bodysuit, high collar, sleeveless, hip cutout, side cutout, cleavage cutout, gold trim, skin tight), (short white cropped jacket, shoulder cutouts, puffy sleeves, blue gradient), (black pantyhose, lace pattern, toeless legwear, stirrup legwear), (black fingerless gloves, partial gloves), (white detached sleeves, red rope bindings on arms, tassels at waist)
+creative pose: (from front), standing, poised, one hand in talisman gesture, holding polearm, (white and blue spear, long polearm, red tassel), (floating ice talisman, frost spirit, snowflakes, cold mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+outfit: Frostflower Dew | (white dress, blue dress, long sleeves, flower ornament) | (straight-on), standing, contrapposto, (snowflakes)
+creative outfit: (white and blue dress, long sleeves, frost flower ornaments) | (from front), standing, graceful pose, (snowflakes)
+
+# GI 11 | Yun Jin | Liyue | female, safe
+tag: (yun jin \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth), (red eyes, long eyelashes, red eyeshadow), (black hair, purple hair, long hair, blunt bangs, braid, twin braids, tassel), (black hat, pom pom \(cheerleading\), jewelry), (eyelashes)
+clothes: (chinese clothes, blue coat, pink collar, yunjian, gold trim, long sleeves, layered capelet), (white skirt, bubble skirt, bloomers), (black footwear, white leggings), (flag, tassel)
+pose: (straight-on), standing, outstretched arm, holding polearm, polearm, (spear, tassel, holding behind back), (sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, poised, bright eyes, closed mouth, graceful, confident), (red eyes, long eyelashes, red eyeshadow), (black hair, dark purple hair, long hair, blunt bangs, blue braids, twin braids with tassels), (black opera hat, pink pompoms, gold ornaments, purple tassels), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (chinese opera costume, dark blue coat, purple and navy, pink collar, cloud collar, gold embroidery, long sleeves, layered capelet), (white skirt, bubble skirt, pleated, pink lining, bloomers), (black boots, white leggings, gold trim), (four yellow flags on back, opera general flags, tassels)
+creative pose: (from front), standing, opera pose, one arm extended, holding polearm, (ornate spear, red tassel, spear held behind back), (golden geo sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), adult woman, colored extremities
+
+# GI 12 | Yelan | Liyue | female
+tag: (yelan \(genshin impact\), genshin impact:1.1),
+face: (smirk, half-closed eyes, closed mouth), (green eyes, long eyelashes), (dark blue hair, short hair, bob cut, asymmetrical hair, diagonal bangs, colored tips), (earrings, mole on chest), (eyelashes)
+clothes: (fur-trimmed jacket, white jacket, jacket on shoulders, white coat, gold trim), (blue bodysuit, black bodysuit, sleeveless, high collar, cleavage cutout, side slit, pelvic curtain, backless outfit), (white gloves, elbow gloves, single glove, bracelet, armlet), (black pantyhose, thigh strap), (high heels, black footwear)
+pose: (straight-on), standing, contrapposto, holding bow \(weapon\), bow \(weapon\), arm up, (blue bow, string), (dice, thread, water drop)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (smirk, confident, sly, half-closed eyes, mysterious, closed mouth), (green eyes, long eyelashes), (dark blue hair, short hair, bob cut, asymmetrical hair, diagonal bangs, blue gradient tips, one long sidelock), (earrings, tassel earring, mole on chest), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white fur-trimmed jacket, jacket on shoulders, cropped white coat, blue lining, gold trim), (blue and black bodysuit, sleeveless, high neck, cleavage cutout, high slit, pelvic curtain, backless, gold accents), (white gloves, elbow gloves, single glove, jade bracelet, armlet), (black pantyhose, thigh strap, dice charm), (black high heels)
+creative pose: (from front), standing, hip cocked, holding bow, arm up, (thin blue bow, glowing string), (floating dice, glowing blue water thread, lifeline, hydro droplets)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, mature woman, colored extremities
+
+# GI 13 | Xianyun | Liyue | female
+tag: (xianyun \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth, half-closed eyes), (green eyes, aqua eyes, long eyelashes, red eyeliner), (black hair, very long hair, ponytail, low ponytail, colored tips, gradient hair, parted bangs), (red-framed eyewear, glasses, semi-rimless eyewear), (hair ornament, hair stick), (eyelashes)
+clothes: (black bodysuit, high collar, long sleeves, gold trim, skin tight, cleavage cutout), (aqua cape, white cape, feathers), (black gloves, bracelet, tassel, pendant), (high heels, black footwear, black leggings)
+pose: (straight-on), standing, adjusting eyewear, folded, (flying, white feathers, swirl, folding fan)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, composed, intellectual, closed mouth, half-closed eyes, dignified), (green eyes, teal eyes, long eyelashes, red eyeliner), (black hair, very long hair, ponytail, low ponytail, teal hair tips, gradient hair, parted bangs), (red-framed eyewear, glasses, semi-rimless glasses), (gold hair ornament, hair stick, feather ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black bodysuit, high collar, long sleeves, gold trim, skin tight, cleavage cutout, white chest panel), (teal and white feathered cape, crane feathers, wing-like sleeves, feather shawl over arms), (black gloves, gold bracelets, red tassels, jade pendant), (black high heels, black leggings)
+creative pose: (from front), standing, upright, adjusting eyewear, other arm folded, (cranes flying, white crane feathers drifting, teal anemo swirl, folding fan)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 14 | Zibai | Liyue | female
+tag: (zibai \(genshin impact\), genshin impact:1.1),
+face: (light smile, tareme, closed mouth), (yellow eyes, long eyelashes), (white hair, long hair, high ponytail, braid, parted bangs, long sidelocks), (crescent hair ornament, tassel), (eyelashes)
+clothes: (long coat, green coat, fur trim, white trim, wide sleeves, cloud print, gold trim), (white bodysuit, china dress, side slit, high collar, sleeveless), (white thighhighs), (high heels, white footwear), (tassel, pendant)
+pose: (straight-on), standing, contrapposto, holding sword, (sword), (white petals, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm smile, serene, gentle eyes, closed mouth, composed, graceful), (yellow eyes, gold eyes, long eyelashes), (white hair, long hair, high ponytail, braid, parted bangs, long sidelocks), (gold crescent hair ornament, tassel), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (green long coat, white fur trim, wide sleeves, cloud pattern, gold embroidery, coat worn open, long hem), (white bodysuit, qipao, high slit, high collar, sleeveless, gold trim), (white thighhighs), (white high heels), (gold tassels, jade pendant, red cord knot at waist)
+creative pose: (from front), standing, graceful stance, holding sword, (slender straight sword, jian, gold guard, tassel on pommel, blade lowered), (drifting white petals, soft moonlight glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# GI 15 | Kamisato Ayaka | Inazuma | female
+tag: (kamisato ayaka, genshin impact:1.1),
+face: (light smile, closed mouth, tareme), (grey eyes, blue eyes, long eyelashes, mole under eye), (light blue hair, grey hair, blue hair, long hair, high ponytail, blunt bangs, hime cut, long sidelocks), (hair ornament, tassel, hair ribbon, pink ribbon, flower knot), (eyelashes)
+clothes: (armored dress, blue dress, black dress, japanese armor, breastplate, armor, gold trim, crest), (wide sleeves, detached sleeves, bridal gauntlets, arm guards), (blue skirt, pleated skirt, floral print, back bow, large bow), (white socks, tabi, sandals, shin guards, anklet), (red choker, tassel)
+pose: (straight-on), standing, contrapposto, holding sword, sword, holding fan, hand fan, folding fan, (katana, hilt), (snowflake print), (snowflakes, petals, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, calm, graceful, closed mouth, soft eyes, refined), (grey eyes, blue-grey eyes, long eyelashes, mole under eye), (light blue hair, pale silver-blue hair, long hair, high ponytail, blunt bangs, hime cut, long sidelocks), (black hair ornament, red tassels, pink hair ribbon, flower knot), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue and black armored dress, japanese armor, breastplate, dou chest armor, gold trim, kamisato crest), (light blue wide sleeves, detached sleeves, bridal gauntlets, blue arm guards, red cords), (dark blue skirt, pleated skirt, flower print, sakura pattern, large blue bow at back), (white socks, tabi, sandals, shin guards, blue ribbon anklets), (red choker, tassel)
+creative pose: (from front), standing, elegant pose, holding sword, holding folding fan, (katana lowered at side, blue and silver hilt), (open paper fan near face, snowflake pattern), (snowflakes, cherry blossom petals, frost mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Springbloom Missive | (white dress, pink dress, floral print, ribbon, sandals) | (straight-on), standing, holding fan, hand fan, folding fan, (cherry blossoms)
+creative outfit: (white and pink dress, flower pattern, ribbon, sandals) | (from front), standing, holding folding fan, (cherry blossoms)
+
+# GI 16 | Yoimiya | Inazuma | female
+tag: (yoimiya \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, grin), (yellow eyes, orange eyes, long eyelashes), (blonde hair, orange hair, high ponytail, ponytail, hair between eyes, sidelocks), (orange hair ornament, hair stick), (eyelashes)
+body: (arm tattoo, chest tattoo, flower tattoo, red tattoo)
+clothes: (sarashi, bandages, bare shoulders, bandaged arm), (orange kimono, short kimono, red rope, bow, goldfish print, butterfly print), (black shorts, pouch, tube), (knee boots, red footwear, black footwear, single thighhigh, asymmetrical legwear, fingerless gloves)
+pose: (straight-on), standing, dynamic pose, holding bow \(weapon\), bow \(weapon\), drawing bow, (red bow, yellow bow), (fireworks, sparkler, sparks, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic, grin, lively), (yellow eyes, orange eyes, long eyelashes), (blonde hair, orange-blonde hair, high ponytail, messy ponytail, hair between eyes, sidelocks), (orange hair ornament, red butterfly knot, hair stick), (eyelashes, eyebrows)
+creative body: (arm tattoo, chest tattoo, red flower tattoo, fair skin)
+creative clothes: (sarashi, chest wrap, bandages, bare shoulders, bandaged arm), (orange kimono, short kimono, kimono off one shoulder, red rope, shimenawa-style obi bow, goldfish pattern, butterfly print), (black shorts, hip pouch, firework tubes at waist), (red and black knee boots, single thighhigh, asymmetrical legwear, fingerless glove)
+creative pose: (from front), standing, dynamic pose, holding bow, drawing bow, (red and gold bow, flaming arrow), (fireworks, sparklers, bursting sparks, goldfish-shaped lights, embers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 17 | Raiden Shogun | Inazuma | female
+tag: (raiden shogun, genshin impact:1.1),
+face: (serious, closed mouth, tsurime), (purple eyes, glowing eyes, long eyelashes, red eyeliner), (mole under eye), (purple hair, very long hair, long braid, blunt bangs, sidelocks), (hair flower, hair ornament), (eyelashes)
+body: (pale skin)
+clothes: (purple kimono, short kimono, patterned, lightning, floral print, wide sleeves, cleavage, white collar, two-sided fabric), (shoulder armor, single pauldron, gold trim), (tassel, back bow, large bow, obijime), (purple thighhighs, lace-trimmed legwear), (sandals, geta, strap), (black choker, purple bridal gauntlets)
+pose: (straight-on), standing, hand on own chest, holding sword, (sword), (lightning, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (serious expression, calm, stern, closed mouth, regal, cold gaze), (purple eyes, glowing eyes, long eyelashes, red eyeliner), (mole under eye), (purple hair, dark violet hair, very long hair, long braid, low braided ponytail reaching ankles, blunt bangs, sidelocks), (purple flower hair ornament, fan-shaped hairpiece, tomoe ornament), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (purple kimono, short kimono, pattern, lightning and flower print, wide sleeves, cleavage, white inner collar, red lining), (shoulder armor, single pauldron, gold trim), (red obi cord, tassels, large obi bow at back, obijime, electro tomoe emblem), (purple thighhighs, lace-top), (sandals, platform geta, purple straps), (black choker, purple bridal gauntlets)
+creative pose: (from front), standing, commanding pose, hand at chest, holding katana, (glowing purple sword, musou isshin, crackling blade), (purple lightning, electro eye behind, thunder sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 18 | Kujou Sara | Inazuma | female
+tag: (kujou sara, genshin impact:1.1),
+face: (serious, closed mouth, tsurime), (yellow eyes, long eyelashes), (dark blue hair, black hair, purple hair, short hair, bob cut, blunt bangs), (tengu mask, red mask, mask on head, mask), (eyelashes)
+body: (feathered wings, black wings, wings)
+clothes: (white haori, cropped jacket, black shirt, gold trim, two-sided fabric, detached sleeves, shoulder armor), (yellow bow, obi, back bow, hakama shorts, purple shorts, crest), (black socks, black leggings), (geta, strap), (black gloves, arm guards, red rope)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (yellow bow), (black feathers, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, medium breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth, sharp gaze, disciplined), (yellow eyes, gold eyes, long eyelashes), (dark blue hair, black-purple hair, short hair, bob cut, blunt bangs), (red tengu mask, mask on head, mask worn on side of head, long nose mask), (eyelashes, eyebrows)
+creative body: (black feathered wings, tengu wings, wings on lower back, fair skin)
+creative clothes: (white haori, cropped jacket, black bodysuit top, gold trim, purple lining, detached sleeves, shoulder armor), (yellow bow, obi, large bow at back, purple hakama shorts, tomoe crest), (black kneehighs, black leggings), (geta, tall single-tooth geta, red straps), (black gloves, arm guards, red rope)
+creative pose: (from front), standing, upright archer stance, holding bow, (large purple and gold bow, crow feather fletched arrow), (black feathers drifting, purple lightning sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, medium breasts, adult woman, colored extremities
+
+# GI 19 | Sangonomiya Kokomi | Inazuma | female
+tag: (sangonomiya kokomi, genshin impact:1.1),
+face: (light smile, closed mouth, tareme), (purple eyes, pink eyes, long eyelashes), (pink hair, very long hair, colored tips, gradient hair, wavy ends, sidelocks, blunt bangs), (hair ornament, hairpin), (eyelashes)
+body: (pale skin)
+clothes: (white dress, purple dress, short dress, bare shoulders, frills, bow, bodice, shell, gold trim, back ribbon), (detached sleeves, puffy sleeves, cuffs, white gloves), (white thighhighs, lace-trimmed legwear, blue shorts), (sandals, tail ribbon)
+pose: (straight-on), standing, floating, hand up, (water, jellyfish, bubble, ribbon, fish)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, calm, serene, closed mouth, soft eyes, composed), (purple eyes, pale pink-purple eyes, long eyelashes), (pink hair, pale salmon hair, very long hair, blue hair tips, gradient hair, wavy ends, fin-like sidelocks, blunt bangs), (pink bow hair ornament, conch shell ornament, pearl hairpin), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and purple dress, short dress, bare shoulders, frills, bow, navy blue bodice, shell and pearl ornaments, gold trim, bow-shaped back ribbon), (detached sleeves, puffy sleeves, sheer cuffs, fin-like sleeve ends, white gloves), (white thighhighs, lace-top, blue shorts), (sandals, bow-shaped fish tail ribbons at waist, vision at chest)
+creative pose: (from front), standing, floating slightly, hand up, (floating water, fish swimming around, small jellyfish, water bubbles, hydro ribbons, pink and blue fish), (floating scroll catalyst)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+outfit: Sanguine Rouge | (red dress, white dress, gold trim, ribbon) | (straight-on), standing, contrapposto, (bubble)
+creative outfit: (red and white dress, gold trim, ribbons) | (from front), standing, graceful pose, (water bubbles)
+
+# GI 20 | Yae Miko | Inazuma | female
+tag: (yae miko, genshin impact:1.1),
+face: (smirk, half-closed eyes, teasing, closed mouth), (purple eyes, long eyelashes), (pink hair, very long hair, low-tied long hair, parted bangs, long sidelocks), (hair ornament, headpiece, earrings), (eyelashes)
+body: (fox ears, animal ear fluff, floppy ears)
+clothes: (miko, white kimono, sleeveless, bare shoulders, sideboob, gold trim, red collar), (detached sleeves, wide sleeves, two-sided fabric), (hakama skirt, red skirt, miniskirt, side slit, pelvic curtain, jewelry, red ribbon), (bare legs, sandals, strap, anklet, thigh strap)
+pose: (straight-on), standing, holding gohei, (wand, staff, streamers), (spirit, petals, sparks, ofuda)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (sly smile, half-closed eyes, teasing, mischievous, closed mouth, alluring), (purple eyes, long eyelashes), (pink hair, very long hair, low-tied hair, hair tied near ends, parted bangs, long sidelocks), (gold hair ornament, gold headpiece, hanging earrings, purple gem earrings), (eyelashes, eyebrows)
+creative body: (fox ears, pink ear fur, floppy ears, fair skin)
+creative clothes: (miko, white kimono, sleeveless, bare shoulders, sideboob, gold trim, red collar), (detached sleeves, wide sleeves, sakura pattern, red lining, purple gradient), (red hakama skirt, short skirt, high slit, pelvic curtain, gold ornaments, red ribbon at back), (bare legs, sandals, red straps, gold anklets, thigh strap)
+creative pose: (from front), standing, coy pose, one hand near lips, holding gohei, (purification wand, gold staff with paper streamers), (pink fox spirits, sakura petals, purple lightning sparks, floating ofuda)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 21 | Kuki Shinobu | Inazuma | female
+tag: (kuki shinobu, genshin impact:1.1),
+face: (closed mouth, tsurime, serious), (purple eyes, long eyelashes), (green hair, short ponytail, high ponytail, swept bangs, hair ribbon, red ribbon, hair tie), (mouth mask, black mask, mask), (eyelashes)
+clothes: (crop top, mesh, undershirt, midriff, navel), (cropped jacket, purple jacket, short sleeves, hood, gold trim, shoulder armor), (black shorts, rope belt, red belt, back bow, waist cape, purple cape), (pink armor, knee pads), (black thighhighs, fishnets), (sandals, black gloves, arm guards)
+pose: (straight-on), standing, fighting stance, hand on own hip, holding sword, sword, (short sword, reverse grip), (ring, sparks, hoop)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (calm expression, cool, composed, sharp gaze, serious), (purple eyes, long eyelashes), (green hair, short ponytail, high ponytail, swept bangs, red hair ribbon, rope hair tie), (black mouth mask, mask covering lower face, oni fang pattern on mask), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black crop top, mesh, fishnet undershirt, midriff, navel), (purple cropped jacket, short sleeves, hood, gold trim, shoulder armor), (black shorts, red rope belt, shimenawa rope bow at back, purple waist cloth), (pink thigh armor, knee pads, single armored leg guard), (black thighhighs, fishnet legwear), (sandals, black gloves, arm guards)
+creative pose: (from front), standing, ninja stance, hand on hip, holding sword, (short sword, tanto-like blade in reverse grip), (purple electro ring, lightning sparks, throwing hoop)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# GI 22 | Chiori | Inazuma | female
+tag: (chiori \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, tsurime), (red eyes, orange eyes, long eyelashes), (brown hair, side ponytail, drill hair, streaked hair, ponytail, swept bangs), (hair flower, hair stick, tassel), (eyelashes)
+clothes: (yellow shirt, short kimono, floral print, black collar, jacket), (detached sleeves, black sleeves, wide sleeves), (obi, back bow), (black skirt, frills, striped apron, grey apron, asymmetrical clothes), (black pantyhose, patterned legwear), (sandals, red footwear, black footwear, geta), (pouch, spool)
+pose: (straight-on), standing, hand on own hip, holding sword, (katana, sword, sheathed), (sparkle, scissors, thread)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, aloof, sharp gaze, closed mouth, cool, unimpressed), (red eyes, orange-red eyes, long eyelashes), (brown hair, side ponytail, drill hair, blonde streak, long curled ponytail, swept bangs), (red flower hair ornament, hair stick, tassel), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (yellow kimono top, short kimono, flower pattern, mustard yellow, black collar, haori-style jacket), (black detached sleeves, wide sleeves, gold lining), (red obi, large bow at back, obi cord), (black skirt, frills, grey striped apron, asymmetrical hem), (black pantyhose, patterned legwear), (red and black platform sandals, tall geta), (sewing kit pouch, thread spools)
+creative pose: (from front), standing, poised, hand on hip, holding katana, (slender katana, second blade at hip), (small sewing doll automaton, floating tailor doll tamoto, geo sparkles, scissors and thread)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GI 23 | Yumemizuki Mizuki | Inazuma | female
+tag: (yumemizuki mizuki, genshin impact:1.1),
+face: (light smile, tareme, closed mouth), (pink eyes, long eyelashes), (light blue hair, aqua hair, long hair, wavy hair, fluffy hair, parted bangs), (frilled bonnet, white bonnet, purple flower, ribbon), (eyelashes)
+body: (pink tail, pointy ears)
+clothes: (sleeveless shirt, pink shirt, bare shoulders, frilled collar), (detached sleeves, white sleeves, frills, ribbon), (purple shorts, white apron, apron, back bow), (black choker, bell), (tapir tail), (white socks, sandals, purple footwear)
+pose: (straight-on), standing, holding tray, (tray, cup, snack), (spirit, bubble, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, soft eyes, kind, closed mouth, warm, sleepy calm), (pink eyes, long eyelashes), (light blue hair, pale aqua hair, long hair, wavy hair, fluffy hair, parted bangs), (white frilled bonnet, purple flowers, ribbon), (eyelashes, eyebrows)
+creative body: (pink tail, pointy ears, fair skin)
+creative clothes: (pink sleeveless top, bare shoulders, frilled collar), (white detached sleeves, frills, wide cuffs, ribbon ties), (purple shorts, white apron, waitress-style apron, purple obi bow at back), (black choker, bell), (soft tapir-like tail), (white socks, purple platform sandals)
+creative pose: (from front), standing, hostess pose, holding tray, (drink bottle on tray, cups, snacks), (floating purple plush creatures, small round baku spirits, dream bubbles, soft sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 24 | Candace | Sumeru | female
+tag: (candace \(genshin impact\), genshin impact:1.1),
+face: (serious, closed mouth), (heterochromia, yellow eyes, purple eyes, long eyelashes), (dark blue hair, long hair, blunt bangs, braid, hair rings), (gold circlet, headdress, gem, headpiece, ancient egyptian clothes), (eyelashes)
+body: (dark skin)
+clothes: (crop top, bandeau, midriff, navel, gold trim, bare shoulders, usekh collar), (blue skirt, pleated skirt, side slit, pelvic curtain, gold belt, aqua sash), (armlet, jewelry, bracelet, anklet, capelet), (sandals, gladiator sandals, bare legs)
+pose: (straight-on), standing, fighting stance, holding polearm, polearm, holding shield, (spear, staff, sword), (shield), (sand, water drop)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, dark-skinned female, colored extremities
+creative face: (serious expression, calm, resolute, closed mouth, protective, steady gaze), (heterochromia, yellow eye, purple eye, long eyelashes, eye of horus makeup), (dark blue hair, long hair, blunt bangs, braided hair, gold hair rings, twin braids at front), (gold circlet, headdress, blue gem, egyptian headpiece), (eyelashes, eyebrows)
+creative body: (dark skin, brown skin)
+creative clothes: (white crop top, bandeau, midriff, navel, gold trim, bare shoulders, usekh collar), (dark blue skirt, pleated skirt, high slit, pelvic curtain, gold belt, teal sash), (gold armlets, gold jewelry, bracelets, anklets, shoulder cape), (sandals, gladiator sandals, bare legs)
+creative pose: (from front), standing, guard stance, holding polearm, holding shield, (golden spear, long staff with curved blade), (round blue and gold shield, scarab motif, glowing hydro edge), (drifting sand, water droplets)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, dark-skinned female, adult woman, colored extremities
+
+# GI 25 | Nilou | Sumeru | female
+tag: (nilou \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth, light blush), (aqua eyes, long eyelashes), (red hair, very long hair, low twintails, twintails, parted bangs), (fake horns, horn ornament, headdress), (white veil, headpiece, circlet, gem), (eyelashes)
+clothes: (dancer, crop top, bandeau, midriff, navel, gold trim, brooch), (detached sleeves, wide sleeves, blue sleeves, bracelet), (blue skirt, layered skirt, side slit, pelvic curtain, lotus print, gold chain), (jewelry, anklet, armlet, neck ring), (sandals, barefoot sandals \(jewelry\), bare legs)
+pose: (straight-on), dancing, tiptoes, outstretched arms, leg up, (ribbon, ring, flower, water drop, petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, bright eyes, graceful, closed mouth, soft blush, serene), (teal eyes, aqua eyes, long eyelashes), (red hair, very long hair, low twintails, long flowing twintails, parted bangs), (fake horns, blue horn ornaments, curved horn headdress), (white veil, gold headpiece, circlet with blue gem), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dancer, white crop top, bandeau, midriff, navel, gold trim, blue gem brooch), (sheer detached sleeves, long flowing sleeves, puffy blue sleeves, bracelets), (blue skirt, layered skirt, high slit, pelvic curtain, lotus pattern, gold hip chain), (gold jewelry, anklets, armlets, neck ring), (sandals, barefoot sandals, bare legs)
+creative pose: (from front), dancing, on tiptoe, arms outstretched, one leg raised, sleeves swirling, (water ribbons, hydro rings, floating lotus flowers, water droplets, padisarah petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Breeze of Sabaa | (dancer, shawl, jewelry) | (straight-on), dancing, (ribbon, lotus)
+creative outfit: (blue and white dancer outfit, sheer shawl, gold jewelry) | (from front), dancing, (water ribbons, lotus)
+
+# GI 26 | Dehya | Sumeru | female
+tag: (dehya \(genshin impact\), genshin impact:1.1),
+face: (smile, grin, serious, teeth), (blue eyes, slit pupils, long eyelashes), (black hair, very long hair, messy hair, streaked hair, multicolored hair, colored tips, braided sidelock), (hair ears), (eyelashes)
+body: (scar on stomach, dark skin, tan)
+clothes: (crop top, halterneck, cleavage, red sash, midriff, navel), (gauntlets, gloves, arm wrap, armlet), (black shorts, thigh strap, gold belt, hip armor), (thigh boots, black footwear, knee guards, toeless footwear), (neck ring)
+pose: (straight-on), standing, hand on own hip, holding sword, greatsword, (over shoulder, sword, golden sword, wrapping), (fire, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, muscular female, large breasts, dark-skinned female, abs, toned, colored extremities
+creative face: (confident smile, bold grin, fierce, teeth, fearless, relaxed), (blue eyes, slit pupils, long eyelashes), (black hair, very long hair, messy hair, wild hair, blonde streaks, multicolored hair, gold hair tips, braided sidelock), (hair ears, cat-ear shaped hair), (eyelashes, eyebrows)
+creative body: (scar on stomach, dark skin, tan skin)
+creative clothes: (black crop top, halter top, cleavage, red sash, long red waist cloth, midriff, navel), (black and gold gauntlets, clawed gauntlet, single red glove, arm wraps, gold armlets), (black shorts, thigh straps, gold belt, hip armor), (black thigh boots, gold knee guards, toeless boots), (gold neck ring)
+creative pose: (from front), standing, cocky stance, hand on hip, holding greatsword, (huge claymore over shoulder, black and gold blade, red wrapping), (flames, embers, heat haze, lion motif)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, muscular female, large breasts, dark-skinned female, adult woman, abs, toned, colored extremities
+
+# GI 27 | Charlotte | Fontaine | female
+tag: (charlotte \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, curious, excited), (green eyes, long eyelashes), (pink hair, medium hair, bob cut, short ponytail, swept bangs), (red hat, beret, feathers, badge), (monocle), (eyelashes)
+clothes: (cropped jacket, red jacket, short sleeves, gold buttons, white shirt, puffy sleeves, bowtie, black corset), (red skirt, miniskirt, frills, black shorts), (white gloves), (red footwear, black pantyhose, belt, canister, shoulder bag)
+pose: (straight-on), standing, leaning forward, pointing, holding camera, (camera), (sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic, curious, excited), (green eyes, long eyelashes), (pink hair, medium hair, bob cut, low short ponytail, swept bangs), (red cap, beret, feather, press badge), (monocle), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red cropped jacket, short sleeves, gold buttons, white shirt, puffy sleeves, bow tie, black corset, high-waist), (red skirt, short skirt, frilled hem, black shorts beneath), (white gloves), (red boots, black tights, belt with film canisters, shoulder bag)
+creative pose: (from front), standing, lively pose, leaning forward, pointing, holding camera, (kamera, boxy brass camera, lens flash), (small robot camera monsieur verite, floating photos, snowflake sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 28 | Furina | Fontaine | female, safe
+tag: (furina \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, smug), (heterochromia, blue eyes, symbol-shaped pupils, long eyelashes), (white hair, blue streaks, short hair, ahoge, hair between eyes, bob cut), (top hat, blue hat, mini hat, tilted hat, hat), (eyelashes)
+clothes: (tailcoat, gold trim, coattails, white ascot, blue bow, back bow, gold buttons, frilled cuffs, blue vest, blue brooch), (black shorts, white shirt), (white gloves, black gloves, asymmetrical gloves), (frilled socks, white socks, kneehighs, asymmetrical legwear, black footwear, shoes, blue ribbon)
+pose: (straight-on), standing, holding sword, outstretched arms, (sword), (water drop, bubble, crab, familiar, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smile, open mouth, theatrical, proud, smug, bright eyes), (heterochromia, blue eyes, symbol-shaped pupils, teardrop pupils, one lighter eye, long eyelashes), (white hair, light blue streaks, short hair, ahoge, hair between eyes, two long thin hair strands trailing behind, bob cut), (blue top hat, mini hat, tilted hat, bow on hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark blue tailcoat, gold trim, long coattails, white ascot, blue bow, large bow at back, gold buttons, frilled cuffs, blue vest, blue brooch), (black shorts, white shirt), (white gloves, single black glove, asymmetrical gloves), (white frilled socks, kneehighs, asymmetrical legwear, black shoes, heeled shoes, blue ribbon)
+creative pose: (from front), standing, stage pose, holding sword, arms outstretched, (slender rapier-like sword), (water droplets, bubbles, small water creatures, seahorse crab and octopus familiars, spotlight glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, petite, colored extremities
+
+# GI 29 | Navia | Fontaine | female
+tag: (navia \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth), (blue eyes, long eyelashes), (blonde hair, very long hair, drill hair, ringlets, wavy hair, swept bangs), (black hat, golden rose, yellow hat, black bow, feathers), (eyelashes)
+clothes: (black dress, gold dress, strapless, bare shoulders, bodice, cleavage, frills, layered skirt, skirt), (detached sleeves, puffy sleeves, black sleeves, brooch, black choker), (black gloves, elbow gloves), (thigh boots, black footwear, high heels, gold trim, blue bow)
+pose: (straight-on), standing, hand on own hip, holding umbrella, umbrella, (parasol, handle), (crystal shards, rose petals, yellow petals, macaron)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (confident smile, bright, cheerful, open mouth, radiant, bold), (blue eyes, long eyelashes), (blonde hair, very long hair, drill hair, long ringlets, wavy hair, swept bangs), (black wide-brimmed hat, gold rose, yellow roses on hat, black bow, feather), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and gold dress, strapless, bare shoulders, corset bodice, cleavage, white frills, gold rose ornaments, layered skirt, yellow underskirt, long back skirt), (detached sleeves, black puffy sleeves, blue gem brooch, black choker), (black gloves, elbow gloves), (black thigh boots, high heels, gold trim, blue bow at waist)
+creative pose: (from front), standing, lively pose, hand on hip, holding umbrella, (black parasol, gun-umbrella, gold handle, parasol resting on shoulder), (golden geo crystal shards, yellow rose petals, macarons)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 30 | Chevreuse | Fontaine | female
+tag: (chevreuse \(genshin impact\), genshin impact:1.1),
+face: (serious, closed mouth, tsurime), (purple eyes, long eyelashes), (purple hair, very long hair, white streaks, straight hair, blunt bangs), (eyepatch), (black hat, red trim, emblem, military hat), (eyelashes)
+clothes: (military uniform, gold trim, jacket, gold buttons, epaulettes, cape, white ascot, belt, ammunition pouch), (white gloves), (white pants, black shorts, thigh holster), (brown footwear, knee boots, spurs)
+pose: (straight-on), standing, fighting stance, holding, musket, (rifle, bayonet), (smoke, sparks, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth, sharp gaze, disciplined), (purple eyes, long eyelashes), (purple hair, very long hair, white streaks, straight hair, blunt bangs), (eyepatch, heart-shaped eyepatch), (black shako hat, red trim, gold emblem, tall military cap), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and black military uniform, gold trim, double-breasted jacket, gold buttons, epaulettes, short cape, white cravat, belt with ammo pouches), (white gloves), (white pants, black shorts, thigh holster), (brown boots, knee boots, gold spurs), (earplugs or earmuffs at neck)
+creative pose: (from front), standing, soldier stance, holding musket, (long rifle, ornate musket with bayonet, rifle resting on shoulder), (gunsmoke, sparks, pyro embers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, adult woman, colored extremities
+
+# GI 31 | Clorinde | Fontaine | female
+tag: (clorinde \(genshin impact\), genshin impact:1.1),
+face: (serious, expressionless, closed mouth, tsurime), (purple eyes, long eyelashes), (dark blue hair, blue hair, very long hair, ponytail, low ponytail, swept bangs, long sidelocks), (tricorne, white feathers, gold trim, gem), (eyelashes)
+clothes: (cropped jacket, cape, epaulettes, aiguillette), (white shirt, cleavage cutout, corset, gold buttons, blue necktie), (black shorts, belt, thigh holster), (black pantyhose, garter straps, thigh strap), (white gloves, black gloves), (white footwear, yellow footwear, thigh boots, high heels)
+pose: (straight-on), standing, outstretched arm, holding sword, holding gun, gun, handgun, (rapier, sword), (sparks, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (serious expression, calm, stoic, closed mouth, sharp gaze, composed), (purple eyes, long eyelashes), (dark blue hair, indigo hair, very long hair, ponytail, low ponytail, swept bangs, long sidelocks), (blue tricorne hat, white feather, gold trim, blue gem), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark blue uniform, cropped jacket, short cape over one shoulder, epaulette, gold aiguillette), (white shirt, cleavage cutout, corset, underbust corset, gold buttons, blue necktie), (black shorts, high-waist, belt, thigh holster), (black pantyhose, garter straps, thigh strap), (white gloves, single black glove), (white and gold boots, thigh boots, high heels)
+creative pose: (from front), standing, duelist stance, one arm extended, holding sword, holding pistol, (slender rapier, silver blade, ornate guard), (flintlock pistol, gold inlay), (purple lightning sparks, electro glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 32 | Emilie | Fontaine | female
+tag: (emilie \(genshin impact\), genshin impact:1.1),
+face: (light smile, tareme, closed mouth), (pink eyes, long eyelashes), (blonde hair, short hair, bob cut, colored tips, gradient hair, wavy ends), (glasses, round eyewear), (mini top hat, green hat, black veil, hat, ribbon), (eyelashes)
+clothes: (black vest, frilled shirt, white shirt, black bowtie, high collar, brooch), (puffy sleeves, juliet sleeves, black gloves), (green skirt, asymmetrical skirt, frills, side slit), (thigh strap, vial, black thighhighs), (high heels)
+pose: (straight-on), standing, contrapposto, hand up, holding lantern, (lamp, green flower, lantern, bloom, perfume bottle), (petals, sparkle, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (gentle smile, soft eyes, calm, closed mouth, refined, kind), (pink eyes, long eyelashes), (blonde hair, short hair, bob cut, pink hair tips, gradient hair, wavy ends), (glasses, round eyewear, thin gold frames), (green mini top hat, black veil, flower on hat, ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black corset vest, white frilled blouse, black bow tie, high collar, brooch), (dark purple puffy sleeves, juliet sleeves, black gloves), (green skirt, asymmetrical skirt, white frills, high slit, layered hem, pink lining), (thigh strap, perfume vials on belt, black stockings), (clear high heels, translucent heels)
+creative pose: (from front), standing, elegant pose, one hand raised, holding lantern, (perfume lamp, green flower, glass lantern with glowing green lotus-like bloom, floating perfume bottle), (green petals, dendro sparkles, fragrance mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# GI 33 | Escoffier | Fontaine | female
+tag: (escoffier \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth), (blue eyes, long eyelashes), (blonde hair, very long hair, ahoge, wavy hair, swept bangs), (chef hat, white hat, beanie, ribbon), (eyelashes)
+clothes: (white coat, sleeveless, gold buttons, double-breasted, high collar, bare shoulders), (waist bow, red bow, large ribbon), (black skirt, red skirt, gold trim, frills, layered skirt), (white thighhighs, garter straps), (red wrist cuffs, wrist cuffs), (high heels, black footwear, yellow footwear)
+pose: (straight-on), standing, contrapposto, hand on own hip, holding polearm, (polearm, spear), (ice shard, sparkle, dessert, robot)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, confident, proud, closed mouth, elegant, bright eyes), (blue eyes, long eyelashes), (blonde hair, very long hair, ahoge, wavy hair, swept bangs), (white chef hat, toque, small tilted chef hat, ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white chef coat, sleeveless, gold buttons, double-breasted, high collar, bare shoulders, fitted), (red waist bow, large ribbon at back), (black and red skirt, gold trim, frills, layered skirt, apron-like front panel), (white thighhighs, garter straps), (red wrist cuffs, detached cuffs), (black and gold high heels)
+creative pose: (from front), standing, poised chef pose, hand on hip, holding polearm, (trident-like polearm, fork-shaped spear, silver and gold), (ice shards, frost sparkles, plated dessert, small kitchen robot)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, adult woman, colored extremities
+
+# GI 34 | Mualani | Natlan | female
+tag: (mualani \(genshin impact\), genshin impact:1.1),
+face: (happy, open mouth, smile, grin), (orange eyes, yellow eyes, long eyelashes), (white hair, blue hair, streaked hair, long hair, ponytail, long braid, twin braids), (black hairband, hair flower), (eyelashes)
+body: (body markings, legs, tan, dark skin)
+clothes: (white bikini, halterneck, midriff, navel, blue trim), (blue sarong, white flower, hibiscus print), (fingerless gloves, bracelet, jewelry, armlet, shell necklace), (knee boots, blue footwear, thigh strap)
+pose: (straight-on), surfing, balancing, surfboard, v, (crest, water drop, bubble)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tan, medium breasts, colored extremities
+creative face: (happy, open mouth, smile, bright grin, energetic, cheerful), (orange eyes, yellow-orange eyes, long eyelashes), (white hair, blue streaked hair, long hair, ponytail, long braids, twin braids, gradient blue tips, fluffy bangs), (black hairband, shell and flower hair ornaments), (eyelashes, eyebrows), (grinning shark face)
+creative body: (white body markings, tribal tattoo on arms and legs, tan skin, dark skin)
+creative clothes: (white bikini top, halterneck, midriff, navel, blue trim), (blue sarong, white flowers, hibiscus print, side-tie wrap, gold hip ornaments), (fingerless gloves, bracelets, beaded jewelry, armlet, shell necklace), (blue knee boots, open-toe, single thigh strap)
+creative pose: (from front), surfing, crouched on board, one arm out for balance, riding shark-shaped surfboard, peace sign, (blue cartoon shark board, wave crest, water spray, hydro bubbles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tan, medium breasts, adult woman, colored extremities
+
+# GI 35 | Xilonen | Natlan | female
+tag: (xilonen \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, closed mouth), (green eyes, slit pupils, long eyelashes), (blonde hair, long hair, wavy hair, gradient hair, colored tips, big hair, side braid), (ear piercing, gold earrings), (eyelashes)
+body: (leopard tail, spotted tail, tattoo, leopard ears, dark skin, tan)
+clothes: (white bandeau, strapless shirt, cleavage, midriff, navel), (fur trim, off shoulder), (shorts, short shorts, frills, belt, pouch, hammer), (jewelry, necklace, bracelet, anklet, body chain), (roller skates, wheel)
+pose: (straight-on), standing, looking back, holding sword, sword, (golden sword), (ring, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm smile, relaxed, half-closed eyes, laid-back, closed mouth, cool), (green eyes, slit pupils, long eyelashes), (blonde hair, long hair, wavy hair, gradient hair, orange hair tips, voluminous hair, side braid), (ear piercings, gold earrings), (eyelashes, eyebrows)
+creative body: (leopard tail, spotted tail, tattoos, leopard ears, spotted ears, dark skin, tan skin)
+creative clothes: (white bandeau, strapless top, cleavage, midriff, navel), (black fur shrug, fur trim, cropped jacket off shoulders), (dark shorts, short shorts, frills, belt, tool pouches, hammer at hip), (gold jewelry, necklace, bracelets, anklets, body chain), (gold roller skates, glowing wheels, inline blades)
+creative pose: (from front), standing, weight on one skate, looking back, over the shoulder, holding sword, (broad golden blade, geo crystal edge), (dj turntable motif, sound-wave rings, geo sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 36 | Chasca | Natlan | female
+tag: (chasca \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth, tsurime), (blue eyes, long eyelashes), (red hair, long hair, wavy hair, colored tips), (cowboy hat, brown hat, skull ornament, hat), (eyelashes)
+body: (pointy ears)
+clothes: (red scarf, neckerchief), (black bodysuit, cleavage, sleeveless, hip vent), (black gloves, bracer), (thigh boots, black footwear, spurs, belt, bullet, holster), (capelet, tassel)
+pose: (straight-on), gun, revolver, crossed legs, (glowing weapon, bullet, swirl, feathers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm smile, cool, confident, closed mouth, sharp gaze, composed), (blue eyes, long eyelashes), (dark red hair, crimson hair, long hair, loose wavy hair, feather-like hair tips), (brown cowboy hat, gold bird skull ornament, feathers on hat), (eyelashes, eyebrows)
+creative body: (pointy ears, feathered ears, fair skin)
+creative clothes: (red scarf, neckerchief), (black bodysuit, red and blue pattern, cleavage, sleeveless, tribal geometric pattern, hip cutouts), (black gloves, fingerless, bracers), (black thigh boots, spurs, belt with bullets, holster), (feather ornaments, short poncho-like shoulder cape, feather tassels)
+creative pose: (from front), sitting on giant gun, floating revolver, side-saddle, crossed legs, one hand on hat brim, (oversized ornate revolver, glowing barrel, six coloured bullets orbiting, anemo wind swirl, feathers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 37 | Mavuika | Natlan | female
+tag: (mavuika \(genshin impact\), genshin impact:1.1),
+face: (smile, closed mouth, serious), (orange eyes, yellow eyes, sun-shaped pupils, long eyelashes), (red hair, very long hair, wavy hair, gradient hair, colored tips, swept bangs), (gold earrings, on head), (eyelashes)
+body: (halo, tan)
+clothes: (cropped jacket, black jacket, jacket, gold trim, popped collar, zipper), (crop top, cleavage), (black pants, red pants, leather pants, flame print, belt, gold buckle), (black gloves, fingerless gloves), (gold necklace, pendant, black footwear)
+pose: (straight-on), on motorcycle, leaning back, handlebar, (motorcycle, wheel, bicycle, exhaust), (embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (confident smile, calm, bold, closed mouth, warm, commanding), (orange eyes, yellow-orange eyes, sun-shaped pupils, long eyelashes), (red hair, very long hair, wavy hair, gradient hair, orange hair tips, flame-like hair, hair glowing at tips, swept bangs), (gold earrings, sunglasses pushed up on head), (eyelashes, eyebrows)
+creative body: (sun halo, tan skin)
+creative clothes: (black cropped jacket, biker jacket, gold trim, popped collar, zipper), (black crop top, cleavage, zipper front), (black and red bodysuit pants, leather pants, red pattern, flame motif, belt, gold buckle), (black gloves, fingerless gloves), (gold necklace, pendant, black boots)
+creative pose: (from front), sitting on motorcycle, leaning back, one hand on handlebar, (red motorcycle, flaming wheels, black and red sport bike, glowing exhaust), (fire trail, embers, claymore on back)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 38 | Varesa | Natlan | female
+tag: (varesa \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, grin), (yellow eyes, long eyelashes), (pink hair, long hair, twin braids, braid, colored tips, ahoge), (ear tag), (eyelashes)
+body: (cow tail, pink tail, cow horns, white horns, cow ears, tan)
+clothes: (black sports bra, crop top, midriff, navel, toned, stomach), (yellow cardigan, sleeves past wrists, off shoulder), (miniskirt, gold belt, belt buckle), (white thighhighs, leg warmers, patch), (knee pads, bandaid on leg), (sneakers)
+pose: (straight-on), standing, clenched hand, arm up, (flexing), (sparks, fruit, snack, luchador mask)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, thick thighs, colored extremities
+creative face: (smile, open mouth, cheerful, energetic, bright eyes, hungry grin), (yellow eyes, long eyelashes), (pink hair, long hair, twin braids, low braids, teal hair tips, ahoge, fluffy bangs), (ear tag), (eyelashes, eyebrows)
+creative body: (pink cow tail, tufted tail, white cow horns, cow ears, tan skin)
+creative clothes: (black sports bra, crop top, midriff, navel, toned stomach), (yellow cropped cardigan, oversized sleeves, sleeves past hands, off shoulder), (black miniskirt, gold belt, champion belt buckle), (white thighhighs, leg warmers, heart patches), (red knee pad, bandaid on leg), (sneakers)
+creative pose: (from front), standing, energetic pose, fist raised, (wrestler pose, flexing arm, one foot forward), (purple lightning sparks, fruit and snacks, luchador mask at hip)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, thick thighs, adult woman, colored extremities
+
+# GI 39 | Ineffa | Nod-Krai | female
+tag: (ineffa \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, expressionless, blank stare), (blue eyes, glowing eyes), (light blue hair, short hair, bob cut, blunt bangs, straight hair), (white hat, blue hat, gold trim), (headphones, antennae), (eyelashes)
+body: (mechanical arms, robot joints, mechanical ears, pale skin)
+clothes: (android, doll joints), (blue cape, two-sided fabric, cape), (white bodysuit, gold buttons, high collar), (greaves, mechanical boots, seams)
+pose: (straight-on), standing, holding polearm, polearm, (weapon, lance, core, thrusters), (sparks, holographic monitor)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, expressionless, serene, closed mouth, polite, blank stare), (blue eyes, glowing eyes, ringed pupils), (light blue hair, short hair, bob cut, blunt bangs, straight hair), (white and blue cap, gold trim), (headphones, antenna), (eyelashes, eyebrows)
+creative body: (mechanical arms, robot joints, mechanical ears, pale skin)
+creative clothes: (android, visible ball joints, panel lines, segmented fingers), (blue cape, red lining, short cape, gold clasp), (white bodysuit, black front panel, gold buttons, high collar, fitted, maid-like apron panel), (white armored legs, mechanical boots, glowing blue seams)
+creative pose: (from front), standing, upright, hands poised, holding polearm, (large mechanical weapon, heavy lance with glowing blue core, thrusters), (blue electric sparks, holographic display)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 40 | Lauma | Nod-Krai | female
+tag: (lauma \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth, tareme, motherly), (grey eyes, long eyelashes), (purple hair, very long hair, wavy hair, hair over one eye), (deer antlers, jewelry, flower, antlers), (eyelashes)
+body: (pointy ears)
+clothes: (blue dress, shirt, bare shoulders), (overskirt, side slit), (gold choker), (embroidery), (high heels, yellow footwear, gladiator sandals, anklet, bracelet)
+pose: (straight-on), standing, contrapposto, own hands together, own hands clasped, (deer, moonlight, petals, moth)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, calm, serene, closed mouth, soft eyes, motherly), (grey eyes, pale eyes, long eyelashes), (dark purple hair, very long hair, wavy hair, hair over one eye, hair reaching thighs), (white deer antlers, gold ornaments, flowers and charms hanging from antlers), (eyelashes, eyebrows)
+creative body: (pointy ears, fair skin)
+creative clothes: (light blue dress, bandeau top, bare shoulders, white flowers on chest), (sheer overskirt, side slit, translucent layers, long flowing hem), (black and gold choker), (teal and dark blue cloth, shawl draped over arms, embroidered trim), (gold strappy high heels, gladiator sandals, gold anklets, bracelets)
+creative pose: (from front), standing, serene pose, own hands together, hands clasped at chest, (white spirit deer, glowing deer, pale blue moonlight, drifting petals, small glowing moths)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 41 | Nefer | Nod-Krai | female
+tag: (nefer \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, smirk, closed mouth), (green eyes, slit pupils, long eyelashes, eyeliner), (green hair, long hair, blunt bangs, straight hair), (headdress, ancient egyptian clothes, headpiece, gem), (eyelashes)
+body: (dark skin, tan)
+clothes: (black bodysuit, green bodysuit, gold trim, gold collar, usekh collar, cleavage cutout), (white skirt, miniskirt, pelvic curtain), (elbow gloves, black gloves, bracelet, armlet), (thigh strap, anklet), (green cape), (high heels, yellow footwear)
+pose: (straight-on), sitting, crossed legs, (floating card, gold coin, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm smile, mysterious, half-closed eyes, sly, closed mouth, alluring), (green eyes, slit pupils, long eyelashes, eyeliner), (dark green hair, long hair, bangs, blunt bangs, straight hair), (gold egyptian headdress, jackal ears headpiece, green gem), (eyelashes, eyebrows)
+creative body: (dark skin, tan skin)
+creative clothes: (black and green bodysuit, gold trim, gold collar, usekh collar, cleavage cutout, fitted), (white skirt, short skirt, gold pattern, pelvic curtain), (black elbow gloves, gold bracelets, armlets), (thigh strap, gold anklets), (dark green cape, sheer lining), (gold high heels)
+creative pose: (from front), sitting, crossed legs, chin resting on hand, (green shadow figures, spectral green silhouettes behind, floating cards, gold coins, dendro glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# GI 42 | Columbina | Nod-Krai | female
+tag: (columbina \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, light smile, half-closed eyes), (purple eyes, long eyelashes), (black hair, very long hair, gradient hair, colored tips, blunt bangs, straight hair, absurdly long hair), (headpiece), (eyelashes)
+body: (head wings, white wings, temple, pale skin)
+clothes: (white dress, dress, wide sleeves, long sleeves, lace trim, high collar), (barefoot, calves)
+pose: (straight-on), sitting, hugging own legs, floating, kneeling, (white feathers, moonlight)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle, serene, soft smile, dreamy, closed mouth), (purple eyes, half-closed eyes, long eyelashes), (black hair, very long hair, gradient hair, magenta hair tips, blunt bangs, straight hair, hair reaching ankles), (lace headpiece), (eyelashes, eyebrows)
+creative body: (white head wings, small feathered wings at temples, pale skin)
+creative clothes: (white dress, flowing dress, translucent layers, sheer fabric, wide sleeves, long trailing sleeves, lace trim, high collar), (barefoot, ribbon-wrapped legs, white ribbons around ankles and calves)
+creative pose: (from front), sitting, hugging own legs, floating, head resting on knees, hair drifting, (white feathers, soft moonlight, pale glowing lights)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GI 43 | Linnea | Nod-Krai | female
+tag: (linnea \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, curious, excited), (pink eyes, long eyelashes), (pink hair, medium hair, short twintails, fluffy hair, swept bangs), (feather hair ornament), (eyelashes)
+body: (pointy ears)
+clothes: (off-shoulder coat, white coat, long sleeves), (red dress, short dress, belt), (red bag, satchel, strap, tools), (red socks, brown footwear, laces)
+pose: (straight-on), standing, leaning forward, pointing, (sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic, curious, excited), (pink eyes, long eyelashes), (pink hair, medium hair, short twintails, fluffy hair, swept bangs), (feather hair ornament), (eyelashes, eyebrows)
+creative body: (pointy ears, fair skin)
+creative clothes: (white off-shoulder coat, pink crystal trim, fur-lined, long sleeves), (red dress, short dress, belt), (red backpack, satchel, straps, small tools and charms), (red socks, brown boots, laces)
+creative pose: (from front), standing, lively pose, leaning forward, pointing, (round yellow creature companion, small floating mascot beside her, sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 44 | Arlecchino | Snezhnaya and the Fatui | female
+tag: (arlecchino \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, cold, serious), (black eyes, x-shaped pupils, red pupils, long eyelashes), (white hair, streaked hair, short hair, long hair, low ponytail, asymmetrical bangs), (hair tie, earrings), (eyelashes)
+body: (red wings, pale skin)
+clothes: (long coat, white coat, tailcoat, black trim, two-sided fabric, high collar, coattails, grey vest, black shirt, red necktie), (black pants, tight pants, belt), (black gloves, red nails), (black footwear, high heels, red footwear)
+pose: (straight-on), standing, legs apart, hand on own hip, holding polearm, polearm, (scythe, sword), (embers, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, mature female, colored extremities
+creative face: (calm expression, cold, stern, closed mouth, intimidating, composed), (black eyes, x-shaped pupils, red pupils, long eyelashes), (white hair, black streaks, streaked hair, short hair, long hair at back, low ponytail, asymmetrical bangs), (black ribbon hair tie, red earring), (eyelashes, eyebrows)
+creative body: (crimson wings, spectral red wing behind, pale skin)
+creative clothes: (white long coat, tailcoat, black trim, red accents, red lining, high collar, long coattails, grey vest, black shirt, red cravat or tie), (black pants, tight pants, belt), (black gloves, black blackened hands, red nails, dark cursed arms), (black boots, red heels, high heels)
+creative pose: (from front), standing, imposing stance, hand on hip, holding polearm, (red scythe, crimson moon scythe, long blood-red blade), (red embers, blood-red moon glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, mature woman, colored extremities
+
+# GI 45 | Sandrone | Snezhnaya and the Fatui | female
+tag: (sandrone \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, tsurime), (blue eyes, long eyelashes), (brown hair, long hair, curly hair, blunt bangs), (white bonnet, maid headdress, gold trim, headband), (lace choker), (eyelashes), (glowing eyes)
+body: (pale skin)
+clothes: (black dress, red dress, frills, jewelry, puffy sleeves, bodice, layered skirt, backless dress, lace trim, red ribbon), (white gloves), (white thighhighs, garter straps), (high heels, black footwear, red bow)
+pose: (straight-on), sitting, legs together, holding cup, cup, saucer, (gears)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, elegant, aloof, closed mouth, cold eyes, doll-like), (blue eyes, long eyelashes), (light brown hair, long hair, curled ends, drill curls, blunt bangs), (white bonnet, maid headdress, gold trim, frilled headband), (black lace choker), (eyelashes, eyebrows), (glowing eyes)
+creative body: (pale skin)
+creative clothes: (black and red victorian dress, white frills, gold ornaments, puffy sleeves, corset bodice, layered skirt, backless dress, lace trim, red ribbons), (white gloves), (white thighhighs, garter straps), (black high heels, red bows)
+creative pose: (from front), sitting, upright posture, legs together, holding teacup, saucer in other hand, (giant blue robot behind her, towering mechanical automaton, huge metal hands, gears)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GI 46 | Odette | Snezhnaya and the Fatui | female
+tag: (odette \(genshin impact\), genshin impact:1.1),
+face: (closed mouth), (purple eyes, long eyelashes), (light blue hair, long hair, hair bun, braid, single hair bun, swept bangs, sidelocks), (hair ornament, feather hair ornament), (eyelashes)
+body: (pale skin)
+clothes: (ballerina, bodice, bare shoulders, gold trim, tutu, blue trim), (white gloves, gauntlets, asymmetrical arms), (white pantyhose), (ballet slippers)
+pose: (straight-on), arm up, toes, (white feathers, black feathers, spotlight)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, elegant, serene, closed mouth, graceful, poised), (purple eyes, long eyelashes), (light blue hair, long hair, hair bun, braid, ballerina bun, swept bangs, loose sidelocks), (gold hair ornament, feather hairpiece), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (ballerina, blue corset bodice, bare shoulders, gold trim, white tutu, layered tulle, blue trim, feather details), (white glove, blue gauntlet, asymmetrical arms), (white pantyhose), (pointe shoes, ribbon laces around ankles)
+creative pose: (from front), ballet pose, arabesque, arm raised, standing on toes, one leg extended behind, (dark shadow dancer behind her, black swan silhouette mirroring pose, white and black feathers, stage spotlight)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GI 47 | Vodyanitsa | Snezhnaya and the Fatui | female
+tag: (vodyanitsa \(genshin impact\), genshin impact:1.1),
+face: (surprised, open mouth, wide-eyed, curious), (blue eyes, long eyelashes), (aqua hair, very long hair, wavy hair, floating hair, in water), (hair flower, lily pad, hairpin), (eyelashes)
+body: (fish tail, aqua tail, black tail, fins, scales, pale skin)
+clothes: (mermaid), (white shirt, see-through sleeves, detached sleeves, cuffs, bare shoulders), (silver bracelet, pearl necklace)
+pose: (straight-on), floating, swimming, arm up, (bubble, musical note, caustics, water, fish)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (surprised, open mouth, wide eyes, curious, innocent, bright), (blue eyes, long eyelashes), (dark teal hair, very long hair, wavy hair, floating hair, hair drifting in water), (white flower hair ornament, water lily, pearl hairpins), (eyelashes, eyebrows)
+creative body: (teal and black fish tail, fins, long flowing tail fin, iridescent scales, pale skin)
+creative clothes: (mermaid, scales fading into skin at waist), (white top, sheer sleeves, detached sleeves, flowing translucent cuffs, bare shoulders), (silver bracelets, pearl necklace)
+creative pose: (from front), floating, swimming, body curved, arm raised, reaching upward, (bubbles, music notes, water caustics, light rays through water, small fish)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GI 48 | Vesna | Snezhnaya and the Fatui | female
+tag: (vesna \(genshin impact\), genshin impact:1.1),
+face: (smile, closed mouth), (aqua eyes, long eyelashes), (blonde hair, long hair, high ponytail, drill hair, ponytail, swept bangs, sidelocks), (tiara, aqua ribbon), (eyelashes)
+body: (fairy wings, wings)
+clothes: (aqua dress, double-breasted, gold buttons, high collar, epaulettes, bodice), (fur-trimmed capelet, white capelet, cape), (pink sash), (white skirt, pleated skirt), (white gloves), (white pantyhose), (white footwear, high heels, yellow footwear)
+pose: (straight-on), standing, hand on own hip, holding sword, (crystal sword, sword), (sparkle, snowflakes)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, proud, bright eyes, closed mouth, noble, spirited), (teal eyes, long eyelashes), (blonde hair, long hair, high ponytail, drill hair, curled ponytail, swept bangs, sidelocks), (silver tiara, teal ribbon), (eyelashes, eyebrows)
+creative body: (fairy wings, small translucent wings on back, fair skin)
+creative clothes: (teal military dress, double-breasted, gold buttons, high collar, epaulettes, fitted bodice), (white fur-trimmed capelet, short cape, gold clasp), (pink sash, ribbon across chest), (white skirt, pleated skirt), (white gloves), (white pantyhose), (white boots, gold heels)
+creative pose: (from front), standing, proud stance, one hand on hip, holding sword, (green crystal sword, translucent emerald blade, gold guard, glowing edge), (green sparkles, drifting snowflakes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 49 | Aloy |  | female
+tag: (aloy \(horizon\), genshin impact:1.1),
+face: (serious, determined, closed mouth, tsurime), (green eyes, yellow eyes), (red hair, orange hair, long hair, braid, messy hair), (freckles), (earpiece, temple), (eyelashes)
+clothes: (leather armor, brown armor, tribal, leather vest, fur trim), (blue scarf, necklace, beads), (brown pants, leg wrap), (brown footwear), (quiver, arm guards, bracer, pouch)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (bow), (sparkle, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (focused expression, determined, serious, closed mouth, sharp gaze), (green eyes, hazel-green eyes), (red hair, orange-red hair, long hair, braids, many small braids, wild hair, beads in hair), (freckles), (small triangular earpiece, focus device at temple), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (brown leather armor, tribal clothes, nora outfit, blue accents, layered leather vest, fur trim, woven cords, machine-plate ornaments), (blue scarf, necklace with beads), (brown pants, leg wraps), (brown boots, fur-lined), (quiver, arm guards, leather bracers, pouches)
+creative pose: (from front), standing, hunter stance, holding bow, aiming arrow, bow drawn, (wooden hunter bow with metal parts, blue-fletched arrow), (frost sparkles, cryo glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# GI 50 | Skirk |  | female
+tag: (skirk \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, expressionless, cold, tsurime), (red eyes, pink eyes, star-shaped pupils, long eyelashes), (white hair, grey hair, very long hair, floating hair, blue hair), (crystal hair ornament), (black choker), (eyelashes)
+body: (pale skin)
+clothes: (white dress, short dress, cleavage cutout, high collar, asymmetrical clothes), (detached sleeves, white sleeves, gloves, bracer), (thigh boots, high heels, star print)
+pose: (straight-on), standing, contrapposto, holding sword, (crystal sword, sword, crystal shards, frost)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, expressionless, cold, closed mouth, distant, sharp gaze), (red eyes, pink-red eyes, star-shaped pupils, long eyelashes), (white hair, pale silver hair, very long hair, floating hair, dark blue inner hair, starry gradient at tips), (blue crystal hair ornament), (black choker), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white dress, short dress, cleavage cutout, high collar, dark blue crystal accents, starry lining, asymmetrical hem), (white detached sleeves, dark gloves, crystal bracers), (dark blue thigh boots, crystal heels, starry pattern)
+creative pose: (from front), standing, poised stance, holding sword, (crystal sword, starry void, dark blue translucent blade with star field inside, void rifts, floating crystal shards, cryo frost)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# GI 51 | Nicole |  | female
+tag: (nicole \(genshin impact\), genshin impact:1.1),
+face: (light smile, tareme, closed mouth), (purple eyes, long eyelashes), (blonde hair, very long hair, floating hair, wavy hair, parted bangs), (gold tiara, ring), (eyelashes)
+body: (golden wings, halo)
+clothes: (white dress, gold trim, side slit, bodice, skirt), (detached sleeves, white sleeves), (white pantyhose), (white footwear, bow), (feathered wings)
+pose: (straight-on), sitting, floating, hand up, open hand, (fish, light particles, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (gentle smile, serene, kind eyes, closed mouth, warm, angelic), (purple eyes, long eyelashes), (blonde hair, very long hair, floating hair, wavy hair, parted bangs), (gold tiara, ring of light above head), (eyelashes, eyebrows)
+creative body: (golden light wings, halo, fair skin)
+creative clothes: (white dress, blue accents, gold trim, side slit, fitted bodice, long flowing skirt), (white detached sleeves, wide cuffs), (white pantyhose), (white heeled boots, bows), (glowing feathered wings of light)
+creative pose: (from front), sitting, floating, legs to the side, hand up, palm open, (glowing orange fish, small luminous fish swimming in air, golden light particles, star sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, adult woman, colored extremities
+
+# GI 52 | La Signora |  | female
+tag: (signora \(genshin impact\), genshin impact:1.1),
+face: (smirk, smug, evil smile, closed mouth, half-closed eye), (grey eyes, blue eyes, long eyelashes), (blonde hair, hair bun, updo, braided bun, long sidelocks, swept bangs), (black mask, crown, masquerade mask, covering one eye, lace), red lips, (eyelashes)
+body: (pale skin)
+clothes: (red cape, black fur, two-sided fabric, clasp), (gown, long skirt, side slit, cleavage, bodice, bare shoulders), (black gloves, elbow gloves), (thigh boots, black footwear, high heels)
+pose: (straight-on), standing, hand up, (ice crystal, fog, embers), (looking at viewer)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (cold smile, haughty, cruel, closed mouth, half-closed eye), (grey eyes, pale blue eye, long eyelashes), (platinum blonde hair, hair bun, updo, braided bun, long sidelocks, swept bangs), (black mask, spiked crown, masquerade mask, mask covering one eye, black lace), red lips, (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (red fur-lined cape, black fur, heavy fatui coat draped on shoulders, red lining, gold chain clasp), (white and black gown, long skirt, high slit, cleavage, fitted bodice, bare shoulders, black lace panels, crystal ornaments), (black gloves, elbow gloves), (black thigh boots, high heels)
+creative pose: (from front), standing, imperious pose, hand raised, fingers curled, (ice crystals, frost mist, crimson moth embers, floating catalyst), (looking down on viewer)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 53 | Tsaritsa (Anastasya) |  | female
+tag: (tsaritsa \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, cold, expressionless), (blue eyes, tsurime, long eyelashes), (white hair, grey hair, very long hair, wavy hair, absurdly long hair), (crown, tiara, star ornament), (eyelashes)
+body: (pointy ears, pale skin)
+clothes: (gown, long dress, ice crystal, gold trim, bodice, layered skirt), (fur trim, white trim, cape), (white thighhighs), (high heels, white footwear)
+pose: (straight-on), standing, arms at sides, (snowflakes, frost, glowing, ice shard)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, mature female, colored extremities
+creative face: (calm expression, cold, serene, closed mouth, regal, distant), (blue eyes, pale icy eyes, long eyelashes), (white hair, grey hair, very long hair, wavy hair, hair reaching floor), (ice crown, crystal tiara, star ornament), (eyelashes, eyebrows)
+creative body: (pointy ears, pale skin)
+creative clothes: (white and blue gown, long dress, ice crystals, gold trim, fitted bodice, layered skirt, frost patterns), (blue off-shoulder sleeves, white fur trim, long cape), (white thighhighs), (white high heels)
+creative pose: (from front), standing, arms at sides, elegant, upright regal posture, (snowflakes, drifting frost, cold blue glow, ice shards)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, mature woman, colored extremities
+
+# GI 54 | Rhinedottir |  | female
+tag: (rhinedottir \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, closed mouth), (yellow eyes, long eyelashes), (blonde hair, very long hair, hair over one eye, straight hair), (white hood, veil), (eyelashes)
+body: (yellow halo)
+clothes: (black dress, white dress, long dress, side slit, bodice, long sleeves), (white sash, diamond print, gold trim, star print), (black gloves), (high heels)
+pose: (straight-on), standing, contrapposto, hand on own hip, (circle, flask, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, half-closed eyes, knowing, mysterious, closed mouth, composed), (yellow eyes, gold eyes, long eyelashes), (blonde hair, very long hair, hair over one eye, straight hair), (white hood, veil, long veil down back), (ring behind head), (eyelashes, eyebrows)
+creative body: (golden sun halo, fair skin)
+creative clothes: (black and white dress, long dress, high slit, fitted bodice, long sleeves), (white sash, diamond pattern, gold trim, gold embroidery, star motifs), (black gloves), (dark high heels)
+creative pose: (from front), standing, relaxed confident pose, hand on hip, (floating alchemy circle, golden glyphs, glass flask, black and gold sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 55 | Alice |  | female
+tag: (alice \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth, smirk), (orange eyes, red eyes, long eyelashes), (blonde hair, very long hair, twin braids, braided hair rings), (hat, witch hat, feathers, gold trim, gem), (eyelashes)
+body: (long tail, pointy ears)
+clothes: (red dress, white dress, cleavage, gold trim, bodice, puffy sleeves, bare shoulders), (layered skirt, red skirt, aqua skirt, frills), (black gloves), (white thighhighs, white footwear, red ribbon)
+pose: (straight-on), standing, arms at sides, (bomb, sparkle, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (smile, cheerful, playful, bright eyes, open mouth, mischievous), (orange eyes, red-orange eyes, long eyelashes), (cream hair, pale blonde hair, very long hair, twin braids, looped braids), (ornate wide-brimmed hat, witch hat, feathers, gold trim, red gems, clover ornament), (eyelashes, eyebrows)
+creative body: (long tails, pointy ears, fair skin)
+creative clothes: (red and white dress, cleavage, gold trim, corset bodice, puffy sleeves, bare shoulders), (red and teal layered skirt, frilled hem, gold embroidery), (black gloves), (white thighhighs, white boots, red ribbons)
+creative pose: (from front), standing, cheerful pose, arms at sides, one hand lifting hat brim, (floating red bombs with clover marks, sparkles, fire sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# GI 56 | Focalors |  | female
+tag: (focalors \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, sad smile, tareme), (blue eyes, heterochromia, long eyelashes), (white hair, blue streaks, long hair, wavy hair, ahoge, hair over one eye, very long hair), (eyelashes)
+clothes: (gradient dress, long dress, star print, skirt, bare shoulders, bodice), (puffy sleeves, white sleeves, detached sleeves), (cleavage cutout, brooch), (barefoot, anklet)
+pose: (straight-on), standing, arms at sides, on water, (water drop, blue light, rain)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, sad smile, gentle, serene, closed mouth, soft eyes), (blue eyes, heterochromia, teardrop pupils, long eyelashes), (white hair, light blue streaks, long hair, wavy hair, ahoge, hair over one eye, hair past waist), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and dark blue gradient dress, long dress, starry pattern, flowing skirt, bare shoulders, fitted bodice, sheer layers), (white puffy sleeves, detached sleeves), (cleavage cutout, blue gem brooch), (barefoot, anklet)
+creative pose: (from front), standing, graceful, arms at sides, dancing lightly on water, (water ripples at feet, floating droplets, soft blue light, falling water like rain)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# GI 57 | Guizhong |  | female
+tag: (guizhong \(genshin impact\), genshin impact:1.1),
+face: (light smile, tareme, closed mouth), (grey eyes, long eyelashes), (grey hair, long hair, colored tips, gradient hair, low-tied long hair, parted bangs), (hairpin, hair ornament, hair stick), (eyelashes)
+body: (pale skin)
+clothes: (china dress, white dress, black dress, high collar, long dress, side slit), (wide sleeves, flower ornament), (blue belt, tassel, pendant)
+pose: (straight-on), standing, holding calligraphy brush, (puzzle, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, kind eyes, serene, closed mouth, wise, soft), (grey eyes, pale eyes, long eyelashes), (grey hair, long hair, blue hair tips, gradient hair, low-tied hair, parted bangs), (black hairpin, hair ornament, hair stick), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and black chinese dress, qipao, high collar, long dress, side slit), (dark off-shoulder sleeves, very long wide sleeves, white flower ornaments, glaze lily motifs), (blue patterned belt, tassels, jade pendant)
+creative pose: (from front), standing, gentle pose, holding calligraphy brush, (glaze lilies at feet, floating dust motes, stone dumbbell puzzle, soft geo glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 58 | Makoto |  | female
+tag: (makoto \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, light smile, tareme), (purple eyes, long eyelashes), (mole under eye), (purple hair, long hair, blunt bangs, braid), (hair flower, kanzashi), (eyelashes)
+body: (pale skin)
+clothes: (white kimono, purple kimono, layered kimono, wisteria print, wide sleeves, long sleeves, haori, obi, tassel)
+pose: (straight-on), standing, holding umbrella, umbrella, (oil-paper umbrella), (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle expression, calm, warm smile, kind eyes, closed mouth, serene), (purple eyes, long eyelashes), (mole under eye), (purple hair, long hair, blunt bangs, low braid, long braid down back), (purple flower hair ornament, kanzashi), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and purple kimono, layered kimono, wisteria pattern, wide sleeves, long sleeves, pale lilac haori, obi with tassels, long hem)
+creative pose: (from front), standing, gentle pose, holding umbrella, (oil-paper umbrella, wagasa, purple umbrella resting on shoulder), (sakura petals, soft purple light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 59 | Kitsune Saiguu |  | female
+tag: (kitsune saiguu, genshin impact:1.1),
+face: (smile, one eye closed, smirk), (yellow eyes, long eyelashes), (white hair, medium hair, messy hair, fluffy hair), (eyelashes)
+body: (fox tail, white tail, fox ears, animal ear fluff)
+clothes: (miko, white kimono, red hakama, hakama, red ribbon, wide sleeves)
+pose: (straight-on), standing, contrapposto, holding smoking pipe, smoking pipe, (kiseru), (petals, spirit)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, mature female, colored extremities
+creative face: (smile, one eye closed, wink, playful, sly, cheerful), (yellow eyes, gold eyes, long eyelashes), (white hair, medium hair, messy hair, fluffy hair), (eyelashes, eyebrows)
+creative body: (fox tails, fluffy white tails, fox ears, white ear fur, fair skin)
+creative clothes: (miko, white kimono, red hakama, long hakama, red ribbon, wide sleeves, red sleeve cords), (gold neck ornament)
+creative pose: (from front), standing, relaxed pose, holding smoking pipe, (kiseru, thin smoke curling), (sakura petals, small white fox spirits)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, mature woman, colored extremities
+
+# GI 60 | Katheryne |  | female
+tag: (katheryne \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth, tareme, smile), (grey eyes, long eyelashes), (black hair, short hair, bob cut, blunt bangs), (maid headdress, green headband, white headband, hat), (eyelashes)
+body: (pale skin)
+clothes: (white shirt, collar, puffy sleeves), (black corset, buttons), (green dress, white dress, white apron, skirt), (white pantyhose), (green footwear)
+pose: (straight-on), standing, own hands together, own hands clasped, bow
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, polite, serene, closed mouth, gentle eyes, receptionist smile), (grey eyes, pale eyes, long eyelashes), (black hair, short hair, bob cut, blunt bangs), (maid headdress, green and white headband, small hat), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white blouse, collar, puffy sleeves, green bow at neck), (black corset, buttons, gold guild emblem), (green and white dress, white apron, knee-length skirt, layered hem), (white pantyhose), (green shoes)
+creative pose: (from front), standing, receptionist pose, own hands together, hands clasped in front, slight bow
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# GI 61 | Diluc | Mondstadt | male
+tag: (diluc \(genshin impact\), genshin impact:1.1),
+face: (serious, closed mouth, tsurime), (red eyes), (red hair, long hair, high ponytail, swept bangs)
+clothes: (black coat, long coat, high collar, two-sided fabric, gold trim, white ascot), (black gloves, black pants, knee boots, belt)
+pose: (straight-on), standing, holding sword, sword, greatsword, (fire, embers)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (stern expression, serious, closed mouth, sharp gaze), (red eyes), (red hair, long hair, high ponytail, swept bangs)
+creative clothes: (black coat, long coat, high collar, red lining, gold trim, white cravat), (black gloves, black pants, knee boots, belts)
+creative pose: (from front), standing, holding greatsword, (claymore, flames, embers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+outfit: Red Dead of Night | (long coat, black coat, red trim, eye mask, black mask, black gloves, black footwear) | (straight-on), standing, holding sword, sword, greatsword, (fire)
+creative outfit: (black hooded long coat, red trim, black eye mask, black gloves, black boots) | (from front), standing, holding greatsword, (dark flames)
+
+# GI 62 | Kaeya | Mondstadt | male
+tag: (kaeya \(genshin impact\), genshin impact:1.1),
+face: (smile, smirk, half-closed eyes), (blue eyes, eyepatch), (dark blue hair, long hair, side ponytail, hair over shoulder)
+body: (tan)
+clothes: (white shirt, open collar, blue vest, capelet, gold trim, belt), (gloves, knee boots)
+pose: (straight-on), standing, holding sword, sword, (ice crystal)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (confident smile, sly, half-closed eyes), (blue eyes, eyepatch, eyepatch over right eye), (dark blue hair, long hair, side ponytail, hair over shoulder)
+creative body: (tan skin)
+creative clothes: (white shirt, open collar, blue vest, fur-trimmed shoulder cape, gold trim, belts), (gloves, knee boots)
+creative pose: (from front), standing, relaxed, holding sword, (ice crystals)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+outfit: Sailwind Shadow | (white shirt, blue coat, coat, gold buttons, tricorne, sash) | (straight-on), standing, holding sword, sword, (sea spray)
+creative outfit: (white shirt, blue coat, pirate-style coat, gold buttons, tricorne hat, sash) | (from front), standing, holding sword, (sea spray)
+
+# GI 63 | Venti | Mondstadt | male, safe
+tag: (venti \(genshin impact\), genshin impact:1.1),
+face: (smile), (aqua eyes), (black hair, short hair, twin braids, colored tips, gradient hair), (beret, hat)
+clothes: (green cape, white shirt, vest, gold trim, white pantyhose, brown footwear)
+pose: (straight-on), standing, holding instrument, instrument, lyre, (wind, dandelion seed)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful smile, playful, bright eyes), (teal eyes), (black hair, short hair, twin braids, teal braid tips, gradient hair), (green beret, cecilia flower on hat)
+creative clothes: (green cape, white shirt, corset vest, gold trim, white tights, brown boots)
+creative pose: (from front), standing, holding lyre, (wind, dandelion seeds)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 64 | Albedo | Mondstadt | male
+tag: (albedo \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, light smile), (blue eyes, aqua eyes), (blonde hair, short hair, ponytail)
+clothes: (white coat, long coat, gold trim, black undershirt, high collar), (gloves, boots)
+pose: (straight-on), standing, holding sketchbook, (flower, chalk)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, gentle smile, closed mouth), (blue eyes, teal eyes), (blonde hair, short hair, small ponytail)
+creative clothes: (white coat, long coat, dark blue lining, gold trim, black undershirt, high collar), (gloves, boots)
+creative pose: (from front), standing, holding sketchbook, (geo flowers, chalk)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 65 | Razor | Mondstadt | male, safe
+tag: (razor \(genshin impact\), genshin impact:1.1),
+face: (serious, crazy eyes, frown), (red eyes), (grey hair, long hair, messy hair), (scar on face), (fang)
+clothes: (tunic, fur collar, bandaged arm, belt), (boots), (fur trim, sleeveless)
+pose: (straight-on), standing, squatting, holding sword, sword, greatsword, (lightning, spirit), (electricity)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (fierce expression, wild eyes, frown), (red eyes), (grey hair, long hair, messy hair), (scar on face), (fang)
+creative clothes: (dark tattered tunic, fur collar, bandaged arms, belts, wolf motif), (boots), (fur trim, sleeveless, bandaged arm, belt)
+creative pose: (from front), standing, crouched stance, holding greatsword, (purple lightning, wolf spirit), (electricity)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 66 | Bennett | Mondstadt | male, safe
+tag: (bennett \(genshin impact\), genshin impact:1.1),
+face: (grin, open mouth), (green eyes), (grey hair, short hair, messy hair), (goggles on head)
+clothes: (jacket, belt, pouch, bandages), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, thumbs up, (fire)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful grin, open mouth, bright eyes), (green eyes), (silver hair, short hair, messy hair), (goggles on head, bandage on cheek)
+creative clothes: (green and brown adventurer outfit, short jacket, belts, pouches, bandages), (gloves, boots)
+creative pose: (from front), standing, holding sword, thumbs up, (flames)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 67 | Mika | Mondstadt | male, safe
+tag: (mika \(genshin impact\), genshin impact:1.1),
+face: (shy, smile), (blue eyes), (blonde hair, short hair, braid)
+clothes: (military uniform, white shirt, blue jacket, pants), (knight, cape, gold trim), (gloves, boots)
+pose: (straight-on), standing, holding polearm, polearm, (ice crystal), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (shy smile, earnest), (blue eyes), (blonde hair, short hair, small braid)
+creative clothes: (blue and white knight uniform, short cape, gold trim, map case), (gloves, boots)
+creative pose: (from front), standing, holding polearm, (ice crystals), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 68 | Amber | Mondstadt | female, safe
+tag: (amber \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth), (yellow eyes), (brown hair, long hair, red bow, bow), (goggles on head), (eyelashes)
+clothes: (red jacket, cropped jacket, red shorts, brown leggings, belt, pouch), (gloves, boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (doll, fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, bright eyes), (yellow eyes), (brown hair, long hair, large red bow, rabbit-ear-like bow), (goggles on head), (eyelashes, eyebrows)
+creative clothes: (red jacket, cropped jacket, red shorts, brown leggings, belts, pouches), (gloves, boots)
+creative pose: (from front), standing, holding bow, (bunny doll, flames)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: 100% Outrider | (racing, jacket, pleated skirt, socks, goggles) | (straight-on), standing, holding bow \(weapon\), bow \(weapon\)
+creative outfit: (red and white racing outfit, jacket, pleated skirt, knee-high socks, goggles) | (from front), standing, holding bow, cheerful pose
+
+# GI 69 | Barbara | Mondstadt | female, safe
+tag: (barbara \(genshin impact\), genshin impact:1.1),
+face: (smile, idol), (blue eyes), (blonde hair, twin drills, long hair), (white bonnet, cross), (eyelashes), (twintails, drill hair)
+clothes: (white dress, blue dress, dress, gold trim, white thighhighs, shoes), (blue trim, frills, white pantyhose)
+pose: (straight-on), standing, holding book, book, (bubble, musical note), (water)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, idol, bright eyes), (blue eyes), (blonde hair, twin drills, long hair), (white bonnet, small cross), (eyelashes, eyebrows), (twintails, drill hair, white headwear)
+creative clothes: (white and blue dress, choir dress, gold trim, white stockings, shoes), (white dress, blue trim, frills, white pantyhose)
+creative pose: (from front), standing, idol pose, holding book, (water bubbles, music notes), (water, musical note)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 70 | Fischl | Mondstadt | female, safe
+tag: (fischl \(genshin impact\), genshin impact:1.1),
+face: (smug, chuunibyou), (green eyes, eyepatch), (blonde hair, long hair, side ponytail), (black hat), (eyelashes)
+clothes: (black dress, purple dress, short dress, puffy sleeves, gold trim, black thighhighs, boots)
+pose: (straight-on), standing, dynamic pose, holding bow \(weapon\), bow \(weapon\), (lightning)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug expression, chuuni, proud), (green eyes, eyepatch over right eye), (blonde hair, long hair, single side ponytail), (small black hat), (eyelashes, eyebrows)
+creative clothes: (black and purple gothic dress, short dress, puffy sleeves, gold trim, black thighhighs, boots)
+creative pose: (from front), standing, dramatic pose, holding bow, (raven, purple lightning)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: Ein Immernachtstraum | (gown, long dress, lace trim, black gloves) | (straight-on), standing, dynamic pose, (lightning)
+creative outfit: (purple and black gothic gown, long dress, lace trim, black gloves) | (from front), standing, dramatic pose, (raven, purple lightning)
+
+# GI 71 | Noelle | Mondstadt | female, safe
+tag: (noelle \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth), (green eyes), (grey hair, short hair, bob cut), (maid headdress), (eyelashes)
+clothes: (maid, gauntlets, armor, apron), (black dress, white apron, armored dress, pauldrons, gem)
+pose: (straight-on), standing, holding sword, sword, greatsword, (shield), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, earnest, closed mouth), (green eyes), (grey hair, short hair, bob cut), (maid headdress), (eyelashes, eyebrows)
+creative clothes: (maid outfit, white and black maid dress, armored gauntlets, armor pieces, apron), (maid, black dress, white apron, armored dress, gauntlets, pauldrons, green gem)
+creative pose: (from front), standing, holding greatsword, (geo shield), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# GI 72 | Sucrose | Mondstadt | female, safe
+tag: (sucrose \(genshin impact\), genshin impact:1.1),
+face: (shy, nervous, light smile), (yellow eyes), (green hair, short hair), (glasses), (eyelashes)
+clothes: (lab coat, white coat, green dress, puffy sleeves, white thighhighs, shoes), (white dress, green trim, frills)
+pose: (straight-on), standing, holding flask, (swirl), looking at viewer, (holding book, book, wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy expression, nervous, small smile), (yellow eyes), (green hair, short hair), (glasses), (eyelashes, eyebrows)
+creative clothes: (white lab coat, green dress, puffy sleeves, white stockings, shoes), (white dress, green trim, frills)
+creative pose: (from front), standing, holding flask, (wind swirl), looking at viewer, (holding book, wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 73 | Lumine | Mondstadt | female, safe
+tag: (lumine \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, determined), (yellow eyes), (blonde hair, short hair, hair flower), (eyelashes), (long sidelocks, white flower)
+clothes: (white dress, gold dress, short dress, detached sleeves, gloves, boots), (gold trim, scarf, white footwear)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, determined, closed mouth), (yellow eyes), (blonde hair, short hair, white flower hair ornament), (eyelashes, eyebrows), (long sidelocks, hair flower, white flower)
+creative clothes: (white and gold dress, short dress, detached sleeves, gloves, boots), (white dress, gold trim, scarf, white boots)
+creative pose: (from front), standing, holding sword, (floating companion paimon), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# GI 74 | Zhongli | Liyue | male
+tag: (zhongli \(genshin impact\), genshin impact:1.1),
+face: (closed mouth), (yellow eyes), (black hair, brown hair, long hair, low ponytail, colored tips), (earrings)
+clothes: (brown coat, black coat, long coat, high collar, gold trim, diamond print, coattails), (black gloves, boots)
+pose: (straight-on), standing, arms behind back, (crystal)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, dignified, closed mouth), (yellow eyes, gold eyes), (black hair, dark brown hair, long hair, low ponytail, amber hair tips), (single tassel earring)
+creative clothes: (brown and black formal coat, long coat, high collar, gold trim, diamond pattern, coat tails), (black gloves, boots)
+creative pose: (from front), standing, composed, hands behind back, (geo crystals, amber light)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GI 75 | Xiao | Liyue | male
+tag: (xiao \(genshin impact\), genshin impact:1.1),
+face: (expressionless, serious, closed mouth), (yellow eyes), (aqua hair, short hair, gradient hair), (forehead), (green hair, black hair, forehead mark)
+body: (arm tattoo), (tattoo)
+clothes: (white shirt, aqua shirt, black pants, belt, mask, gloves), (tassel, gold trim)
+pose: (straight-on), standing, holding polearm, polearm, (spear, wind), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cold expression, serious, closed mouth), (yellow eyes), (dark teal hair, short hair, gradient hair), (purple diamond mark on forehead), (green hair, dark hair, forehead mark)
+creative body: (arm tattoo), (green tattoo)
+creative clothes: (white and teal shirt, black pants, belts, yaksha mask at hip, gloves), (white shirt, purple tassel, gold trim, mask at hip)
+creative pose: (from front), standing, holding polearm, (jade spear, wind), looking at viewer, (green wind)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 76 | Tartaglia | Liyue | male
+tag: (tartaglia \(genshin impact\), genshin impact:1.1),
+face: (smile, half-closed eyes), (blue eyes), (orange hair, short hair, messy hair), (mask on head, red hair, mask)
+clothes: (grey jacket, jacket, red scarf, belt, black pants, boots, gloves)
+pose: (straight-on), standing, dual wielding, (bow \(weapon\), weapon on back)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (confident smile, playful, half-closed eyes), (blue eyes, dull eyes), (orange hair, short hair, messy hair), (red mask on head, fatui mask)
+creative clothes: (grey jacket, short jacket, red scarf, belts, black pants, boots, gloves)
+creative pose: (from front), standing, dual wielding, (water blades, hydro bow on back)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GI 77 | Chongyun | Liyue | male, safe
+tag: (chongyun \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, serious), (blue eyes), (blue hair, short hair, ponytail)
+clothes: (blue robe, white robe, wide sleeves, gold trim), (boots), (chinese clothes, long sleeves, black pants)
+pose: (straight-on), standing, holding sword, sword, greatsword, (ice crystal, frost), looking at viewer, (ice, popsicle)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, serious, closed mouth), (blue eyes), (blue hair, short hair, ponytail)
+creative clothes: (blue and white exorcist robes, wide sleeves, gold trim), (boots), (chinese clothes, white and blue robe, long sleeves, black pants)
+creative pose: (from front), standing, holding greatsword, (ice crystals, frost), looking at viewer, (ice, popsicle)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 78 | Xingqiu | Liyue | male, safe
+tag: (xingqiu \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth), (yellow eyes), (dark blue hair, short hair, hair over one eye), (blue hair)
+clothes: (chinese clothes, cape, gold trim), (boots), (white robe, blue robe, black pants)
+pose: (straight-on), standing, holding sword, (book, sword), looking at viewer, (holding book, water)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (gentle smile, bookish, closed mouth), (yellow eyes), (dark blue hair, short hair, hair over one eye), (blue hair)
+creative clothes: (blue and white outfit, chinese style, short cape, gold trim), (boots), (chinese clothes, white and blue robe, black pants)
+creative pose: (from front), standing, holding sword, (book, rain sword), looking at viewer, (holding book, water)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+outfit: Bamboo Rain | (white robe, blue robe, bamboo print, wide sleeves) | (straight-on), standing, holding umbrella, umbrella, (rain)
+creative outfit: (white and blue robe, bamboo pattern, wide sleeves) | (from front), standing, holding umbrella, (rain)
+
+# GI 79 | Xiangling | Liyue | female, safe
+tag: (xiangling \(genshin impact\), genshin impact:1.1),
+face: (grin, open mouth), (yellow eyes), (dark blue hair, short hair, double bun, panda hair ornament), (eyelashes)
+clothes: (china dress, red dress, white dress, short dress, apron, black shorts, shoes), (chinese clothes, short sleeves)
+pose: (straight-on), standing, holding polearm, polearm, (fire, wok), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, open mouth, energetic), (yellow eyes), (dark blue hair, short hair, hair buns, panda hair ornament), (eyelashes, eyebrows), (double bun)
+creative clothes: (red and white chinese dress, short dress, apron, black shorts, shoes), (red and black chinese clothes, short sleeves)
+creative pose: (from front), standing, holding polearm, (panda companion, flames, wok), looking at viewer, (fire)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 80 | Xinyan | Liyue | female, safe
+tag: (xinyan \(genshin impact\), genshin impact:1.1),
+face: (smirk), (red eyes), (black hair, double bun, red streaks), (eyelashes), (high ponytail)
+clothes: (rock, studded jacket, belt, boots), (studded bracelet, fingerless gloves)
+pose: (straight-on), standing, holding guitar, guitar, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cool smirk, confident, rocker), (red eyes), (black hair, twin buns, red streaks), (eyelashes, eyebrows), (high ponytail)
+creative clothes: (red and black rock outfit, studded jacket, belts, boots), (black and red outfit, studded bracelet, fingerless gloves)
+creative pose: (from front), standing, rock pose, holding guitar, (flames), looking at viewer, (fire)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# GI 81 | Hu Tao | Liyue | female, safe
+tag: (hu tao \(genshin impact\), genshin impact:1.1),
+face: (grin, one eye closed, smirk), (red eyes, flower-shaped pupils), (brown hair, long hair, twintails), (black hat, hat), (eyelashes)
+clothes: (long coat, brown coat, black coat, chinese clothes, gold trim, black shorts, white socks, shoes)
+pose: (straight-on), standing, head tilt, holding polearm, polearm, (ghost, butterfly, fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (playful grin, wink, mischievous), (red eyes, flower-shaped pupils), (dark brown hair, long hair, twintails), (black hat, plum blossom on hat), (eyelashes, eyebrows)
+creative clothes: (brown and black long coat, chinese style, gold trim, black shorts, white socks, shoes)
+creative pose: (from front), standing, playful pose, holding polearm, (ghost, butterflies, flames)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: Cherries Snow-Laden | (winter, fur trim, long coat, plum blossom print) | (straight-on), standing, arm up, (snowflakes, ghost)
+creative outfit: (red and white winter outfit, fur trim, long coat, plum blossom pattern) | (from front), standing, cheerful pose, (snowflakes, ghost)
+
+# GI 82 | Baizhu | Liyue | male
+tag: (baizhu \(genshin impact\), genshin impact:1.1),
+face: (light smile, half-closed eyes, closed mouth), (yellow eyes), (green hair, long hair, low ponytail), (slit pupils, glasses)
+clothes: (white robe, green robe, robe, gold trim), (gloves), (chinese clothes, long sleeves)
+pose: (straight-on), standing, holding, (herb), looking at viewer, (white snake)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (gentle smile, tired eyes, closed mouth), (yellow eyes), (green hair, long hair, low ponytail), (white snake around neck), (slit pupils, glasses)
+creative clothes: (white and green doctor robes, long robe, gold trim), (gloves), (chinese clothes, white and green robes, long sleeves)
+creative pose: (from front), standing, holding catalyst, (healing light, herbs), looking at viewer, (white snake, snake around neck)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 83 | Gaming | Liyue | male, safe
+tag: (gaming \(genshin impact\), genshin impact:1.1),
+face: (grin, open mouth), (red eyes), (brown hair, short hair)
+clothes: (red jacket, black shirt, pants), (wide sleeves, sash), (boots)
+pose: (straight-on), standing, holding sword, sword, greatsword, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful grin, open mouth, energetic), (red eyes), (brown hair, short hair)
+creative clothes: (red and gold outfit, lion dance motif, wide sleeves, sash), (boots)
+creative pose: (from front), standing, holding greatsword, (lion dance head, flames), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 84 | Kaedehara Kazuha | Inazuma | male
+tag: (kaedehara kazuha:1.1),
+face: (light smile, tareme, closed mouth), (red eyes), (white hair, ponytail, streaked hair)
+clothes: (red jacket, white jacket, single sleeve, maple leaf print, arm guards, hakama), (sandals), (japanese clothes, haori, white haori, shoulder armor, sash)
+pose: (straight-on), standing, holding sword, sword, (maple leaf, wind), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm smile, gentle eyes, closed mouth), (red eyes), (white hair, ponytail, red streak), (streaked hair)
+creative clothes: (red and white kimono jacket, single sleeve, maple leaf pattern, black arm guard, hakama), (sandals), (japanese clothes, red and white haori, shoulder armor, sash)
+creative pose: (from front), standing, holding katana, (maple leaves, wind), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 85 | Thoma | Inazuma | male
+tag: (thoma \(genshin impact\), genshin impact:1.1),
+face: (smile, closed mouth), (green eyes), (blonde hair, short hair, ponytail), (low ponytail)
+clothes: (black jacket, red jacket, white shirt, armor, sash), (gloves, boots), (japanese clothes)
+pose: (straight-on), standing, holding polearm, polearm, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (friendly smile, warm, closed mouth), (green eyes), (blonde hair, short hair, small ponytail), (low ponytail)
+creative clothes: (black and red jacket, white shirt, armor pieces, sash), (gloves, boots), (red and black jacket, japanese clothes)
+creative pose: (from front), standing, holding polearm, (flames), looking at viewer, (fire)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 86 | Arataki Itto | Inazuma | male
+tag: (arataki itto:1.1),
+face: (grin, fang, smug), (red eyes), (white hair, long hair, spiked hair)
+body: (tattoo, red horns, forehead, tan)
+clothes: (black haori, topless male, rope belt, purple belt, baggy pants), (sandals)
+pose: (straight-on), standing, holding club, (kanabou, crystal)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (wild grin, fang, cocky), (red eyes), (white hair, long hair, spiky hair)
+creative body: (tattoos, red oni horns, horn on forehead, tan skin)
+creative clothes: (open white and black haori, shirtless, purple rope belt, baggy pants), (sandals)
+creative pose: (from front), standing, holding club, (kanabo, geo crystals)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# GI 87 | Gorou | Inazuma | male, safe
+tag: (gorou \(genshin impact\), genshin impact:1.1),
+face: (smile), (blue eyes), (white hair, grey hair, short hair)
+body: (dog tail, dog ears, animal ear fluff)
+clothes: (japanese armor, shoulder guard), (boots), (military uniform, gloves)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (determined smile, earnest), (blue eyes), (white hair, silver hair, short hair)
+creative body: (dog tail, dog ears, white ear fur)
+creative clothes: (japanese armor, blue and white outfit, shoulder guard), (boots), (military uniform, gloves)
+creative pose: (from front), standing, holding bow, (geo light), looking at viewer, (holding bow \(weapon\))
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 88 | Kamisato Ayato | Inazuma | male
+tag: (kamisato ayato:1.1),
+face: (light smile, closed mouth), (blue eyes, mole under mouth), (light blue hair, short hair, tassel)
+clothes: (formal clothes, haori, gold trim, high collar), (gloves, boots), (japanese clothes, blue haori, white kimono, tassel)
+pose: (straight-on), standing, holding sword, sword, (ripples), looking at viewer, (water)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm smile, gentle, closed mouth), (blue eyes, mole under mouth), (light blue hair, short hair, red tassel)
+creative clothes: (white and blue formal outfit, haori, gold trim, high collar), (gloves, boots), (japanese clothes, blue haori, white kimono, tassel)
+creative pose: (from front), standing, holding sword, (water ripples), looking at viewer, (water)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 89 | Shikanoin Heizou | Inazuma | male, safe
+tag: (shikanoin heizou:1.1),
+face: (smirk, tsurime), (green eyes), (black hair, high ponytail, streaked hair)
+clothes: (jacket, rope belt), (gloves, boots)
+pose: (straight-on), standing, fighting stance, (swirl), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (smirk, confident, sharp eyes), (green eyes), (dark hair, high ponytail, red streak)
+creative clothes: (black and red outfit, detective style, short jacket, rope belt), (gloves, boots)
+creative pose: (from front), standing, martial arts pose, (wind swirl), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 90 | Kirara | Inazuma | female, safe
+tag: (kirara \(genshin impact\), genshin impact:1.1),
+face: (smile, open mouth), (green eyes), (green hair, long hair), (nekomata), (eyelashes)
+body: (cat ears, two tails)
+clothes: (short dress, gloves), (boots)
+pose: (straight-on), standing, holding, cardboard box, (paw print), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes), (green eyes), (dark green hair, long hair), (nekomata), (eyelashes, eyebrows)
+creative body: (cat ears, two tails)
+creative clothes: (white and green courier outfit, short dress, gloves), (boots)
+creative pose: (from front), standing, holding cardboard box, (cat paw prints), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: Phantom in Boots | (black shirt, black jacket, shorts), (black cat, black cape, gold trim, boots) | (straight-on), standing, head tilt, (paw print)
+creative outfit: (black cat burglar outfit, black cape, gold trim, boots) | (from front), standing, playful pose, (cat paw prints)
+
+# GI 91 | Wanderer | Inazuma | male, safe
+tag: (wanderer \(genshin impact\):1.1),
+face: (smirk, half-closed eyes), (blue eyes), (dark blue hair, short hair), (large hat, hat, veil), (purple eyes, red eyeliner)
+clothes: (wide sleeves, gold trim, black shorts), (sandals), (japanese clothes, white robe, blue robe, long sleeves, sash)
+pose: (straight-on), floating, holding, (swirl), looking at viewer, (wind)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (smirk, aloof, half-closed eyes), (indigo eyes), (dark blue hair, short hair), (large hat, wide-brim hat, veil), (purple eyes, red eyeliner)
+creative clothes: (white and dark blue outfit, wide sleeves, gold trim, black shorts), (sandals), (japanese clothes, white and blue robe, long sleeves, sash)
+creative pose: (from front), floating, holding catalyst, (wind swirl), looking at viewer, (wind)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 92 | Tighnari | Sumeru | male
+tag: (tighnari \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, serious), (green eyes), (green hair, short hair)
+body: (fox tail, fox ears, large ears)
+clothes: (forest, hood down, belt), (gloves, boots), (cape)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (flower), looking at viewer, (leaf)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, serious, closed mouth), (green eyes), (dark green hair, short hair)
+creative body: (fox tail, fennec fox ears, large ears), (fox ears, big ears)
+creative clothes: (green and black forest ranger outfit, hood down, belts), (gloves, boots), (green and black outfit, cape, belt)
+creative pose: (from front), standing, holding bow, (dendro flowers), looking at viewer, (holding bow \(weapon\), leaves)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 93 | Cyno | Sumeru | male
+tag: (cyno \(genshin impact\), genshin impact:1.1),
+face: (serious, closed mouth), (red eyes), (white hair, long hair), (headdress, jewelry)
+body: (dark skin)
+clothes: (ancient egyptian clothes, pectorals, gold collar, cape, belt), (boots), (gold armlet, bare shoulders)
+pose: (straight-on), standing, holding polearm, polearm, (lightning), looking at viewer, (electricity)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (stern expression, serious, closed mouth), (red eyes), (white hair, long hair), (jackal headdress, gold ornaments)
+creative body: (dark skin)
+creative clothes: (black and gold egyptian outfit, bare chest, gold collar, cape, belts), (boots), (black and gold outfit, egyptian clothes, gold armlet, bare shoulders)
+creative pose: (from front), standing, holding polearm, (purple lightning), looking at viewer, (electricity)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 94 | Alhaitham | Sumeru | male
+tag: (alhaitham \(genshin impact\), genshin impact:1.1),
+face: (closed mouth), (green eyes), (grey hair, short hair, streaked hair), (device), (green streaks, swept bangs)
+clothes: (shirt, cape, gold trim), (gloves, boots)
+pose: (straight-on), standing, holding book, book, (sword, sheathed), looking at viewer, (holding sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, aloof, closed mouth), (green eyes), (grey hair, short hair, green streak), (ear device), (green streaks, swept bangs)
+creative clothes: (black and green outfit, fitted shirt, cape, gold trim), (gloves, boots), (short cape)
+creative pose: (from front), standing, holding book, (sword at hip, dendro light), looking at viewer, (holding sword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GI 95 | Kaveh | Sumeru | male
+tag: (kaveh \(genshin impact\), genshin impact:1.1),
+face: (frown), (red eyes), (blonde hair, short hair, ponytail), (medium hair)
+clothes: (cape), (gloves, boots), (gold trim)
+pose: (straight-on), standing, holding sword, sword, greatsword, (toolbox), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (flustered frown, earnest), (red eyes), (blonde hair, short hair, small ponytail), (medium hair)
+creative clothes: (white and red architect outfit, cape, gold accents), (gloves, boots), (red and white outfit, gold trim)
+creative pose: (from front), standing, holding greatsword, (toolbox, dendro light), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 96 | Collei | Sumeru | female, safe
+tag: (collei \(genshin impact\), genshin impact:1.1),
+face: (shy, smile), (purple eyes), (green hair, short hair), (eyelashes)
+clothes: (green dress, white shirt), (forest, cape, bandaged arm), (boots), (belt)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy smile, earnest), (purple eyes), (green hair, short hair), (eyelashes, eyebrows)
+creative clothes: (green and white forest ranger outfit, short cape, bandaged arm), (boots), (green outfit, cape, belt)
+creative pose: (from front), standing, holding bow, (puppet companion, dendro light), looking at viewer, (holding bow \(weapon\))
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# GI 97 | Layla | Sumeru | female, safe
+tag: (layla \(genshin impact\), genshin impact:1.1),
+face: (sleepy, half-closed eyes), (yellow eyes), (dark blue hair, very long hair, star ornament), (eyelashes), (star hair ornament)
+clothes: (cape, star print), (boots), (blue capelet, black dress, gold trim)
+pose: (straight-on), standing, holding sword, sword, looking at viewer, (star \(symbol\))
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, tired eyes), (yellow eyes), (dark blue hair, very long hair, star ornaments), (eyelashes, eyebrows), (half-closed eyes, star hair ornament)
+creative clothes: (blue and white academia outfit, cape, star motifs), (boots), (blue capelet, black dress, star print, gold trim)
+creative pose: (from front), standing, drowsy pose, holding sword, (floating stars), looking at viewer, (stars)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# GI 98 | Faruzan | Sumeru | female, safe
+tag: (faruzan \(genshin impact\), genshin impact:1.1),
+face: (smug), (green eyes), (aqua hair, long hair, twintails), (eyelashes), (green hair)
+clothes: (white robe, green robe, cape, gold trim), (shoes), (green dress, white dress), (long sleeves)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (swirl), looking at viewer, (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (proud expression, smug), (green eyes), (teal hair, long hair, twintails), (eyelashes, eyebrows), (green hair)
+creative clothes: (white and green academia robes, short cape, gold trim), (shoes), (green and white dress, cape), (long sleeves)
+creative pose: (from front), standing, holding bow, (wind swirl), looking at viewer, (holding bow \(weapon\), wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 99 | Sethos | Sumeru | male, safe
+tag: (sethos \(genshin impact\), genshin impact:1.1),
+face: (light smile, closed mouth), (yellow eyes), (black hair, long hair)
+clothes: (white shirt, pants), (desert, wide sleeves, gold trim), (sandals)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm smile, closed mouth), (yellow eyes), (black hair, long hair)
+creative clothes: (white and gold desert outfit, wide sleeves, gold trim), (sandals)
+creative pose: (from front), standing, holding bow, (purple lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 100 | Lyney | Fontaine | male, safe
+tag: (lyney \(genshin impact\), genshin impact:1.1),
+face: (smile, one eye closed), (purple eyes), (blonde hair, short hair), (top hat)
+clothes: (magician, cape, top hat, black hat, playing card), (gloves, boots), (black coat, white shirt, bowtie)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (playing card, fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (charming smile, wink, playful), (purple eyes), (blonde hair, short hair), (top hat)
+creative clothes: (black and white magician outfit, cape, black top hat, playing card), (gloves, boots), (black coat, white shirt, bowtie, magician)
+creative pose: (from front), standing, holding bow, (playing cards, flames), looking at viewer, (holding bow \(weapon\), fire)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 101 | Freminet | Fontaine | male, safe
+tag: (freminet \(genshin impact\), genshin impact:1.1),
+face: (shy, closed mouth), (blue eyes), (blonde hair, short hair, hair over one eye)
+clothes: (diving suit, goggles), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, greatsword, (penguin, ice), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (shy expression, quiet, closed mouth), (blue eyes), (blonde hair, short hair, hair over one eye)
+creative clothes: (diving suit, black and teal, goggles), (gloves, boots)
+creative pose: (from front), standing, holding greatsword, (small mechanical penguin, ice), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 102 | Lynette | Fontaine | female, safe
+tag: (lynette \(genshin impact\), genshin impact:1.1),
+face: (expressionless, deadpan, closed mouth), (blue eyes), (white hair, grey hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (black dress, white shirt), (magician, cape, bow), (black thighhighs, shoes)
+pose: (straight-on), standing, holding sword, sword, (swirl), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (expressionless, deadpan, closed mouth), (blue eyes), (white hair, grey hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (black magician assistant outfit, short cape, bow), (black stockings, shoes)
+creative pose: (from front), standing, holding sword, (wind swirl), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 103 | Neuvillette | Fontaine | male
+tag: (neuvillette \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, serious), (purple eyes), (white hair, very long hair, blue streaks)
+body: (horns)
+clothes: (white robe, long coat, gold trim), (gloves, boots), (blue coat, white shirt, high collar, ascot)
+pose: (straight-on), standing, holding cane, (water, rain), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, solemn, closed mouth), (purple eyes), (white hair, very long hair, blue streaks)
+creative body: (small dark horns)
+creative clothes: (dark blue and white judge robes, long coat, gold trim), (gloves, boots), (blue coat, white shirt, high collar, jabot)
+creative pose: (from front), standing, holding cane, (water, rain), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GI 104 | Wriothesley | Fontaine | male
+tag: (wriothesley \(genshin impact\), genshin impact:1.1),
+face: (smirk), (blue eyes), (black hair, short hair, messy hair, streaked hair), (scar)
+clothes: (black jacket, belt), (gauntlets, boots), (black coat, blue trim, white shirt)
+pose: (straight-on), fighting stance, clenched hands, (ice crystal), looking at viewer, (clenched hand, ice)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (confident smirk, cool), (blue eyes), (black hair, short hair, messy hair, grey streak), (scars), (grey streaks)
+creative clothes: (grey and black outfit, black jacket, belts), (metal gauntlets, boots), (black coat, blue trim, gauntlets, white shirt)
+creative pose: (from front), boxing stance, fists raised, (ice crystals), looking at viewer, (fighting stance, clenched hand, ice)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# GI 105 | Kinich |  | male
+tag: (kinich \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, tsurime), (yellow eyes), (black hair, short hair)
+body: (tan)
+clothes: (belt), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, greatsword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, sharp gaze, closed mouth), (yellow eyes), (dark hair, short hair)
+creative body: (tan skin)
+creative clothes: (green and black outfit, natlan style, belts), (gloves, boots)
+creative pose: (from front), standing, holding greatsword, (small dragon companion), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 106 | Dainsleif |  | male
+tag: (dainsleif \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, serious), (blue eyes, star-shaped pupils), (blonde hair, short hair), (medium hair)
+clothes: (blue cloak, gold trim), (gloves, boots), (black cloak, hooded cloak, fur trim)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, serious, closed mouth), (blue eyes, star-shaped pupils), (blonde hair, short hair), (medium hair)
+creative clothes: (dark blue cloak, black outfit, gold trim), (gloves, boots), (black cloak, hooded cloak, fur trim)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GI 107 | Aether |  | male, safe
+tag: (aether \(genshin impact\), genshin impact:1.1),
+face: (closed mouth, determined), (yellow eyes), (blonde hair, long braid, ponytail), (single braid)
+clothes: (white shirt, brown jacket, pants), (scarf, cape), (gloves, boots), (gold trim)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, determined, closed mouth), (yellow eyes), (blonde hair, long braid, ponytail), (single braid)
+creative clothes: (white and brown outfit, scarf, short cape), (gloves, boots), (gold trim)
+creative pose: (from front), standing, holding sword, (floating companion paimon), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# GI 108 | Pantalone | Fatui | male
+tag: (pantalone \(genshin impact\), genshin impact:1.1),
+face: (smirk, serious, closed mouth), (brown eyes, glasses), (black hair, long hair, ponytail), (hair slicked back, smile)
+clothes: (black suit, yellow suit, fur coat, gloves), (shoes), (black coat, fur collar, gold trim)
+pose: (straight-on), standing, holding coin, (gold coin), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (sly smile, calculating, closed mouth), (brown eyes, glasses), (black hair, long hair, ponytail), (hair slicked back, smile)
+creative clothes: (black and gold suit, fur coat, gloves), (shoes), (black coat, fur collar, gold trim)
+creative pose: (from front), standing, holding coin, (gold coins), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 109 | Capitano | Fatui | male
+tag: (capitano \(genshin impact\), genshin impact:1.1),
+face: (helmet, covered face, horned helmet)
+clothes: (black armor, gold armor, cape), (gauntlets, boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (helmet, covered face, horned helmet)
+creative clothes: (black and gold armor, long cape), (gauntlets, boots)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# GI 110 | Dottore | Fatui | male
+tag: (dottore \(genshin impact\), genshin impact:1.1),
+face: (crazy smile), (light blue hair, short hair), (blue hair, mask, red eyes)
+clothes: (black coat, white coat, high collar, gloves), (fur collar, white shirt), (long sleeves)
+pose: (straight-on), standing, holding, claws, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (mask over eyes, crazy smile), (light blue hair, short hair), (blue hair, mask, red eyes)
+creative clothes: (black and white coat, high collar, gloves), (black coat, fur collar, white shirt), (long sleeves)
+creative pose: (from front), standing, holding mechanical claw, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GI 111 | Mona |  | female, safe
+tag: (mona \(genshin impact\), genshin impact:1.1),
+face: (smile), (green eyes), (black hair, twintails, long hair), (witch hat), (eyelashes)
+clothes: (purple dress), (white pantyhose, black cape), (jewelry), (gold trim, star print, choker)
+pose: (straight-on), standing, holding, (star \(symbol\)), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident smile, proud), (green eyes), (black hair, twintails, long hair), (witch hat), (eyelashes, eyebrows)
+creative clothes: (purple and gold dress), (white pantyhose, black cape), (gold accessories), (gold trim, star print, choker)
+creative pose: (from front), standing, holding hydro catalyst, (stars), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# GI 112 | Citlali |  | female, safe, unsure
+tag: (citlali \(genshin impact\), genshin impact:1.1),
+face: (shy, sleepy), (pink eyes), (white hair, twin braids), (eyelashes)
+clothes: (poncho, beads)
+pose: (straight-on), standing, holding, (ice), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy expression, sleepy), (pink eyes), (white hair, twin braids), (eyelashes, eyebrows)
+creative clothes: (white and purple outfit, poncho, beads)
+creative pose: (from front), standing, holding catalyst, (ice), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 113 | Kachina |  | female, safe, unsure
+tag: (kachina \(genshin impact\), genshin impact:1.1),
+face: (determined, nervous), (brown eyes), (brown hair, twintails), (eyelashes)
+clothes: (orange shirt), (shorts, boots)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (determined expression, nervous), (brown eyes), (brown hair, twintails), (eyelashes, eyebrows)
+creative clothes: (orange and brown outfit, shorts, boots)
+creative pose: (from front), standing, holding polearm, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GI 114 | Lan Yan |  | female, safe, unsure
+tag: (lan yan \(genshin impact\), genshin impact:1.1),
+face: (smile), (orange eyes), (black hair, double bun), (eyelashes)
+clothes: (chinese clothes, ribbon)
+pose: (straight-on), standing, holding, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, cute), (orange eyes), (black hair, twin buns), (eyelashes, eyebrows)
+creative clothes: (red and gold chinese outfit, ribbons)
+creative pose: (from front), standing, holding catalyst, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities

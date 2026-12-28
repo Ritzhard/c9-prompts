@@ -1,0 +1,383 @@
+HONKAI IMPACT 3RD    /    32 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# HI 01 | Raiden Mei | Valkyries | female, safe
+tag: (raiden mei, honkai impact 3rd:1.1),
+face: (closed mouth, serious, tsurime), (purple eyes, glowing eyes, long eyelashes), (purple hair, very long hair, straight hair, swept bangs), (eyelashes)
+clothes: (battle, long sleeves, purple trim, high collar, bodice, layered skirt), (black gloves, black thighhighs, black footwear)
+pose: (straight-on), standing, contrapposto, holding sword, sword, (katana, glowing sword), (lightning, electricity, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, serious, cold eyes, closed mouth, composed), (purple eyes, glowing eyes, long eyelashes), (purple hair, dark purple hair, very long hair, straight hair, hair past hips, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and purple battle outfit, kimono-inspired design, long sleeves, purple trim, high collar, fitted bodice, layered skirt), (black gloves, black thighhighs, black boots)
+creative pose: (from front), standing, poised sword stance, holding katana, (long katana, purple glowing blade), (purple lightning, crackling electricity, thunder sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# HI 02 | Himeko Murata | Valkyries | female
+tag: (murata himeko, honkai impact 3rd:1.1),
+face: (smile, mature female, closed mouth, tareme), (yellow eyes, long eyelashes), (red hair, very long hair, wavy hair, swept bangs), (eyelashes)
+clothes: (battle, bodice, gold trim, high collar), (black gloves, thigh boots, black footwear)
+pose: (straight-on), standing, hand on own hip, holding sword, sword, greatsword, (fire, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (confident smile, bold, mature, closed mouth, warm eyes), (yellow eyes, gold eyes, long eyelashes), (red hair, very long hair, wavy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and black battle outfit, fitted bodice, gold trim, long red coat tails, high collar), (black gloves, black thigh boots, red accents)
+creative pose: (from front), standing, confident stance, hand on hip, holding greatsword, (huge two-handed sword resting on shoulder), (flames, embers, heat haze)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# HI 03 | Durandal | Valkyries | female
+tag: (durandal \(honkai impact\), honkai impact 3rd:1.1),
+face: (smirk, light smile), (blue eyes, long eyelashes), (blonde hair, very long hair, straight hair, swept bangs), (eyelashes)
+clothes: (white armor, gold armor, armor, breastplate, pauldrons, gold trim), (white skirt, greaves, white gloves)
+pose: (straight-on), standing, holding polearm, polearm, (lance), (light particles)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident expression, noble, calm smile, steady gaze), (blue eyes, long eyelashes), (blonde hair, golden hair, very long hair, straight hair, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and gold armor, knight armor, breastplate, pauldrons, gold trim, engraved plates), (white skirt, armored greaves, white gloves)
+creative pose: (from front), standing, knightly stance, holding lance, (long golden lance, ornate spearhead), (golden light, light particles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# HI 04 | Kevin Kaslana |  | male
+tag: (kevin kaslana, honkai impact 3rd:1.1),
+face: (expressionless, tsurime, closed mouth, serious), (blue eyes), (white hair, short hair, spiked hair, messy hair)
+clothes: (long coat, black coat, high collar, black gloves, black pants, black footwear)
+pose: (straight-on), standing, holding sword, sword, (fog, ice crystal, blue light)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, broad shoulders, colored extremities
+creative face: (expressionless, stoic, cold eyes, closed mouth, serious), (blue eyes, sharp eyes), (white hair, short hair, spiky hair, messy hair), handsome
+creative body: (fair skin)
+creative clothes: (black long coat, high collar, blue accents, fitted, black gloves, black trousers, black boots)
+creative pose: (from front, straight on), standing, still, holding sword, (long sword lowered at side, blue glowing edge), (frost mist, ice crystals, cold blue light)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, broad shoulders, adult man, colored extremities
+
+# HI 05 | Mobius |  | female, safe
+tag: (mobius \(honkai impact\), honkai impact 3rd:1.1),
+face: (smug, smirk, half-closed eyes, grin), (yellow eyes, slit pupils), (green hair, long hair, wavy hair, swept bangs), (eyelashes)
+body: (pale skin)
+clothes: (lab coat, white coat, open coat, long sleeves, sleeves past wrists), (green dress, dress), (snake print, high heels, black footwear)
+pose: (straight-on), standing, (test tube, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug smile, sly, half-closed eyes, sharp grin, mischievous), (yellow eyes, slit pupils, snake eyes), (green hair, long hair, wavy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white lab coat, open coat, long sleeves, sleeves past wrists), (green dress, fitted dress), (snake motifs, black heels)
+creative pose: (from front), standing, relaxed, one hand raised to chin, (green snake coiled around arm, glass test tube, green glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, slender, adult woman, colored extremities
+
+# HI 06 | Rita Rossweisse | Valkyries | female
+tag: (rita rossweisse, honkai impact 3rd:1.1),
+face: (light smile, half-closed eyes, closed mouth), (blue eyes, long eyelashes), (grey hair, short hair, bob cut, swept bangs), (eyelashes)
+clothes: (maid, white apron, frills, maid headdress, long sleeves, white gloves), (black thighhighs, high heels, black footwear)
+pose: (straight-on), standing, contrapposto, curtsey, holding scythe, (scythe), (rose petals, red rose)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, polite, half-closed eyes, closed mouth, elegant), (blue eyes, long eyelashes), (grey hair, ash grey hair, short hair, bob cut, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (maid, black maid dress, white apron, white frills, maid headdress, long sleeves, white gloves), (black thighhighs, black heels)
+creative pose: (from front), standing, graceful pose, curtsy, holding scythe, (large black scythe), (rose petals, dark red roses)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# HI 07 | Elysia |  | female
+tag: (elysia \(honkai impact\), honkai impact 3rd:1.1),
+face: (smile, closed mouth, one eye closed), (long eyelashes), (pink hair, very long hair, ponytail, swept bangs), (eyelashes)
+body: (pointy ears)
+clothes: (white dress, pink dress, dress, gold trim, bare shoulders, layered skirt), (white gloves, white footwear)
+pose: (straight-on), standing, head tilt, hand up, holding bow \(weapon\), bow \(weapon\), (bow, crystal), (pink petals, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, bright eyes, playful, closed mouth, wink), (long eyelashes), (pink hair, very long hair, ponytail, swept bangs), (eyelashes, eyebrows)
+creative body: (pointy ears, elf ears, fair skin)
+creative clothes: (white and pink dress, elegant dress, gold trim, bare shoulders, layered skirt), (white gloves, white boots)
+creative pose: (from front), standing, playful pose, one hand near face, holding bow, (crystal bow, pink crystals), (pink flower petals, sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# HI 08 | Kiana Kaslana | Hyperion | female, safe
+tag: (kiana kaslana, honkai \(series\), honkai impact 3rd:1.1),
+face: (determined, closed mouth), (blue eyes), (white hair, very long hair, double bun, twintails), (eyelashes)
+clothes: (white bodysuit, orange bodysuit, gold trim, armor), (flame print), (white gloves, thigh boots, white footwear)
+pose: (straight-on), standing, legs apart, holding sword, sword, (flaming sword, fire), (embers, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (determined expression, confident, bright eyes, closed mouth), (blue eyes), (white hair, very long hair, twin buns, long twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and orange bodysuit, gold trim, armor pieces), (flame motifs, glowing orange lines), (white gloves, white thigh boots)
+creative pose: (from front), standing, heroic stance, holding sword, (flaming sword, fire), (embers, sun glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+outfit: Herrscher of Finality | (white dress, gold dress, cape, star print, gold trim) | (straight-on), standing, holding sword, sword, (light particles)
+creative outfit: (white and gold battle dress, long cape, star motifs, gold trim) | (from front), standing, heroic pose, holding sword, (golden light)
+
+# HI 09 | Bronya Zaychik | Hyperion | female, safe
+tag: (bronya zaychik, honkai \(series\), honkai impact 3rd:1.1),
+face: (expressionless, deadpan, closed mouth), (grey eyes), (grey hair, long hair, drill hair), (eyelashes)
+body: (mechabare)
+clothes: (white jacket, black dress), (high collar, gold trim), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, contrapposto, (drone)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, calm, deadpan, closed mouth), (grey eyes), (silver hair, grey hair, long hair, drill hair), (eyelashes, eyebrows)
+creative body: (mechanical parts, fair skin)
+creative clothes: (white and black outfit, high collar, gold trim), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, calm pose, (project bunny 19c, mechanical companion, floating drones)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# HI 10 | Fu Hua | Hyperion | female
+tag: (fu hua, honkai \(series\), honkai impact 3rd:1.1),
+face: (closed mouth, expressionless), (red eyes), (black hair, long hair, streaked hair), (eyelashes)
+clothes: (chinese clothes, high collar, gold trim), (red sash, gloves, boots)
+pose: (straight-on), standing, fighting stance, open hand, (red fire, phoenix print)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (calm expression, serene, stoic, closed mouth), (red eyes), (black hair, long hair, white streak), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and red chinese outfit, high collar, gold trim), (red sash, gloves, boots)
+creative pose: (from front), standing, martial arts stance, open palm, (red flames, phoenix motif)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# HI 11 | Sakura Yae | Valkyries | female
+tag: (yae sakura, honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, closed mouth, tareme), (green eyes), (pink hair, long hair, ponytail), (eyelashes)
+body: (fox tail, fox ears, animal ear fluff)
+clothes: (miko, white kimono, red kimono, wide sleeves, cleavage), (sandals)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, calm, closed mouth, kind eyes), (green eyes), (pink hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears, pink ear fur, fair skin)
+creative clothes: (miko, white and red kimono, wide sleeves, cleavage), (sandals)
+creative pose: (from front), standing, swordswoman stance, holding katana, (cherry blossom petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# HI 12 | Otto Apocalypse | Schicksal | male
+tag: (otto apocalypse, honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, sinister, half-closed eyes, closed mouth), (red eyes), (blonde hair, long hair, straight hair)
+clothes: (white robe, robe, gold trim, high collar), (white gloves, boots)
+pose: (straight-on), standing, own hands together, (magic circle, red circle)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm smile, sinister, half-closed eyes, closed mouth), (red eyes), (blonde hair, long hair, straight hair), handsome
+creative body: (fair skin)
+creative clothes: (white bishop robes, long robe, gold trim, high collar), (white gloves, boots)
+creative pose: (from front, straight on), standing, composed, hands together, (red magic circles, floating glyphs)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, slender, adult man, colored extremities
+
+# HI 13 | Aponia | Flame-Chasers | female, unsure
+tag: (aponia \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, half-closed eyes, closed mouth), (blue eyes), (brown hair, very long hair), (white veil, headdress), (eyelashes)
+clothes: (nun, long dress, gold trim, cleavage), (white gloves)
+pose: (straight-on), standing, praying, own hands together, (light particles, chain)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, mature female, colored extremities
+creative face: (gentle smile, serene, half-closed eyes, closed mouth), (blue eyes), (brown hair, very long hair), (white veil, nun headdress), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue nun outfit, long dress, gold trim, cleavage), (white gloves)
+creative pose: (from front), standing, prayerful pose, hands together, (holy light, chains of light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, mature woman, colored extremities
+
+# HI 14 | Eden | Flame-Chasers | female, unsure
+tag: (eden \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes), (purple hair, long hair), (eyelashes), (hair ornament)
+clothes: (purple dress, gold dress, dress, cleavage), (gloves, high heels), (gold trim)
+pose: (straight-on), standing, singing, hand on own chest, (musical note), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (gentle smile, elegant, half-closed eyes, closed mouth), (purple eyes), (dark purple hair, long hair), (eyelashes, eyebrows), (purple hair, hair ornament)
+creative body: (fair skin)
+creative clothes: (purple and gold dress, elegant dress, cleavage), (gloves, heels), (purple dress, gold trim)
+creative pose: (from front), standing, singing pose, hand on chest, (gold light, music notes), looking at viewer, (singing)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, mature woman, colored extremities
+
+# HI 15 | Vill-V | Flame-Chasers | female, unsure
+tag: (vill-v, honkai \(series\), honkai impact 3rd:1.1),
+face: (smile, smirk, one eye closed), (purple eyes), (black hair, long hair, braid), (top hat), (eyelashes), (heterochromia)
+clothes: (magician, tailcoat, cleavage), (gloves, boots)
+pose: (straight-on), standing, dynamic pose, (gears), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (playful smile, mischievous, wink), (purple eyes), (dark hair, long hair, braid), (top hat), (eyelashes, eyebrows), (heterochromia)
+creative body: (fair skin)
+creative clothes: (magician outfit, tailcoat, cleavage), (gloves, boots)
+creative pose: (from front), standing, theatrical pose, (mechanical gadgets, gears), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# HI 16 | Kalpas | Flame-Chasers | male, unsure
+tag: (kalpas \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (serious, scowl, teeth), (red eyes), (white hair, long hair, messy hair)
+clothes: (open jacket, pectorals), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding axe, (axe), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, colored extremities
+creative face: (fierce expression, scowl, bared teeth), (red eyes), (white hair, long hair, messy hair)
+creative body: (fair skin)
+creative clothes: (black and red outfit, open jacket, bare chest), (gloves, boots)
+creative pose: (from front, straight on), standing, aggressive stance, holding axe, (flaming axe), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, adult man, colored extremities
+
+# HI 17 | Su | Flame-Chasers | male, unsure
+tag: (su \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, closed eyes), (green hair, long hair)
+clothes: (white robe, green robe, robe, gold trim), (sandals), (long sleeves)
+pose: (straight-on), standing, contrapposto, (flower, green light)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (gentle smile, closed eyes, serene), (green hair, long hair), handsome
+creative body: (fair skin)
+creative clothes: (white and green robes, long robe, gold trim), (sandals), (long sleeves)
+creative pose: (from front, straight on), standing, serene pose, (lotus flowers, green light)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# HI 18 | Kallen Kaslana | Schicksal | female, unsure
+tag: (kallen kaslana, honkai \(series\), honkai impact 3rd:1.1),
+face: (smile, closed mouth), (blue eyes), (white hair, long hair, ponytail), (eyelashes)
+clothes: (nun, cleavage, cross), (gloves, boots)
+pose: (straight-on), standing, legs apart, dual wielding, (handgun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, bold, closed mouth), (blue eyes), (white hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (nun outfit, black and white, cleavage, cross), (gloves, boots)
+creative pose: (from front), standing, bold stance, dual wielding, (pistols)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# HI 19 | Cecilia Schariac | Schicksal | female, unsure
+tag: (cecilia schariac, honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile, tareme, motherly), (blue eyes), (white hair, very long hair), (eyelashes)
+clothes: (white armor, blue armor, armor, cape), (gloves, boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (gentle smile, kind eyes, motherly), (blue eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue armor, light armor, cape), (gloves, boots)
+creative pose: (from front), standing, graceful, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, mature woman, colored extremities
+
+# HI 20 | Welt Joyce |  | male, unsure
+tag: (welt joyce, honkai \(series\), honkai impact 3rd:1.1),
+face: (closed mouth), (yellow eyes), (black hair, short hair)
+clothes: (black coat, long coat, white shirt), (gloves, pants, boots)
+pose: (straight-on), standing, holding cane, (field, glowing)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, gentle, closed mouth), (yellow eyes), (black hair, short hair), handsome
+creative body: (fair skin)
+creative clothes: (black coat, long coat, white shirt), (gloves, trousers, boots)
+creative pose: (from front, straight on), standing, composed, holding cane, (gravity field, purple glow)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# HI 21 | Seele Vollerei | Valkyries | female, safe, unsure
+tag: (seele vollerei, honkai \(series\), honkai impact 3rd:1.1),
+face: (shy, smile, closed mouth), (blue eyes), (dark blue hair, long hair), (eyelashes), (blue hair, butterfly hair ornament)
+clothes: (black dress, blue dress, dress, frills, ribbon), (shoes)
+pose: (straight-on), standing, holding scythe, scythe, (butterfly), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy smile, gentle, closed mouth), (blue eyes), (dark blue hair, long hair), (eyelashes, eyebrows), (blue hair, butterfly hair ornament)
+creative clothes: (black and blue dress, gothic dress, frills, ribbons), (shoes), (black dress, white frills)
+creative pose: (from front), standing, timid pose, holding scythe, (butterflies), looking at viewer, (butterfly)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# HI 22 | Theresa Apocalypse | Valkyries | female, safe, unsure
+tag: (theresa apocalypse, honkai \(series\), honkai impact 3rd:1.1),
+face: (smile), (blue eyes), (white hair, very long hair, twin braids), (eyelashes), (twintails)
+clothes: (nun, veil, cross), (shoes)
+pose: (straight-on), standing, holding sword, greatsword, (sword), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident smile, proud), (blue eyes), (white hair, very long hair, twin braids), (eyelashes, eyebrows), (twintails)
+creative clothes: (black and white nun outfit, veil, cross), (shoes), (nun)
+creative pose: (from front), standing, holding greatsword, (cross-shaped sword), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# HI 23 | Pardofelis | Valkyries | female, safe, unsure
+tag: (pardofelis, honkai \(series\), honkai impact 3rd:1.1),
+face: (grin), (yellow eyes), (orange hair, short hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (casual, jacket, shorts), (sneakers)
+pose: (straight-on), standing, head tilt, (gold coin), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, cat-like), (yellow eyes), (orange hair, short hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (casual outfit, oversized jacket, shorts), (sneakers)
+creative pose: (from front), standing, playful pose, (gold coins, cat companion), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, adult woman, colored extremities
+
+# HI 24 | Sirin | Valkyries | female, safe, unsure
+tag: (sirin, honkai \(series\), honkai impact 3rd:1.1),
+face: (expressionless), (purple eyes), (white hair, long hair), (eyelashes)
+clothes: (black dress, purple dress, short dress, cape), (boots)
+pose: (straight-on), floating, hand up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cold expression, aloof), (purple eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and purple dress, short dress, cape), (boots)
+creative pose: (from front), floating, hand raised, (purple void rifts), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# HI 25 | Raven | Valkyries | female, unsure
+tag: (raven \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (expressionless, serious), (red eyes), (black hair, short hair), (eyelashes)
+clothes: (tactical clothes, jacket, belt), (gloves, boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (crossbow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (cool expression, serious), (red eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative clothes: (black tactical outfit, jacket, belts), (gloves, boots)
+creative pose: (from front), standing, holding bow, (crossbow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# HI 26 | Senadina | Valkyries | female, unsure
+tag: (senadina \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile), (blue eyes), (light blue hair, long hair), (eyelashes)
+clothes: (white dress, blue dress, skirt)
+pose: (straight-on), standing, holding trident, (water), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, calm), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue dress, sea motifs, flowing skirt)
+creative pose: (from front), standing, holding trident, (water), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# HI 27 | Thelema | Valkyries | female, unsure
+tag: (thelema nutriscu, honkai \(series\), honkai impact 3rd:1.1),
+face: (light smile), (purple eyes), (white hair, long hair), (eyelashes)
+clothes: (nun, veil, gold trim)
+pose: (straight-on), standing, holding book, book, (light particles), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm smile, elegant), (purple eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white nun outfit, veil, gold trim)
+creative pose: (from front), standing, holding book, (holy light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# HI 28 | Li Sushang | Valkyries | female, safe, unsure
+tag: (li sushang, honkai \(series\), honkai impact 3rd:1.1),
+face: (smile), (yellow eyes), (black hair, ponytail), (eyelashes)
+clothes: (chinese clothes, armor)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, energetic), (yellow eyes), (black hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (red and white chinese outfit, armor pieces)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# HI 29 | Prometheus | Valkyries | female, safe, unsure
+tag: (prometheus \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (expressionless), (blue eyes), (white hair, short hair), (android), (eyelashes)
+clothes: (white suit, blue suit, glowing lines)
+pose: (straight-on), standing, (holographic monitor), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, calm), (blue eyes), (white hair, short hair), (android), (eyelashes, eyebrows)
+creative clothes: (white and blue mechanical suit, glowing lines)
+creative pose: (from front), standing, still, (holographic screens), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# HI 30 | Kosma | Valkyries | male, unsure
+tag: (kosma, honkai \(series\), honkai impact 3rd:1.1),
+face: (expressionless), (yellow eyes), (black hair, long hair)
+clothes: (scarf, bandages)
+pose: (straight-on), standing, holding, claws, (dark aura), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cold expression, stoic), (yellow eyes), (black hair, long hair)
+creative clothes: (black outfit, scarf, bandages)
+creative pose: (from front), standing, holding claws, (dark aura), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# HI 31 | Coralie | Valkyries | female, safe, unsure
+tag: (coralie \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (shy, smile), (blue eyes), (pink hair, long hair), (eyelashes)
+clothes: (white dress, pink dress, ribbon)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy smile), (blue eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and pink dress, ribbons)
+creative pose: (from front), standing, timid pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# HI 32 | Helia | Valkyries | female, safe, unsure
+tag: (helia \(honkai impact\), honkai \(series\), honkai impact 3rd:1.1),
+face: (grin, one eye closed), (yellow eyes), (pink hair, twintails), (eyelashes)
+clothes: (jacket, shorts)
+pose: (straight-on), standing, arm up, (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (energetic grin, wink), (yellow eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative clothes: (sporty outfit, jacket, shorts)
+creative pose: (from front), standing, energetic pose, (yellow lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities

@@ -1,0 +1,313 @@
+REVERSE: 1999    /    27 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# R99 01 | Vertin | Protagonist | female, safe, unsure
+tag: (vertin \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth, serious), (blue eyes), (brown hair, short hair), (hat), (eyelashes)
+clothes: (coat, long coat, white shirt, necktie), (gloves, boots)
+pose: (straight-on), standing, holding umbrella, umbrella, (pocket watch)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, serious, closed mouth), (blue eyes), (brown hair, short hair), (wide-brim hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark coat, vintage outfit, long coat, white shirt, necktie), (gloves, boots)
+creative pose: (from front), standing, composed, holding umbrella, (pocket watch)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# R99 02 | Sonetto | Foundation | female, safe, unsure
+tag: (sonetto \(reverse:1999\), reverse:1999:1.1),
+face: (light smile, closed mouth), (blue eyes), (blonde hair, orange hair, long hair), (eyelashes)
+clothes: (white shirt, vest, long skirt), (gloves, boots)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (polite smile, earnest, closed mouth), (blue eyes), (blonde hair, orange hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (vintage uniform, white blouse, dark vest, long skirt), (gloves, boots)
+creative pose: (from front), standing, polite pose, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# R99 03 | Regulus |  | female, safe, unsure
+tag: (regulus \(reverse:1999\), reverse:1999:1.1),
+face: (grin, one eye closed), (yellow eyes), (red hair, short hair), (eyelashes)
+clothes: (coat, rock, belt), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding guitar, guitar, (handgun), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident grin, bold, wink), (yellow eyes), (red hair, short hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (pirate-style coat, rock outfit, belts), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, bold pose, holding guitar, (pistol), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# R99 04 | Centurion |  | female, unsure
+tag: (centurion \(reverse:1999\), reverse:1999:1.1),
+face: (smile, closed mouth), (purple eyes), (black hair, short hair), (eyelashes)
+clothes: (cape, armor), (gloves, boots)
+pose: (straight-on), standing, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (confident smile, cool, closed mouth), (purple eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (roman-inspired outfit, cape, armor pieces, red and gold), (gloves, boots)
+creative pose: (from front), standing, commanding pose, (marching band motif), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# R99 05 | Melania |  | female, unsure
+tag: (melania \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth), (green eyes), (black hair, short hair), (eyelashes)
+clothes: (thief, long coat, gloves), (boots), (long sleeves)
+pose: (straight-on), standing, holding cigarette, cigarette, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, cool, closed mouth), (green eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black outfit, thief, long coat, gloves), (boots), (long sleeves)
+creative pose: (from front), standing, cool pose, holding cigarette, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 06 | A Knight |  | male, unsure
+tag: (a knight \(reverse:1999\), reverse:1999:1.1),
+face: (serious, closed mouth), (blue eyes), (blonde hair, short hair), (stubble)
+clothes: (armor, cape), (gauntlets, boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (stern expression, serious, closed mouth), (blue eyes), (blonde hair, short hair), (stubble)
+creative body: (fair skin)
+creative clothes: (armor, knight armor, cape), (gauntlets, boots)
+creative pose: (from front, straight on), standing, knightly stance, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# R99 07 | An-an Lee |  | female, unsure
+tag: (an-an lee, reverse:1999:1.1),
+face: (closed mouth), (black eyes), (black hair, long hair, hair bun), (eyelashes)
+clothes: (chinese clothes, china dress, long coat), (gloves, high heels), (long sleeves)
+pose: (straight-on), standing, contrapposto, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, confident, closed mouth), (dark eyes), (black hair, long hair, hair bun), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (chinese-style outfit, qipao, long coat), (gloves, heels), (long sleeves)
+creative pose: (from front), standing, composed pose, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# R99 08 | Druvis III |  | female, unsure
+tag: (druvis iii, reverse:1999:1.1),
+face: (light smile, closed mouth), (green eyes), (green hair, brown hair, long hair), (eyelashes)
+clothes: (green dress, brown dress, vines), (gloves, boots)
+pose: (straight-on), standing, own hands together, (flower, leaf), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, calm, closed mouth), (green eyes), (green hair, brown hair, long hair), (flowers in hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (green and brown dress, nature motifs, vines), (gloves, boots)
+creative pose: (from front), standing, gentle pose, (flowers, leaves), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 09 | Shamane |  | male, unsure
+tag: (shamane, reverse:1999:1.1),
+face: (closed mouth), (black eyes), (black hair, long hair), (headdress)
+body: (dark skin)
+clothes: (tribal, cloak, beads), (boots)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, mysterious, closed mouth), (dark eyes), (dark hair, long hair), (feather headdress)
+creative body: (dark skin)
+creative clothes: (tribal clothes, cloak, beads), (boots)
+creative pose: (from front, straight on), standing, ritual pose, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# R99 10 | Jessica |  | female, unsure
+tag: (jessica \(reverse:1999\), reverse:1999:1.1),
+face: (grin, open mouth), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (cow girl, hat, jacket, belt), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, rifle, (fog), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful grin, confident, open mouth), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (cowgirl outfit, hat, jacket, belts), (gloves, boots)
+creative pose: (from front), standing, confident pose, holding rifle, (poison mist), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 11 | Medicine Pocket |  | female, unsure
+tag: (medicine pocket, reverse:1999:1.1),
+face: (shy, nervous), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (lab coat, white coat, nurse, bandages), (long sleeves)
+pose: (straight-on), standing, holding flask, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (shy expression, nervous), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white lab coat, nurse outfit, bandages), (long sleeves)
+creative pose: (from front), standing, holding flask, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# R99 12 | Eternity |  | female, unsure
+tag: (eternity \(reverse:1999\), reverse:1999:1.1),
+face: (light smile, goth fashion), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (black dress, frills, ribbon)
+pose: (straight-on), standing, holding umbrella, umbrella, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, gothic), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black gothic dress, frills, ribbons)
+creative pose: (from front), standing, holding parasol, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 13 | Tooth Fairy |  | female, unsure
+tag: (tooth fairy \(reverse:1999\), reverse:1999:1.1),
+face: (light smile, dentist), (blue eyes), (blonde hair, long hair), (eyelashes)
+body: (fairy wings)
+clothes: (white dress, tools)
+pose: (straight-on), floating, holding, pliers, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (gentle smile, dentist), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (fairy wings)
+creative clothes: (white dress, dental tools)
+creative pose: (from front), floating, holding pliers, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# R99 14 | Lilya |  | female, unsure
+tag: (lilya \(reverse:1999\), reverse:1999:1.1),
+face: (grin, pilot), (blue eyes), (blonde hair, short hair), (eyelashes)
+clothes: (jacket, goggles, scarf)
+pose: (straight-on), standing, holding wrench, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident grin, pilot), (blue eyes), (blonde hair, short hair), (eyelashes, eyebrows)
+creative clothes: (pilot jacket, goggles, scarf)
+creative pose: (from front), standing, holding wrench, (airplane motif), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 15 | Eagle |  | female, safe, unsure
+tag: (eagle \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth, serious), (yellow eyes), (black hair, short hair), (eyelashes)
+clothes: (flight suit, scarf, goggles)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, serious), (yellow eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative clothes: (flight suit, scarf, goggles)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# R99 16 | 6 |  | male, unsure
+tag: (6 \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth), (grey eyes), (white hair, long hair)
+clothes: (white coat, long coat), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, elder), (grey eyes), (white hair, long hair)
+creative clothes: (white coat, long coat, scholar), (long sleeves)
+creative pose: (from front), standing, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# R99 17 | Kakania |  | female, unsure
+tag: (kakania \(reverse:1999\), reverse:1999:1.1),
+face: (light smile), (green eyes), (black hair, long hair), (eyelashes)
+clothes: (green dress, white dress, shawl)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, warm), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (green and white dress, shawl)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 18 | Vila |  | female, unsure
+tag: (vila \(reverse:1999\), reverse:1999:1.1),
+face: (smirk, dancer), (purple eyes), (black hair, long hair), (eyelashes)
+clothes: (dancer, veil, jewelry)
+pose: (straight-on), dancing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (sly smile, dancer), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (dancer outfit, veils, gold jewelry), (jewelry)
+creative pose: (from front), dancing pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# R99 19 | Bkornblume |  | female, unsure
+tag: (bkornblume, reverse:1999:1.1),
+face: (closed mouth), (blue eyes), (blonde hair, braid), (eyelashes)
+clothes: (blouse, long skirt, glasses)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, scholar), (blue eyes), (blonde hair, braid), (eyelashes, eyebrows)
+creative clothes: (vintage blouse, long skirt, glasses)
+creative pose: (from front), standing, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 20 | Sotheby |  | female, safe, unsure
+tag: (sotheby, reverse:1999:1.1),
+face: (smile), (green eyes), (blonde hair, twintails), (eyelashes)
+clothes: (apron, flask)
+pose: (straight-on), standing, holding flask, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, alchemist), (green eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative clothes: (alchemist outfit, apron, flasks)
+creative pose: (from front), standing, holding flask, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# R99 21 | Charlie |  | female, unsure
+tag: (charlie \(reverse:1999\), reverse:1999:1.1),
+face: (smile), (red eyes), (red hair, long hair), (eyelashes)
+clothes: (dress, gloves)
+pose: (straight-on), standing, dynamic pose, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (dramatic smile, actress), (red eyes), (red hair, long hair), (eyelashes, eyebrows)
+creative clothes: (stage dress, gloves)
+creative pose: (from front), standing, dramatic pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 22 | Spathodea |  | female, unsure
+tag: (spathodea \(reverse:1999\), reverse:1999:1.1),
+face: (smile), (red eyes), (red hair, long hair, flower), (eyelashes)
+clothes: (red dress, orange dress, floral print)
+pose: (straight-on), standing, holding flower, flower, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (fierce smile, passionate), (red eyes), (red hair, long hair, flowers), (eyelashes, eyebrows)
+creative clothes: (red and orange dress, flower motifs)
+creative pose: (from front), standing, holding flowers, (flames), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# R99 23 | Isolde |  | female, unsure
+tag: (isolde \(reverse:1999\), reverse:1999:1.1),
+face: (light smile, sad), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (white dress, blue dress, long dress)
+pose: (straight-on), standing, singing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, sad), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue dress, long dress)
+creative pose: (from front), standing, singing pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 24 | J |  | male, unsure
+tag: (j \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth), (yellow eyes), (black hair, short hair)
+clothes: (black coat, suit), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, handgun, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, cool), (yellow eyes), (black hair, short hair)
+creative clothes: (black coat, suit), (long sleeves)
+creative pose: (from front), standing, holding pistol, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# R99 25 | Necrologist |  | female, unsure
+tag: (necrologist \(reverse:1999\), reverse:1999:1.1),
+face: (closed mouth, serious), (yellow eyes), (black hair, long hair), (eyelashes)
+clothes: (funeral dress, black dress, veil, gloves)
+pose: (straight-on), standing, holding lantern, lantern, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, solemn), (yellow eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black funeral dress, veil, gloves)
+creative pose: (from front), standing, holding lantern, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# R99 26 | Jiu Niangzi |  | female, unsure
+tag: (jiu niangzi, reverse:1999:1.1),
+face: (smirk), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (china dress, jar)
+pose: (straight-on), standing, holding cup, cup, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, wine brewer), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (chinese dress, wine jar)
+creative pose: (from front), standing, holding wine cup, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# R99 27 | Lopera |  | female, unsure
+tag: (lopera \(reverse:1999\), reverse:1999:1.1),
+face: (seductive smile), (purple eyes), (black hair, long hair), (eyelashes)
+clothes: (evening gown, gloves)
+pose: (straight-on), standing, holding cup, cup, wine glass, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (seductive smile, elegant), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black evening dress, gloves)
+creative pose: (from front), standing, holding wine glass, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities

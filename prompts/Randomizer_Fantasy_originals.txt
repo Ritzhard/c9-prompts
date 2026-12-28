@@ -1,0 +1,181 @@
+FANTASY ORIGINALS    /    15 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# OC 01 | Dragonnewt: Crimson Warrior |  | female
+face: (dragon girl:1.1), (smirk, fang, tsurime), (yellow eyes, slit pupils, glowing eyes), (red hair, very long hair, high ponytail, swept bangs, sidelocks, ponytail), (horn ring), (jaw), (cuffs), (eyelashes, thick eyebrows)
+body: (red scales, forearms, black claws, claws), (dragon tail, spikes, scales), (dragon wings, wings), (dragon horns, black horns, curved horns, horns, pointy ears)
+clothes: (black armor, gold armor, breastplate, pauldrons, gold trim, armor), (red tabard), (armored skirt, black skirt, tassets), (greaves, sabaton), (leather belt, buckle, waist sash, red sash), (toned), gold choker
+pose: (straight-on), standing, legs apart, (holding sword, greatsword, sword over shoulder, huge weapon, sword), hand on own hip, (embers, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, muscular female, abs, large breasts, colored extremities
+creative face: (dragon girl:1.1), (confident smirk, fang, raised chin, fierce eyes), (golden eyes, slit pupils, glowing eyes, sharp eyes), (crimson hair, very long hair, high ponytail, swept bangs, sidelocks, spiky hair ends, gold hair cuff on ponytail), (gold horn rings), (red scales on cheek, scales along jaw), (gold ear cuff), (scar on eyebrow), (eyelashes, thick eyebrows)
+creative body: (red scales, scaled forearms, scaled shoulders, black claws, sharp claws), (thick red dragon tail, black tail spikes, pale underbelly scales, tail curled forward), (folded red dragon wings, leathery wings, black wing claws, torn wing membrane), (black dragon horns, curved horns, swept-back horns, ridged horns, pointy ears)
+creative clothes: (black and gold armor, breastplate, pauldrons, gold trim, dragon-scale engraving, spiked pauldron, scratched steel, layered plates), (red tabard, gold dragon emblem, torn hem), (black armored skirt, tassets, gold rivets), (black greaves, clawed sabatons), (leather belts, buckles, red waist sash), (bare upper arms, toned arms, bandaged bicep), gold choker
+creative pose: (from front), standing, feet apart, (holding greatsword, sword over shoulder, huge blade, serrated edge, red glowing runes on blade, leather-wrapped grip, dragon-head pommel), hand on hip, (embers, sparks, heat haze, small flame from mouth)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, muscular female, toned abs, large breasts, adult woman, colored extremities
+
+# OC 02 | Dragonnewt: Jade Sage |  | female
+face: (dragon girl:1.1), (light smile, half-closed eyes), (aqua eyes, slit pupils, long eyelashes, red eyeliner), (white hair, very long hair, colored tips, gradient hair, straight hair, sidelocks, half updo, hair stick), (antlers), (temple), (floating earring), (hair ornament, beads, hairpin), forehead mark, (eyelashes)
+body: (green scales, forearms), (dragon tail), (dragon horns, pointy ears)
+clothes: (green hanfu, robe, wide sleeves, long sleeves, gold trim, cloud print, collar), (yellow sash, pendant, tassel), (shawl, ribbon, hagoromo), (bangle, gold ring, green nails), embroidery, shoes
+pose: (straight-on), standing, contrapposto, hand up, (holding orb, orb, glowing), (ribbon, water drop, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, mature female, colored extremities
+creative face: (dragon girl:1.1), (calm smile, half-closed eyes, serene, wise), (aqua eyes, slit pupils, long eyelashes, red eyeliner), (white hair, very long hair, jade green hair tips, gradient hair, straight hair, hime cut sidelocks, half updo, hair bun with hair stick), (ivory antlers, branching antlers, gold bands on antlers, small blossoms on antlers), (green scales on cheek, pearl scales at temples), (jade drop earrings), (gold hair ornament, jade beads, tasselled hairpin), (long whisker-like sidelocks), forehead mark, (eyelashes, eyebrows)
+creative body: (jade green scales, scaled forearms, scales on neck, pearlescent sheen), (long green dragon tail, slender serpentine tail, white tail tuft, white fur along tail ridge, tail coiled behind), (dragon horns, pointy ears)
+creative clothes: (white and jade green hanfu, layered robes, wide sleeves, long trailing sleeves, gold embroidery, cloud pattern, wave pattern on hem, crossed collar, pale green inner robe), (gold sash, jade pendant, knotted red cord, tassels, waist ornament), (floating sheer shawl, translucent ribbon, hagoromo), (jade bangle, gold rings, long pale green nails), embroidered cloth shoes
+creative pose: (from front), standing, graceful pose, one hand raised, (holding orb, glowing dragon pearl, swirling light inside pearl, soft aqua glow), (floating water ribbons, water droplets, mist, small floating cloud wisps), sleeves flowing
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, mature woman, colored extremities
+
+# OC 03 | Demoness |  | female
+face: (demon girl:1.1), (smirk, half-closed eyes, black lips, smug), (red eyes, slit pupils, glowing eyes, long eyelashes, black eyeshadow, eyeliner), (black hair, very long hair, wavy hair, colored tips, gradient hair, swept bangs, big hair), (gold chain), fangs, (gold earrings, earrings), (black tiara, gem), mole under eye, (eyelashes)
+body: (bat wings, black wings, demon wings, large wings, claws), (demon tail, black tail, tail ring), (glowing tattoo), (curled horns, black horns, sheep horns, horns, pointy ears, pale skin)
+clothes: (black dress, red dress, corset, side slit, cleavage, off shoulder, lace trim, embroidery, rose print, layered skirt), (detached sleeves, lace sleeves), (gold chain, body chain, black choker, pendant, belly chain), (elbow gloves, black gloves, lace gloves, red nails), (black thighhighs, thighhighs, garter straps), high heels, black footwear, gold ring
+pose: (straight-on), standing, hand on own hip, contrapposto, hand up, (in palm, fire), (embers, dark aura, smoke)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, wide hips, large breasts, mature female, colored extremities
+creative face: (demon girl:1.1), (smirk, half-closed eyes, black lipstick, seductive, haughty, raised chin), (red eyes, slit pupils, glowing eyes, long eyelashes, black eyeshadow, winged eyeliner), (black hair, very long hair, wavy hair, crimson hair tips, gradient hair, hair over one shoulder, side-swept bangs, voluminous hair), (gold horn chains, ruby horn charm), fangs, (gold earrings, dangling earrings, ruby drops), (black tiara, small red gems), mole under eye, (eyelashes, eyebrows)
+creative body: (black bat wings, demon wings, large wings, crimson wing membrane, wing claws, tattered wing edges), (black demon tail, spade tail, slender tail, tail curled upward, gold tail ring), (red demon mark on chest, glowing tattoo), (black curled horns, ram horns, ridged horns, pointy ears, long ears, pale skin)
+creative clothes: (black and crimson gothic dress, corset, high slit, cleavage, off-shoulder, lace trim, rose embroidery, crimson inner lining, layered skirt, velvet), (detached sleeves, sheer black lace sleeves), (gold chains, body chain, black choker, ruby pendant, gold waist chain), (black elbow gloves, lace gloves, red nails), (black thighhighs, lace-top thighhighs, garter straps), black high heels, gold rings
+creative pose: (from front), standing, hand on hip, hip cocked, other hand raised, (crimson flame in palm, hellfire, swirling flame, fire reflecting in eyes), (red embers, floating ash, dark aura, faint black smoke)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, wide hips, large breasts, mature woman, colored extremities
+
+# OC 04 | Saintess |  | female
+face: (light smile, closed mouth, half-closed eyes, tareme, light blush), (blue eyes, long eyelashes, sparkling eyes), (blonde hair, very long hair, straight hair, sidelocks, parted bangs, hip focus), (white veil, veil, gold trim, gold circlet, circlet, sun print), (pearl earrings), pink lips, (eyelashes)
+body: (halo, pale skin)
+clothes: (white dress, gold dress, long dress, high collar, wide sleeves, gold trim, embroidery, layered skirt, bodice), (white capelet, tassel), (blue sash, sash, brooch), (rosary, beads, cross), (white gloves, cuffs), (bracelet), stole
+pose: (straight-on), standing, (holding staff, staff, shirt, white ribbon, bell), hand on own chest, (light particles, glowing, white feathers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, closed mouth, half-closed eyes, kind eyes, serene, soft blush), (blue eyes, long eyelashes, sparkling eyes), (blonde hair, very long hair, straight hair, sidelocks, parted bangs, hair reaching hips, soft shine, small side braids tied back), (white veil, long veil, sheer veil edge, gold embroidery, gold circlet, small sapphire on circlet, sun motif), (pearl earrings), pink lips, (eyelashes, eyebrows)
+creative body: (halo, pale skin)
+creative clothes: (white and gold dress, long dress, high collar, wide sleeves, gold trim, gold sun embroidery, layered skirt, pleated underskirt, lace hem, fitted bodice), (white capelet, gold embroidery, gold tassels, scalloped edge), (blue sash, long sash tails, gold sun brooch, sapphire centre), (gold rosary, white beads, small gold cross), (white gloves, lace cuffs), (gold bracelets), white stole with blue cross pattern
+creative pose: (from front), standing, graceful, (holding staff, golden sun staff, radiant sun disc on top, white ribbon tied to staff, small bells), hand on own chest, (light particles, holy light, soft golden glow, light rays from above, floating white feathers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# OC 05 | Cardinal |  | male
+face: (serious, closed mouth, narrowed eyes, furrowed brow, tsurime), (grey eyes), (black hair, streaked hair, temple, short hair, hair slicked back, receding hairline), (beard, facial hair, mustache), (wrinkled skin), (thick eyebrows)
+clothes: (cassock, long sleeves, buttons, red trim, wool), (lace trim, cuffs), (cape, gold trim), (cross, cross necklace, cable), (red sash, sash, silk), (gold ring, ring), clerical collar, embroidery
+pose: (straight-on), standing, hand up, (holding book, book, cover, bookmark), rosary
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, broad shoulders, mature male, colored extremities
+creative face: (stern expression, closed mouth, narrowed eyes, furrowed brow, piercing gaze, dignified), (grey eyes, sharp eyes), (black hair, grey streaks, grey temples, short hair, slicked back hair, receding hairline), (short beard, facial hair, trimmed beard, grey in beard, mustache), (red skullcap, zucchetto), (wrinkles, crow's feet, strong jaw, hollow cheeks), (thick eyebrows)
+creative clothes: (scarlet cassock, long sleeves, buttons, long row of red buttons, red piping, floor-length, heavy wool), (white lace surplice, rochet, intricate lace hem, lace cuffs), (red mozzetta, short cape, buttoned front, gold trim), (gold pectoral cross, cross necklace, ruby inlay, gold cord), (red sash, fascia, watered silk, fringed ends), (gold ring, signet ring, large amethyst ring), white clerical collar, red stole with gold embroidery
+creative pose: (from front, straight on), standing, upright posture, one hand raised in blessing, (holding book, closed book, gold cross on cover, red leather binding, gold page edges, ribbon bookmark), rosary hanging from hand
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, broad shoulders, mature male, middle-aged, adult man, colored extremities
+
+# OC 06 | Inquisitor |  | female
+face: (expressionless, frown, glaring, serious, narrowed eyes), (grey eyes, tsurime, half-closed eyes, bags under eyes), (brown hair, long hair, single braid, over shoulder, parted bangs, braid), (nose), (black hat, hat ornament, buckle, band \(music\), black feathers), (stud earrings), (eyelashes)
+body: (pale skin)
+clothes: (long coat, black coat, high collar, buttons, double-breasted, capelet, leather, cuffs, coattails), (white ascot, black vest, chain), (red sash, cross necklace), (black gloves, leather gloves), (brown belt, pouch, crossed belts, bandolier, vial), (black pants, knee boots, black footwear, belt boots), holster
+pose: (straight-on), standing, legs apart, (holding sword, sword), (belt, lock, cover), (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, medium breasts, colored extremities
+creative face: (cold expression, frown, glaring, stern, narrowed eyes, tight lips), (grey eyes, sharp eyes, tired eyes, dark circles), (dark auburn hair, long hair, single braid, braid over shoulder, loose strands, parted bangs, black ribbon on braid), (scar across nose, small scar on lip), (black wide-brimmed hat, capotain, silver hat ornament, silver buckle, hat band, black feather), (silver stud earrings), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black leather long coat, high collar, silver buttons, double-breasted, shoulder cape, worn leather, silver embroidery on cuffs, coat tails), (white cravat, black vest, silver chain), (red sash, silver holy symbol, cross necklace, silver crucifix), (black gloves, leather gloves, silver knuckle plates), (brown belts, pouches, chains, crossed belts, bandolier of silver stakes, small glass vials of holy water), (black trousers, black knee boots, buckled boots, silver toe caps), flintlock pistol in holster
+creative pose: (from front), standing, feet apart, (holding sword, silver longsword, engraved blade, scripture etched on blade, cross-shaped guard, sword tip lowered), (holy book chained to belt, iron lock, worn leather cover), other hand adjusting hat brim, (coat blowing in wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, medium breasts, adult woman, colored extremities
+
+# OC 07 | Elven Healer |  | female
+face: (light smile, tareme, closed mouth, light blush), (yellow eyes, long eyelashes), (green hair, very long hair, side braid, over shoulder, wavy hair, parted bangs, braid, white ribbon), (elf, cuffs), (head wreath, white flower, leaf, baby's-breath, bud), (eyelashes)
+body: (long pointy ears, pale skin)
+clothes: (white robe, embroidery, leaf print, wide sleeves, hood down, robe, dress), (blue sash, sash, clasp), (satchel, shoulder strap, herb, bandages, vial), (bead bracelet, pendant, necklace), (white apron, pocket), sandals, brown footwear
+pose: (straight-on), standing, cupping hands, (light particles, leaf, closed mouth)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, kind eyes, soft expression, closed mouth, light blush), (amber eyes, long eyelashes, tareme), (mint green hair, very long hair, side braid, loose braid over shoulder, wavy hair, parted bangs, small flowers woven into braid, white ribbon), (elf, small pearl ear cuffs), (flower crown, white flowers, green leaves, baby's breath, tiny yellow buds), (eyelashes, eyebrows)
+creative body: (long pointy ears, pale skin)
+creative clothes: (white robe, green embroidery, leaf pattern, vine pattern on hem, wide sleeves, hood down, soft linen, layered robe, pale green inner dress), (light blue sash, knotted sash, small silver leaf clasp), (brown leather satchel, shoulder strap, herbs, bundled herbs, rolled bandages, glass vials, cork stoppers), (wooden bead bracelet, green crystal pendant, leather cord necklace), (white apron, small pockets), brown sandals
+creative pose: (from front), standing, leaning slightly forward, cupping hands, (glowing green healing light, light particles, floating leaves, small glowing motes, soft green glow on face), (tiny bird perched on shoulder)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# OC 08 | High Elf |  | male
+face: (closed mouth, half-closed eyes), (yellow eyes, long eyelashes, tsurime), (blonde hair, very long hair, straight hair, sidelocks, parted bangs, temple, cuffs), (elf), (circlet, gem), androgynous
+body: (long pointy ears, pale skin)
+clothes: (long coat, white coat, yellow coat, high collar, embroidery, star print, coattails, gold buttons, gold trim), (blue cape, cape, clasp), (blue sash, brooch), (white gloves), (white pants, white footwear), (ring, silver necklace), blue tunic
+pose: (straight-on), standing, outstretched hand, (holding staff, staff, crystal, chain), (runes, magic circle, light particles), (floating), floating cape
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, aloof, closed mouth, half-closed eyes, composed, cool gaze), (golden eyes, long eyelashes, sharp eyes), (platinum blonde hair, very long hair, straight hair, sidelocks, hair past waist, centre parting, thin braids at temples, silver hair cuffs), (elf, silver ear cuffs, sapphire ear drop), (silver circlet, blue gem, leaf-shaped filigree), fine features, androgynous, (eyebrows)
+creative body: (long pointy ears, pale skin)
+creative clothes: (white and gold long coat, high collar, silver embroidery, star pattern, long coat tails, fitted waist, gold buttons, gold piping), (royal blue cape, gold trim, cape over one shoulder, silver chain clasp, star embroidery on lining), (blue sash, silver brooch, crescent moon motif, sapphire), (white gloves, gold cuff embroidery), (white trousers, tall white boots, gold trim), (silver rings, thin silver necklace), blue inner tunic
+creative pose: (from front), standing, upright posture, one hand extended, (holding staff, silver staff, blue crystal, floating crystal, crescent-shaped staff head, small hanging chains), (glowing runes, magic circle, floating blue glyphs, light particles), (open spellbook floating), cape billowing
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, slender, adult man, colored extremities
+
+# OC 09 | Elf |  | female
+face: (smile, closed mouth), (green eyes, long eyelashes, sparkling eyes), (blonde hair, very long hair, crown braid, sidelocks, parted bangs), (elf, earrings), (leaf hair ornament, hairpin, forehead), freckles, (eyelashes)
+body: (long pointy ears)
+clothes: (white tunic, green tunic, gold trim, embroidery, leaf print, short sleeves, undershirt), (brown corset, belt, buckle, belt pouch, knife, sheathed), (hooded cape, green cape, hood down, brooch, hip focus), (arm guards, bracer, gloves), (white thighhighs), (knee boots, brown footwear, cuffs, laces), (green shorts), (necklace)
+pose: (straight-on), standing, contrapposto, (holding bow \(weapon\), bow \(weapon\), carving), (quiver, arrow \(projectile\)), holding arrow, wind, (leaf)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smile, bright eyes, confident, closed mouth), (green eyes, long eyelashes, sparkling eyes), (blonde hair, very long hair, crown braid, loose hair down back, sidelocks, parted bangs, sunlit shine), (elf, small emerald earrings), (silver leaf hair ornament, leaf-shaped hairpin, thin silver chain across forehead), light freckles, (eyelashes, eyebrows)
+creative body: (long pointy ears)
+creative clothes: (white and green tunic, gold trim, leaf embroidery, short sleeves, scalloped hem, sleeveless undershirt), (brown leather corset, belt, front lacing, brass buckles, small belt pouch, hunting knife on belt), (green hooded cape, hood down, leaf-shaped brooch, cape past hips, gold edging), (brown arm guards, leather bracer, three-finger archery glove), (white thighhighs), (brown knee boots, folded cuffs, laces), (green shorts), (silver leaf necklace)
+creative pose: (from front), standing, relaxed pose, (holding bow, longbow, carved white wood, gold inlay, vine carvings, green grip wrap), (quiver on back, white-feathered arrows, leather quiver strap across chest), other hand holding arrow, hair blowing in wind, (floating green leaves)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# OC 10 | Wood Elf |  | female
+face: (grin, teeth, crazy eyes, one eye closed), (green eyes, tsurime, slit pupils), (freckles, nose), (brown hair, long hair, messy hair, braid, beads), (feather hair ornament, feathers, hairpin), (elf, earrings), (facepaint), scar on chin, (eyelashes)
+body: (on stomach, long pointy ears, notched ear, markings)
+clothes: (crop top, fur trim, midriff, strap, leather, shoulder strap), (green cloak, cloak, capelet, fur collar, clasp), (leather skirt, brown skirt, asymmetrical skirt, feathers, pouch, knife), (bone necklace, pendant, bracelet, armband, beads), (fur boots, leg wrap), (bandaged hand)
+pose: (straight-on), standing, squatting, (holding polearm, polearm, spear, feathers, wrapping), (owl, looking at viewer), hand on own hip, (falling leaves)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, tan, colored extremities
+creative face: (playful grin, teeth, wild, energetic, one eye closed), (green eyes, sharp eyes, slit-like pupils), (freckles, freckles across nose and shoulders), (chestnut brown hair, long hair, messy hair, braids, small braids with wooden beads, wild hair, hair tied with leather cord), (leaves in hair, feather hair ornament, hawk feathers, small antler hairpin), (elf, bone earrings), (green face paint, stripes on cheeks, dots under eyes, green paint on arms), small scar on chin, (eyelashes, eyebrows)
+creative body: (green body paint on stomach, long pointy ears, notched ear, tribal markings)
+creative clothes: (brown leather crop top, fur trim, midriff, crossed straps, stitched leather, single shoulder strap), (tattered green cloak, mossy cloak, leaf-covered mantle, fur collar, bone toggle clasp), (brown leather skirt, asymmetrical skirt, fur lining, bone charms on belt, hanging feathers, small leather pouches, flint knife), (bone necklace, fang pendant, vine bracelets, braided leather armbands, wooden beads), (fur boots, leather leg wraps), (bandaged hands)
+creative pose: (from front), standing, crouched stance, (holding spear, wooden spear, feathers, flint spearhead, leather wrapping, dangling bone charms), (owl on shoulder, small brown owl, owl looking at viewer), other hand on hip, (falling leaves)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, toned, medium breasts, tan, adult woman, colored extremities
+
+# OC 11 | Dark Elf |  | female
+face: (smirk, half-closed eyes, teasing, raised eyebrow), (red eyes, glowing eyes, tsurime, white eyelashes), (white hair, very long hair, high ponytail, sidelocks, straight hair, hair ribbon, black ribbon, cuffs), (dark elf), (chain earrings, multiple piercings), (purple lips, purple eyeshadow), (eyelashes)
+body: (long pointy ears)
+clothes: (black bodysuit, sleeveless, high collar, skin tight, seams), (black armor, armor, breastplate, single pauldron, shoulder guard, spider web print), (purple sash, purple cape, hooded cape, hood down), (elbow gloves, black gloves, claws, vambraces), (grey armor, thigh strap), (thigh boots, black footwear, knee guards, high heels), (silver choker, pendant), (crossed belts, vial)
+pose: (straight-on), standing, fighting stance, contrapposto, dual wielding, holding dagger, reverse grip, (dagger, hilt), (aura, dark aura, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, dark-skinned female, colored extremities
+creative face: (smirk, half-closed eyes, dangerous, teasing, raised eyebrow), (red eyes, glowing eyes, sharp eyes, long white eyelashes), (white hair, very long hair, high ponytail, sidelocks, straight hair, long bangs swept to one side, black hair ribbon, silver ponytail cuff), (dark elf), (silver ear cuffs, chain earrings, multiple piercings), (purple lipstick, purple eyeshadow), (white tattoo on cheek, tribal markings under eye), (eyelashes, eyebrows)
+creative body: (long pointy ears)
+creative clothes: (black bodysuit, sleeveless, high neck, skin tight, cutout at chest, purple seams), (black and silver armor, breastplate, single pauldron, spiked shoulder guard, engraved silver filigree, spider web motif), (dark purple sash, tattered purple cape, hooded cape, hood down, torn edges), (black elbow gloves, silver finger claws, silver vambraces), (silver thigh armor, thigh straps, throwing knives on thigh), (black thigh boots, silver knee guards, high heels), (silver choker, amethyst pendant), (crossed belts, small poison vials)
+creative pose: (from front), standing, low stance, weight on one leg, dual wielding, holding dagger, reverse grip, (curved daggers, black blades, purple glowing edges, silver hilts), (purple aura, shadow wisps, dark mist curling around legs, faint purple sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, toned, large breasts, dark-skinned female, adult woman, colored extremities
+
+# OC 12 | Cat Demi-human |  | female
+face: (cat girl:1.1), (grin, fang, smirk), (green eyes, slit pupils, tsurime), (black hair, short hair, messy hair, bob cut, hair between eyes, ahoge, hairclip), (earrings), (scar on cheek, bandaid on nose), (eyelashes)
+body: (cat tail, black tail, long tail, bell), (swaying, cat ears, black ears, animal ear fluff, notched ear)
+clothes: (crop top, sleeveless, midriff, navel), (red scarf, long scarf, blowing), (cropped jacket, brown jacket, sleeves rolled up, popped collar, zipper), (black shorts, thigh strap, sheath, brown belt, pouch, key), (fingerless gloves, leather), (bandaged arm), (standing on one leg, asymmetrical legwear), ankle boots, brown footwear, (black choker, bell)
+pose: (straight-on), standing, hand on own hip, contrapposto, coin flip, (gold coin, glint)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (cat girl:1.1), (smug grin, fang, mischievous, cat-like mouth, one eyebrow raised), (green eyes, slit pupils, bright eyes, sharp eyes), (black hair, short hair, messy hair, bob cut, hair between eyes, ahoge, flipped hair ends, single red hair clip), (gold ear ring), (whisker marks, small scar on cheek, bandaid on nose), (eyelashes, eyebrows)
+creative body: (black cat tail, long tail, slender tail, tail curled in question mark shape, red ribbon tied near tail tip, small bell), (tail swaying, black cat ears, fluffy ear fur, notched ear)
+creative clothes: (black crop top, sleeveless, midriff, navel), (red scarf, long scarf, tattered scarf ends, scarf blowing), (brown leather cropped jacket, rolled sleeves, popped collar, patched elbows, brass zipper), (black shorts, thigh strap, dagger sheath, brown belt, lockpick set, coin pouch, small hanging keys), (fingerless gloves, black leather), (bandaged arm, bandaged thigh), (black thighhigh on one leg, asymmetrical legwear), brown ankle boots, (black choker, small bell)
+creative pose: (from front), standing, hand on hip, hip cocked, flipping coin, (gold coin, coin in mid-air, glint), weight on one leg
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, athletic, medium breasts, adult woman, colored extremities
+
+# OC 13 | Fox Demi-human |  | female
+face: (fox girl:1.1), (smirk, half-closed eyes, closed mouth), (yellow eyes, slit pupils, long eyelashes), (orange hair, very long hair, colored tips, gradient hair, straight hair, hime cut, blunt bangs, long sidelocks, cable), (hair ornament, tassel, kanzashi, bell, hair tie), (red eyeshadow, red eyeliner, red lips), (facial mark, whisker markings, forehead mark), mole under mouth, (eyelashes)
+body: (fox tail, orange tail, multiple tails), (fox ears, animal ear fluff, colored tips)
+clothes: (red kimono, white kimono, short kimono, off shoulder, wide sleeves, cleavage, bare shoulders, embroidery, white collar, long sleeves), (obi, red rope, back bow, obijime, fox mask, gourd), (white thighhighs, tabi, geta), (red nails, long fingernails), (magatama necklace)
+pose: (straight-on), standing, (holding fan, folding fan, hand fan), (fire), (maple leaf)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, wide hips, large breasts, mature female, colored extremities
+creative face: (fox girl:1.1), (sly smile, half-closed eyes, alluring, knowing look, closed mouth), (golden eyes, slit pupils, long eyelashes), (orange hair, very long hair, white hair tips, gradient hair, straight hair, hime cut, blunt bangs, long sidelocks tied with red cord), (red hair ornament, red tassel, gold kanzashi, small bells, paper charm hair tie), (red eyeshadow, red eyeliner, red lipstick), (red facial mark, whisker markings, forehead mark), mole under mouth, (eyelashes, eyebrows)
+creative body: (large fluffy fox tail, orange tail, white tail tip, multiple tails, nine tails, tails fanned out behind, soft fur), (orange fox ears, white inner ear fur, black ear tips, fluffy ears)
+creative clothes: (red and white kimono, short kimono, off-shoulder, wide sleeves, cleavage, bare shoulders, gold flower embroidery, autumn leaf pattern, white inner collar, black lining, long trailing sleeves), (gold obi, red rope, large bow at back, obijime, fox mask hanging at hip, small gourd), (red tassels on sleeves), (white thighhighs, tabi, red geta), (red nails, long fingernails), (magatama necklace)
+creative pose: (from front), standing, one hand raised near mouth, (holding folding fan, red fan, gold pattern, fan covering part of face), (blue foxfire, floating flames, will-o'-the-wisp, blue glow on fur), (falling red maple leaves)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, wide hips, large breasts, mature woman, colored extremities
+
+# OC 14 | Mermaid |  | female
+face: (mermaid, monster girl:1.1), (light smile, open mouth, smile, light blush), (blue eyes, sparkling eyes, long eyelashes), (aqua hair, very long hair, wavy hair, floating hair, gradient hair, colored tips, parted bangs, braid), (pearl hair ornament, starfish hair ornament, tiara, hairpin), (pearl earrings), (eyelashes)
+body: (fish tail, blue tail, purple tail, scales, gradient tail, streaked hair, pink hair), (fins), (arm fins), (rock, head fins)
+clothes: (shell bikini, white shirt, strap, gold trim), (pearl necklace, necklace, gold armlet, wave print, pearl bracelet, pendant), (blue shawl, sparkle), (belly chain, gem)
+pose: (straight-on), on rock, hand in own hair, (coral, sea anemone, bubble, tropical fish, seaweed, water drop)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (mermaid, monster girl:1.1), (gentle smile, open mouth, bright expression, soft blush), (blue eyes, sparkling eyes, long eyelashes), (aqua hair, very long hair, wavy hair, floating hair, gradient hair, pale blue hair tips, parted bangs, small braids with pearls), (pink fin tips), (pearl hair ornament, starfish hair ornament, small coral tiara, seashell hairpin), (pearl earrings), (small scales on cheeks), (eyelashes, eyebrows)
+creative body: (blue and purple fish tail, iridescent scales, sheer tail fin, long flowing tail fin, gradient tail, pink highlights, pearl chain wrapped around tail), (scales on hips, scales fading into skin, translucent hip fins), (webbed fingers, small arm fins), (tail draped over rock, water caustics on skin, head fins, fin ears, translucent blue fins, shimmering skin)
+creative clothes: (shell bikini, white seashell top, pearl straps, gold trim), (pearl necklace, layered necklaces, gold armlet, wave motif, pearl bracelets, gold shell pendant), (sheer blue shawl, translucent fabric, shawl floating around arms, tiny sparkles), (gold waist chain, small shell charms, aquamarine gem)
+creative pose: (from front), sitting on rock, hand in own hair, other hand on rock, (coral, pink coral, sea anemones, bubbles, small tropical fish, drifting seaweed, glittering water droplets)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# OC 15 | Lamia |  | female
+face: (lamia, monster girl:1.1), (smirk, fang, half-closed eyes, forked tongue), (yellow eyes, slit pupils, glowing eyes, long eyelashes, black eyeliner, yellow eyeshadow), (black hair, very long hair, blunt bangs, hime cut, straight hair, hair tubes, sidelocks, hair beads), (temple), (headpiece, uraeus, diadem), (gold earrings, hoop earrings, earrings), red lips, (eyelashes)
+body: (snake tail, scales, diamond print, very long tail, tail ring), (tan)
+clothes: (purple shirt, yellow shirt, cleavage, bandeau, necklace, usekh collar, beads), (armlet, bracelet, yellow wrist cuffs, gold ring, gold nails), (purple veil, shawl), (ancient egyptian clothes, gold belt, purple sash, gem, pendant), (body chain)
+pose: (straight-on), hand on own hip, scepter, (staff, red eyes), (sand, light particles)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, wide hips, large breasts, mature female, colored extremities
+creative face: (lamia, monster girl:1.1), (sly smile, fang, regal, half-closed eyes, forked tongue), (golden eyes, slit pupils, glowing eyes, long eyelashes, heavy black eyeliner, kohl, gold eyeshadow), (black hair, very long hair, blunt bangs, hime cut, straight hair, gold hair tubes, gold beads on sidelocks, blue hair beads), (purple scales on cheek, scales on neck, scales at temples), (gold cobra headpiece, uraeus, gold diadem, lapis lazuli inlay), (gold earrings, large hoop earrings, scarab earrings), dark red lipstick, (eyelashes, eyebrows)
+creative body: (long purple snake tail, gold underbelly, scales, glossy scales, diamond pattern on back, very long tail, thick coils, gold tail rings, tapering tail tip, scales fading into skin at waist), (upright on coiled tail, coiled tail, tail wrapped around stone pillar base, tan skin)
+creative clothes: (purple and gold top, cleavage, bandeau, gold collar necklace, usekh collar, turquoise and lapis beads), (gold armlets, bracelets, snake-shaped armlet, gold wrist cuffs, gold rings, long gold nails), (sheer purple veil, shawl, translucent fabric draped over arms, gold coin trim), (egyptian clothes, gold hip belt, purple loincloth sash, hanging jewels, ankh pendant), (gold body chain, navel jewel)
+creative pose: (from front), hand on hip, other hand raised holding gold sceptre, (gold serpent staff, ruby eyes), (drifting sand, gold dust particles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, wide hips, large breasts, mature woman, colored extremities

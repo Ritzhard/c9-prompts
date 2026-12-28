@@ -1,0 +1,889 @@
+UNICORN OVERLORD    /    72 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# UO 01 | Alain | Cornia | male, safe
+tag: (alain \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, serious, closed mouth), (red eyes, tsurime), (blue hair, short hair, swept bangs, messy hair, hair between eyes)
+clothes: (plate armor, grey armor, pauldrons, breastplate, gauntlets, greaves, gold trim), (hooded capelet, blue capelet, hood down, blue tabard, crest, leather belt, brown belt, belt), (wooden shield, paint)
+pose: (straight-on), standing, legs apart, holding sword, (sword), cape, wind
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (determined expression, serious, resolute, closed mouth, noble, steady gaze), (red eyes, sharp eyes), (blue hair, short hair, swept bangs, messy hair, hair between eyes), youthful, handsome
+creative body: (fair skin)
+creative clothes: (silver plate armor, pauldrons, breastplate, gauntlets, greaves, engraved steel, gold trim, polished metal, chainmail underlayer), (blue hooded capelet, hood down, long blue tabard, gold embroidery, unicorn crest, brown leather belts, sword belt), (round wooden shield, iron rim, blue paint, crest emblem)
+creative pose: (from front), standing, knightly stance, feet apart, holding longsword, (straight double-edged blade, gold crossguard, blue grip), shield on arm, cape fluttering
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 02 | Adel | Cornia | male
+tag: (adel \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, determined, closed mouth), (red hair, short hair, spiked hair)
+clothes: (armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight, leather belt)
+pose: (straight-on), horseback riding, horse, saddle, bridle, holding polearm, polearm, (lance)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (serious expression, bold, fierce, determined, closed mouth), (red hair, short hair, spiky hair, messy bangs), youthful
+creative body: (fair skin)
+creative clothes: (silver armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight, leather belts)
+creative pose: (from front, straight on), riding horse, upright in saddle, brown horse, saddle, bridle, blue caparison, holding lance, (long cavalry lance, pennant near tip), reins in other hand
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 03 | Auch | Cornia | male
+tag: (auch \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, smug), (blonde hair, short hair, bob cut, blunt bangs)
+clothes: (grey robe, pankou, long sleeves, high collar, wool), (pink sash, brown belt, belt pouch, book, brown footwear)
+pose: (straight-on), standing, hand up, holding staff, (staff, shirt), (sparks, embers)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, studious, slightly smug, closed mouth, clever eyes), (blonde hair, short hair, bob cut, straight bangs), youthful
+creative body: (fair skin)
+creative clothes: (grey long robe, frog buttons, long sleeves, wide cuffs, high collar, heavy wool), (pink sash, brown belt, belt pouch, small book at hip, white underskirt, brown shoes)
+creative pose: (from front), standing, scholarly pose, one hand raised, holding wooden staff, (cane staff, gnarled wood, curled top), (small sparks of magic, floating embers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 04 | Berenice | Cornia | female
+tag: (berenice \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, tsurime, closed mouth), (purple hair, short hair, bob cut, swept bangs), (eyelashes)
+clothes: (puffy sleeves, striped sleeves, purple sleeves), (breastplate, gorget, strap), (black skirt, belt, dagger, sheathed, knee boots, hose)
+pose: (straight-on), standing, legs apart, holding sword, sword, greatsword, (zweihander, two-handed sword, long sword), sword over shoulder
+scene: (white background, simple background), (solo, 1girl, cowboy shot), muscular, tall female, medium breasts, mature female, colored extremities
+creative face: (confident expression, bold smirk, sharp gaze, fearless, closed mouth), (dark purple hair, short hair, bob cut, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (puffy sleeves, purple striped sleeves, slashed sleeves, landsknecht, flamboyant mercenary clothes), (silver breastplate, gorget, polished steel, leather straps), (short black skirt, belt, dagger at hip, dark knee boots, striped hose)
+creative pose: (from front), standing, wide stance, holding greatsword, (zweihander, two-handed sword, long blade, wide crossguard, leather-wrapped ricasso), sword resting on shoulder
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), muscular, tall, medium breasts, mature woman, colored extremities
+
+# UO 05 | Chloe | Cornia | female, safe
+tag: (chloe \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (blue eyes, long eyelashes), (brown hair, long hair, straight hair, parted bangs), (eyelashes)
+clothes: (gambeson), (leather vest, brown vest, chainmail, strap, buckle), (bedroll, cooking pot), (lace-up boots, brown footwear, leather skirt, belt pouch)
+pose: (straight-on), standing, fighting stance, holding polearm, (polearm, sword, spikes)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, earnest, steady, closed mouth, dutiful), (blue eyes, long eyelashes), (light brown hair, long hair, straight hair, parted bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue padded sleeves, gambeson, quilted fabric), (brown leather vest, chainmail, leather straps, buckles), (backpack straps, travel pack, bedroll, cooking pot), (brown lace-up boots, leather skirt, belt pouches)
+creative pose: (from front), standing, guard stance, holding halberd, (polearm, axe blade with spike, long wooden shaft), polearm upright at side
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), young woman, colored extremities
+
+# UO 06 | Clive | Cornia | male
+tag: (clive \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, expressionless, closed mouth), (blonde hair, short hair, spiked hair, hair slicked back)
+clothes: (armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight, leather belt)
+pose: (straight-on), horseback riding, horse, saddle, bridle, holding polearm, polearm, (lance)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (serious expression, stoic, cool, closed mouth, steady gaze), (blonde hair, short hair, spiked hair, swept-back bangs), youthful
+creative body: (fair skin)
+creative clothes: (silver armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight, leather belts)
+creative pose: (from front, straight on), riding horse, upright in saddle, brown horse, saddle, bridle, blue caparison, holding lance, (long cavalry lance, steel tip), reins in other hand
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 07 | Colm | Cornia | male, safe
+tag: (colm \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, furrowed brow, closed mouth), (grey hair, short hair), (beard), (wrinkled skin, scar)
+clothes: (brown tunic, red tunic, leather armor, leather, chainmail, belt, bracer), (wooden shield, paint)
+pose: (straight-on), standing, fighting stance, holding shield, shield, holding sword, sword, (short sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), old man, muscular, colored extremities
+creative face: (stern expression, weathered, gruff, furrowed brow, closed mouth), (grey hair, short hair, cropped hair), (grey beard, short beard), (wrinkles, scar)
+creative clothes: (brown and red tunic, leather armor, studded leather, chainmail, worn belts, bracers), (round wooden shield, iron boss, chipped paint)
+creative pose: (from front, straight on), standing, veteran guard stance, shield raised, holding short sword, holding shield, (plain short blade, nicked edge)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), old man, muscular, colored extremities
+
+# UO 08 | Fran | Cornia | female
+tag: (fran \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, closed mouth), (orange hair, short hair, messy hair, swept bangs), (eyelashes)
+body: (talons)
+clothes: (armor, cuirass, shoulder guard, gloves, scarf, boots, knight)
+pose: (straight-on), griffin, saddle, beak, holding axe, axe, wind
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (determined expression, spirited, bold, bright eyes, closed mouth), (orange hair, short hair, messy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (large feathered wings spread, talons, fair skin)
+creative clothes: (blue and white outfit, light armor, leather cuirass, shoulder guard, riding gloves, scarf, tall boots, gryphon knight)
+creative pose: (from front), riding griffin, leaning forward in saddle, brown griffin, white eagle head, yellow beak, holding hand axe, (short axe raised), feathers in wind
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 09 | Gammel | Cornia | male
+tag: (gammel \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, grin), (brown hair, short hair, hair slicked back), (cheekbones, stubble)
+clothes: (hooded cloak, red cloak, hood down), (leather armor, brown armor, leather, belt, pouch, boots, fingerless gloves)
+pose: (straight-on), standing, contrapposto, holding dagger, dagger, (sword, sheathed)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), mature male, colored extremities
+creative face: (smirk, sly expression, shifty eyes, crooked grin, cunning), (dark brown hair, short hair, slicked back), (thin face, sharp cheekbones, stubble)
+creative clothes: (red hooded cloak, hood down, ragged hem), (brown leather armor, stitched leather, belts, pouches, lockpicks, boots, fingerless gloves)
+creative pose: (from front), standing, slouched thief stance, weight on one leg, holding dagger, (short dagger twirled in fingers, second blade at belt)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, middle-aged man, colored extremities
+
+# UO 10 | Hodrick | Cornia | male
+tag: (hodrick \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, frown, expressionless, closed mouth), (brown hair, short hair)
+clothes: (plate armor, pauldrons, gorget, gauntlets, greaves, armor), (blue tabard, gold trim), (shield, crest)
+pose: (straight-on), standing, holding polearm, polearm, holding shield, shield, (spear)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, broad shoulders, colored extremities
+creative face: (stern expression, frown, stoic, closed mouth, immovable, loyal), (brown hair, short hair, cropped hair), strong jaw
+creative clothes: (heavy silver plate armor, thick pauldrons, gorget, gauntlets, greaves, layered plates), (blue padded sleeves, blue tabard, gold trim), (large kite shield, lion crest, steel rim, heavy tower-like shield)
+creative pose: (from front, straight on), standing, immovable stance, shield planted forward, holding spear, holding shield, (long spear, broad steel head)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, huge, tall, masculine, broad shoulders, colored extremities
+
+# UO 11 | Ilenia | Cornia | female
+tag: (ilenia \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, serious, tsurime), (blue eyes, long eyelashes), (light blue hair, long hair, low ponytail, swept bangs), (crown, tiara), mature female, (eyelashes)
+clothes: (dress, long skirt, gold trim), (bodice, breastplate, pauldrons, gauntlets), (blue cape, capelet), (greaves, armored boots)
+pose: (straight-on), standing, contrapposto, hand on hilt, holding sword, (sword), planted
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (calm expression, stern, regal, closed mouth, cold gaze, dignified), (blue eyes, long eyelashes), (light blue hair, long hair, tied hair, low ponytail, swept bangs), (small dark crown, tiara), mature, (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark navy dress, long skirt, gold embroidery), (black armored bodice, engraved breastplate, large round pauldrons, gauntlets), (long blue cape, heavy mantle, gold clasp), (silver greaves, armored boots)
+creative pose: (from front), standing, queenly stance, both hands on pommel, holding large sword, (broad falchion, heavy single-edged blade, ornate guard), sword planted
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# UO 12 | Josef | Cornia | male, safe
+tag: (josef \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, fatherly), (grey hair, blonde hair, long hair, hair slicked back), (wrinkled skin, beard)
+clothes: (plate armor, pauldrons, breastplate, gauntlets, cape), (shield, knight)
+pose: (straight-on), horseback riding, horse, barding, holding polearm, polearm
+scene: (white background, simple background), (solo, 1boy, cowboy shot), old man, muscular, colored extremities
+creative face: (stern expression, dignified, wise, closed mouth, steady gaze, fatherly), (grey hair, blonde hair, ash blond hair, long hair, slicked back), (wrinkles, short beard)
+creative clothes: (full plate armor, ornate pauldrons, engraved breastplate, gauntlets, cape), (kite shield, crest emblem, knight)
+creative pose: (from front, straight on), riding horse, upright in saddle, armored horse, barding, plated chamfron, caparison, holding lance, (heavy lance held upright)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), old man, muscular, colored extremities
+
+# UO 13 | Kitra | Cornia | female, safe
+tag: (kitra \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, grin), (black hair, short hair, ponytail), (eyelashes)
+clothes: (grey armor, breastplate, gauntlets, shoulder guard), (blue skirt, miniskirt, belt, black thighhighs, armored boots)
+pose: (straight-on), sitting, knee up, on weapon, (spiked club, mace, studs, on ground)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident expression, tomboyish grin, bold, spirited), (black hair, short hair, small ponytail, messy bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (silver armor pieces, breastplate, armored arms, gauntlets, shoulder guards), (blue skirt, short skirt, belt, black thighhighs, armored boots)
+creative pose: (from front), sitting, perched casually, one knee up, arm resting on weapon, (giant spiked club, huge black mace, iron studs, weapon head resting on ground)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# UO 14 | Lex | Cornia | male, safe
+tag: (lex \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, closed mouth), (blue eyes), (red hair, short hair, spiked hair)
+clothes: (breastplate, pauldrons, bracer, chainmail), (red skirt, waist cape, leather belt, greaves, brown footwear), (shield)
+pose: (straight-on), standing, holding sword, sword, holding shield, shield, fighting stance
+scene: (white background, simple background), (solo, 1boy, cowboy shot), colored extremities
+creative face: (determined expression, hot-blooded, earnest, bold, closed mouth), (blue eyes, bright eyes), (red hair, short hair, spiked hair, messy bangs), youthful
+creative body: (fair skin)
+creative clothes: (silver breastplate, pauldrons, bracers, chainmail), (red-orange tasset, red skirt, waist cloth, leather belt, silver greaves, brown boots), (round shield, wooden face, iron rim)
+creative pose: (from front), standing, holding sword, holding shield, fighting stance, knees bent, shield forward, (short sword raised)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), athletic, young man, colored extremities
+
+# UO 15 | Mandrin | Cornia | male
+tag: (mandrin \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (brown hair, short ponytail)
+body: (tan)
+clothes: (leather armor, leather, shoulder guard, bracer), (belt, red sash, brown footwear, knife), (quiver, arrow \(projectile\))
+pose: (straight-on), standing, holding bow \(weapon\), (bow \(weapon\), drawing bow, arrow \(projectile\))
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (stern expression, focused, quiet, closed mouth, hunter's gaze), (reddish-brown hair, tied hair, short ponytail), (weathered face)
+creative body: (tan skin)
+creative clothes: (dark leather armor, stitched leather, metal shoulder guard, bracer), (belts, red sash, brown boots, hunting knife), (quiver, arrows with dark fletching)
+creative pose: (from front, straight on), standing, hunter stance, holding bow, (longbow, arrow nocked, bowstring half-drawn)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 16 | Melisandre | Cornia | female
+tag: (melisandre \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth), (brown hair, medium hair, wavy hair, hairband), (eyelashes)
+clothes: (red tunic, red dress, gold trim), (white sash, leather belt, white gloves, brown footwear)
+pose: (straight-on), standing, fighting stance, arm behind back, holding sword, (sword, hilt)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, proud, elegant, closed mouth, confident gaze, noble), (brown hair, medium hair, wavy hair, hairband), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red long-sleeved tunic, red dress, gold trim, fitted waist), (blue x emblem, white sash, leather belt, white gloves, brown boots)
+creative pose: (from front), standing, fencer stance, one hand behind back, holding rapier, (slender blade, swept hilt, point raised)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 17 | Millé | Cornia | female
+tag: (mille \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (grey eyes, long eyelashes), (brown hair, medium hair, wavy hair, swept bangs), (eyelashes)
+clothes: (ribbed bodysuit, blue bodysuit, high collar), (brown capelet, capelet, clasp), (arm wrap, bracer, belt)
+pose: (straight-on), standing, fighting stance, holding polearm, polearm, (lance)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, steady, composed, closed mouth, focused), (grey eyes, long eyelashes), (brown hair, medium hair, wavy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue ribbed bodysuit, fitted, high collar), (brown leather capelet, shoulder cape, leather clasp), (blue arm wraps, bracers, belts)
+creative pose: (from front), standing, guard stance, holding spear, (lance, long shaft, leaf-shaped spearhead), spear upright
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 18 | Miriam | Cornia | female
+tag: (miriam \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, closed mouth), (blonde hair, braid, side braid), (helmet, helm, plume), (eyelashes)
+clothes: (armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight)
+pose: (straight-on), horseback riding, horse, saddle, bridle, holding polearm, polearm, (lance, pennant)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (determined expression, earnest, bright eyes, closed mouth, brave), (blonde hair, braid, side braid), (knight helmet, visor up, steel helm, plume), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (silver armor, plate armor, pauldrons, gauntlets, greaves, chainmail), (blue tabard, gold trim, knight)
+creative pose: (from front), riding horse, upright in saddle, cream horse, saddle, bridle, blue caparison, holding lance, (cavalry lance, pennant)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 19 | Monica | Cornia | female
+tag: (monica \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, tsurime), (blonde hair, short hair, curly hair), (eyelashes)
+clothes: (black armor, plate armor, pauldrons, gauntlets, greaves, cape, knight)
+pose: (straight-on), horseback riding, horse, barding, bridle, holding polearm, polearm
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident expression, bold, proud, smirk, fierce gaze), (blonde hair, short hair, curly hair, wavy bob), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black armor, dark plate armor, engraved pauldrons, gauntlets, greaves, dark cape, knight)
+creative pose: (from front), riding horse, upright in saddle, grey horse, dark barding, bridle, holding lance, (heavy black lance levelled forward)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 20 | Mordon | Cornia | male, safe
+tag: (mordon \(unicorn overlord\), unicorn overlord:1.1),
+face: (annoyed, scowl, furrowed brow), (white hair, ponytail, balding), (beard, thick eyebrows), (wrinkled skin)
+clothes: (gambeson, padded jacket, stitching, leather belt, pouch), (brown pants, boots, gauntlets, apron)
+pose: (straight-on), standing, legs apart, holding hammer, hammer, (sledgehammer)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), old man, muscular, colored extremities
+creative face: (grumpy expression, scowl, gruff, furrowed brow, stubborn), (white hair, ponytail, balding), (big white beard, bushy beard, thick eyebrows), (wrinkles, stout build)
+creative clothes: (orange quilted gambeson, padded jacket, diamond stitching, leather belt, tool pouch), (brown pants, heavy boots, silver gauntlets, blacksmith apron)
+creative pose: (from front, straight on), standing, sturdy stance, holding giant hammer, (sledgehammer, heavy iron head, long wooden haft), hammer resting on shoulder
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), old man, stocky, muscular, colored extremities
+
+# UO 21 | Nina | Cornia | female
+tag: (nina \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, closed mouth), (brown hair, long hair, high ponytail, swept bangs), (eyelashes)
+clothes: (bodysuit, sleeveless), (orange sash, armor, shoulder guard, bracer, knee guards, boots)
+pose: (straight-on), standing, legs apart, holding hammer, (hammer, bands), over shoulder
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (determined expression, spirited, energetic, bold, closed mouth), (auburn hair, long hair, high ponytail, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark navy bodysuit, fitted, sleeveless), (orange accents, orange sash, light armor, shoulder guard, bracers, knee guards, boots)
+creative pose: (from front), standing, powerful stance, holding giant hammer, (huge stone hammer, rough-hewn head, iron bands, long haft), hammer over shoulder
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, young woman, toned, colored extremities
+
+# UO 22 | Renault | Cornia | male
+tag: (renault \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, expressionless, serious), (brown hair, long hair, medium hair, hair slicked back), mature male
+clothes: (armor, plate armor, pauldrons, gauntlets, greaves), (red tabard, gold trim, cape, knight)
+pose: (straight-on), horseback riding, horse, bridle, holding polearm, polearm
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (calm expression, stoic, grim, closed mouth, steady gaze), (brown hair, long hair, hair to shoulders, swept back), mature
+creative body: (fair skin)
+creative clothes: (silver armor, plate armor, pauldrons, gauntlets, greaves), (dark red tabard, gold trim, cape, knight)
+creative pose: (from front, straight on), riding horse, upright in saddle, black horse, dark red caparison, bridle, holding lance, (cavalry lance held upright)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 23 | Rolf | Cornia | male
+tag: (rolf \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, narrowed eyes), (grey hair, messy hair, curly hair, hair between eyes)
+body: (tan)
+clothes: (hooded capelet, green capelet, hood down), (chainmail, strap, belt, bracer, gloves), (blue pants, brown footwear), (quiver, arrow \(projectile\))
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), (bow \(weapon\))
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (focused expression, calm, quiet, narrowed eyes, hunter's gaze), (dark grey hair, messy hair, curly hair, hair between eyes)
+creative body: (tan skin)
+creative clothes: (green hooded capelet, hood down, worn cloth), (chainmail, brown leather straps, belts, bracer, archery glove), (blue pants, brown boots), (quiver, arrows)
+creative pose: (from front), standing, archer stance, holding bow, drawing arrow, bow raised, string at cheek, (longbow, steel arrowhead)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 24 | Scarlett | Cornia | female, safe
+tag: (scarlett \(unicorn overlord\), unicorn overlord:1.1),
+face: (light smile, tareme, closed mouth, light blush), (blue eyes, long eyelashes), (blonde hair, long hair, curly hair, drill hair, ringlets, swept bangs), (hair ribbon, red ribbon, back bow), (eyelashes)
+clothes: (white shirt, high collar, puffy sleeves, frilled cuffs), (red dress, white trim, gold buttons, red skirt, petticoat), (gauntlets, single pauldron, leather strap), (knee boots, black footwear, belt, pouch, pendant)
+pose: (straight-on), standing, hand on own chest, holding mace, (flanged mace), (light particles)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, kind eyes, warm, closed mouth, soft blush, earnest), (blue eyes, long eyelashes), (blonde hair, long hair, curly hair, drill hair, long ringlets, swept bangs), (red hair ribbon, bow at back of head), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white blouse, high collar, puffy sleeves, frilled cuffs), (red corset dress, white trim, gold buttons, red skirt, white petticoat, layered hem), (silver gauntlet, single pauldron, leather strap), (black knee boots, belt with pouch, holy symbol pendant)
+creative pose: (from front), standing, gentle but ready, one hand at chest, holding mace, (flanged mace, silver head, wooden grip), (soft healing light, light motes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), young woman, colored extremities
+
+# UO 25 | Selvie | Cornia | female
+tag: (selvie \(unicorn overlord\), unicorn overlord:1.1),
+face: (light smile, closed mouth), (headdress, mask, feathers, covered eyes, reeds), black hair, (eyelashes)
+body: (tan)
+clothes: (black robe, wide sleeves, embroidery), (long skirt, red skirt, side slit, belt, sash), (sandals, anklet, bracelet, bone necklace)
+pose: (straight-on), standing, staff, head tilt, (wooden staff, leaf, talisman, feathers), (falling leaves)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (mysterious, calm, faint smile, closed mouth, serene), (tribal headdress, straw mask, feathers, covered eyes, bead strands, woven reeds, bone charms), dark hair beneath, (eyelashes, eyebrows)
+creative body: (tan skin)
+creative clothes: (black robe, wide sleeves, loose drape, embroidered trim), (red long skirt, side slit, bead belt, woven sash, charms), (sandals, anklets, bracelets, bone necklace)
+creative pose: (from front), standing, leaning on staff, head tilted, (gnarled wooden staff, leaves, hanging talismans, feathers tied to top), (drifting spirit lights, falling leaves)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 26 | Sharon | Cornia | female
+tag: (sharon \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tareme), (yellow eyes, long eyelashes), (white hair, long hair, blunt bangs), (eyelashes)
+clothes: (blue dress, long sleeves, gold trim), (breastplate, pauldrons, shoulder guard, strap), (frilled skirt, white skirt, knee boots, black footwear, belt)
+pose: (straight-on), standing, holding weapon, weapon, mace, (pole, cage, handle), (glowing, light particles)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle, serene, closed mouth, kind eyes), (yellow eyes, long eyelashes), (white hair, long hair, straight bangs, blunt bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue dress, long sleeves, gold trim), (silver breastplate, pauldron, single shoulder guard, leather straps), (white frilled skirt, layered hem, black knee boots, belt, holy symbol)
+creative pose: (from front), standing, gentle pose, holding lantern mace, (cage lantern on a pole, iron cage with glowing light inside, long handle), (soft golden glow, light motes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 27 | Tatiana | Cornia | female
+tag: (tatiana \(unicorn overlord\), unicorn overlord:1.1),
+face: (sleepy, half-closed eyes, yawning), (green hair, hair up, double bun), (eyelashes)
+clothes: (red dress, long sleeves, high collar), (gauntlets, shoulder guard), (frilled skirt, white skirt, brown footwear, belt, pouch)
+pose: (straight-on), standing, leaning on weapon, holding staff, (staff, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, half-closed eyes, drowsy, yawning, mellow), (light green hair, hair up, twin buns, loose strands), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (maroon dress, long sleeves, high collar), (black armored sleeves, gauntlets, shoulder guards), (white frilled skirt, layered hem, brown boots, belt, small pouch)
+creative pose: (from front), standing, slouched sleepy pose, leaning on weapon, holding lantern staff, (iron lantern on staff, dim glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 28 | Virginia | Cornia | female
+tag: (virginia \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, tsurime), (red eyes, long eyelashes), (light blue hair, braided bun, hairband, crown, swept bangs), (eyelashes)
+clothes: (plate armor, grey armor, breastplate, gauntlets, greaves, pauldrons, gold trim), (blue cape, capelet, blue skirt, white thighhighs, armored boots), (shield, paint)
+pose: (straight-on), standing, holding sword, holding shield, shield, (sword, spine)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, stern, proud, closed mouth, sharp gaze, royal bearing), (red eyes, long eyelashes), (light blue hair, braided bun, hairband, braided crown, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (silver plate armor, breastplate, gauntlets, greaves, pauldrons, engraved steel, gold trim), (long blue cape, heavy mantle, blue skirt, white thighhighs, armored boots), (round shield, spiked boss, steel rim, blue paint)
+creative pose: (from front), standing, commanding stance, holding broadsword, holding shield, (cleaver-like blade, heavy single-edged sword, thick spine), shield raised
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 29 | Yahna | Cornia | female
+tag: (yahna \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, teasing, half-closed eyes), (green hair, long hair, braid, single braid), (witch hat, horned hat, bat ornament, wide brim), (eyelashes)
+clothes: (black bikini, cleavage, midriff, navel), (leggings, black pants, side cutout, belt), (cape, cloak, two-sided fabric), (high heels, black gloves, witch)
+pose: (straight-on), standing, contrapposto, holding staff, (staff, gem), (sparkle, bat \(animal\))
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (sly smile, teasing, confident, half-closed eyes, alluring, mischievous), (green hair, long hair, braid, long single braid), (large black witch hat, horned hat, bat ornament, wide brim, curled tip), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black outfit, black bikini top, cleavage, bare midriff, navel), (cutout leggings, tight black pants with side cutouts, belts), (dark cape, long cloak, purple lining), (high heels, long black gloves, witch)
+creative pose: (from front), standing, hip cocked, one hand on hat brim, holding staff, (bat-topped staff, bat-wing ornament, purple gem), (frost sparkles, small bats)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# UO 30 | Amalia | Drakenhold | female
+tag: (amalia \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, smile, half-closed eyes), (purple hair, short hair, hair over one eye, bob cut), (eyelashes)
+clothes: (plate armor, armor, pauldrons, gauntlets, greaves, tabard), (shield, bands)
+pose: (straight-on), standing, holding sword, greatsword, (sword), holding shield, shield, planted
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, muscular, colored extremities
+creative face: (calm expression, dreamy smile, sleepy eyes, serene, closed mouth), (dark purple hair, short hair, hair over one eye, bob cut), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (full plate armor, heavy silver armor, thick pauldrons, gauntlets, greaves, layered plates, dark tabard), (wooden tower shield, iron bands, huge shield)
+creative pose: (from front), standing, unshakable stance, holding greatsword, (black greatsword, massive dark blade, held one-handed), holding tower shield, shield planted
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, muscular, young woman, colored extremities
+
+# UO 31 | Aramis | Drakenhold | male
+tag: (aramis \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tareme, sad), (blue eyes, long eyelashes), (blonde hair, very long hair, straight hair, parted bangs)
+clothes: (red tabard, gold trim), (aqua tunic, white collar, white gloves, leather belt, belt, leather boots, brown footwear)
+pose: (straight-on), standing, contrapposto, holding sword, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, gentle eyes, composed, closed mouth, melancholy, elegant), (blue eyes, long eyelashes), (blonde hair, very long hair, straight hair, parted bangs), handsome
+creative body: (fair skin)
+creative clothes: (maroon tabard, gold trim, long hem), (teal long-sleeved tunic, white collar, white gloves, leather belt, sword belt, brown leather boots)
+creative pose: (from front), standing, graceful stance, holding longsword, sword lowered, (slender blade, simple crossguard, point toward ground)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 32 | Aubin | Drakenhold | male
+tag: (aubin \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, tsurime), (black hair, hair slicked back, topknot), (stubble, scar)
+body: (tan)
+clothes: (cowl, hood down), (shirt, strap, red sash, brown sash, belt pouch), (pants, shoes)
+pose: (straight-on), standing, holding axe, (axe, sword), weapon over shoulder
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, male focus, colored extremities
+creative face: (stern expression, grim, tough, closed mouth, hard gaze), (dark hair, slicked back, topknot), (stubble, scar)
+creative body: (tan skin)
+creative clothes: (brown hooded cowl, hood down), (chainmail shirt, leather straps, red-brown sash, belt pouch), (baggy olive pants, wrapped shins, leather shoes)
+creative pose: (from front, straight on), standing, mercenary stance, holding long axe, (long-hafted axe, bearded blade, worn wood), axe resting on shoulder
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, stocky, masculine, colored extremities
+
+# UO 33 | Berengaria | Drakenhold | female
+tag: (berengaria \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, tsurime, serious), (black hair, short hair, messy hair, hair over one eye), (eyelashes)
+body: (tan)
+clothes: (red bodysuit, leather), (breastplate, gauntlets, shoulder guard, knee guards, belt), (high heels, armored boots), (wooden shield, spikes)
+pose: (straight-on), standing, fighting stance, holding axe, battle axe, (axe), holding shield, shield, weapon over shoulder
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, toned, colored extremities
+creative face: (smirk, confident, bold, sharp gaze, fierce, cool), (black hair, short hair, messy hair, hair over one eye), (eyelashes, eyebrows)
+creative body: (tan skin)
+creative clothes: (dark red bodysuit, fitted, leather), (silver breastplate, silver gauntlets, shoulder guard, knee guards, belts), (high heels, armored boots), (round spiked wooden shield, iron spikes, iron rim)
+creative pose: (from front), standing, aggressive stance, weight forward, holding battle axe, (double-headed axe, heavy steel blades), holding shield, axe resting on shoulder
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, mature woman, toned, colored extremities
+
+# UO 34 | Bruno | Drakenhold | male
+tag: (bruno \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, scowl, teeth, crazy eyes), (purple bandana), (stubble, scar)
+body: (tan)
+clothes: (topless male, pectorals, scar), (pauldrons, gauntlets, chest strap), (baggy pants, purple pants, belt, sash, boots)
+pose: (straight-on), standing, holding axe, axe, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, male focus, colored extremities
+creative face: (fierce expression, scowl, bared teeth, tough, wild), (purple bandana, headwrap), (stubble, scars)
+creative body: (tan skin)
+creative clothes: (shirtless, bare chest, scars), (armored left arm, metal pauldron, gauntlet, leather straps across chest), (purple baggy pants, dark belt, sash, boots)
+creative pose: (from front, straight on), standing, brawler stance, holding cleaver axe, (broad chopping blade, short thick haft), weapon held low
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, huge, masculine, colored extremities
+
+# UO 35 | Bryce | Drakenhold | male
+tag: (bryce \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (brown hair, short hair), (stubble, beard)
+clothes: (plate armor, grey armor, breastplate, pauldrons, gorget), (brown collar, strap, clasp)
+pose: (straight-on), standing, arms at sides
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, mature male, colored extremities
+creative face: (stern expression, serious, steady, closed mouth, veteran's gaze), (dark brown hair, short hair, cropped hair), (stubble, beard), strong jaw
+creative clothes: (silver plate armor, engraved breastplate, pauldrons, gorget, polished steel), (brown leather collar, leather straps, cape clasp)
+creative pose: (from front, straight on), standing, upright, arms at sides, soldierly posture
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, middle-aged man, colored extremities
+
+# UO 36 | Gilbert | Drakenhold | male
+tag: (gilbert \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tareme), (blue eyes, long eyelashes), (blonde hair, medium hair, low ponytail, swept bangs)
+clothes: (red cloak, cloak), (brown tunic, collar, leather belt, gloves)
+pose: (straight-on), standing, hand on own chest, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, gentle, earnest, closed mouth, kind eyes, princely), (blue eyes, long eyelashes), (blonde hair, medium hair, low ponytail, swept bangs), handsome, youthful
+creative body: (fair skin)
+creative clothes: (red cloak, long cloak, gold clasp, heavy fabric), (brown high-collar tunic, cross-laced collar, leather belt, gloves)
+creative pose: (from front), standing, composed, one hand at chest, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 37 | Gloucester | Drakenhold | male
+tag: (gloucester \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, tsurime, closed mouth), (black hair, short hair, messy hair, swept bangs)
+body: (tan)
+clothes: (breastplate, gorget), (red sash, sash), (gauntlets, strap, tunic)
+pose: (straight-on), standing, holding weapon, weapon, (whip)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (serious expression, stern, intense gaze, closed mouth, proud), (black hair, short hair, messy hair, swept bangs), (strong jaw)
+creative body: (tan skin)
+creative clothes: (silver breastplate, engraved steel, gorget), (red sash, long sash tails), (armored arms, gauntlets, leather straps, dark tunic)
+creative pose: (from front, straight on), standing, tense stance, holding weapon, (red whip, coiled leather whip, braided cord, barbed tip)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 38 | Hilda | Drakenhold | female
+tag: (hilda \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, smile), (red hair, braided bun, side braids, swept bangs), (eyelashes)
+body: (scales)
+clothes: (red capelet, red cape), (mail, dress, belt), (greaves, gauntlets, armored boots)
+pose: (straight-on), standing, holding trident, (spear), hand on own hip, (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident expression, bold smile, proud, bright eyes, fearless), (red hair, braided bun, side braids, swept bangs), (eyelashes, eyebrows)
+creative body: (overlapping scales, fair skin)
+creative clothes: (red capelet, short red cape, gold clasp), (silver scale mail, scale armor dress, fitted waist, belt), (silver greaves, gauntlets, armored boots)
+creative pose: (from front), standing, proud stance, holding trident, (three-pronged spear, long shaft, barbed tines), hand on hip, (wyvern silhouette behind, wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 39 | Jeremy | Drakenhold | male
+tag: (jeremy \(unicorn overlord\), unicorn overlord:1.1),
+face: (grin, smug, teeth), (black hair, short hair, messy hair), (mustache, goatee, stubble), (scar, muscular)
+body: (tan)
+clothes: (leather vest, brown vest, leather, strap, buckle, scarf, bare arms, bracer, belt)
+pose: (straight-on), standing, contrapposto, over shoulder, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, mature male, colored extremities
+creative face: (grin, rugged, cocky, teeth, easygoing), (black hair, short hair, messy hair), (mustache, goatee, stubble), (scars, muscular arms)
+creative body: (tan skin)
+creative clothes: (brown leather vest, worn leather, straps, buckle, dark scarf, bare arms, leather bracers, belt)
+creative pose: (from front, straight on), standing, relaxed mercenary stance, greatsword over shoulder, (heavy broad blade, notched edge, leather-wrapped grip)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, middle-aged man, colored extremities
+
+# UO 40 | Leah | Drakenhold | female
+tag: (leah \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tsurime), (green eyes, long eyelashes), (dark blue hair, short hair, bob cut, swept bangs), (eyelashes)
+clothes: (blue dress, short dress, puffy short sleeves, bodice, gold trim), (blue cape, cape, clasp), (white gloves, thigh boots, brown footwear, belt)
+pose: (straight-on), standing, contrapposto, holding sword, (sword)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, cool, composed, closed mouth, sharp gaze, graceful), (green eyes, long eyelashes), (dark blue hair, short hair, bob cut, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (light blue dress, short dress, short puffy sleeves, fitted bodice, gold trim), (long light blue cape, flowing cape, clasp), (white gloves, brown thigh boots, sword belt)
+creative pose: (from front), standing, poised sword stance, holding sword, (slender sword, thin blade, ornate guard, point lowered)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 41 | Liza | Drakenhold | female
+tag: (liza \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, tsurime), (brown hair, braided bun, twin braids, swept bangs), (eyelashes)
+clothes: (blouse, puffy sleeves, cuffs), (black corset, bands, buckle, belt, pouch), (leg armor, boots)
+pose: (straight-on), standing, fighting stance, holding crossbow, (crossbow)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, focused, steady, closed mouth, sharp eyes), (brown hair, braided buns, twin braids, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (cream blouse, puffy sleeves, rolled cuffs), (black leather corset, metal bands, buckles, belt with bolt pouch), (leather leg armor, thigh guards, boots)
+creative pose: (from front), standing, braced stance, holding crossbow, (large crossbow, arbalest, heavy steel prod, winding crank, loaded bolt)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 42 | Magellan | Drakenhold | male
+tag: (magellan \(unicorn overlord\), unicorn overlord:1.1),
+face: (frown, serious, closed mouth, tsurime), (black hair, long hair, hair pulled back, low ponytail), (stubble, scar)
+body: (tan)
+clothes: (leather vest, brown vest, leather, buckle, scarf, bare arms, bracer), (greatsword, weapon on back, over shoulder)
+pose: (straight-on), standing, serious, crossed arms, legs apart
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (frown, stern, gruff, closed mouth, hard gaze), (black hair, long hair, tied back, low ponytail), (stubble, scars)
+creative body: (tan skin)
+creative clothes: (brown leather vest, worn leather, buckles, scarf, bare arms, leather bracers), (greatsword on back, hilt over shoulder, leather strap across chest)
+creative pose: (from front, straight on), standing, imposing, arms crossed, feet apart
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 43 | Primm | Drakenhold | female, safe
+tag: (primm \(unicorn overlord\), unicorn overlord:1.1),
+face: (smile, open mouth), (green eyes, long eyelashes), (red hair, pink hair, very long hair, wavy hair, fluffy hair), (bonnet, hood), freckles, (eyelashes)
+clothes: (white shirt, sleeveless, bare shoulders), (brown belt, cross-laced clothes), (orange dress, red dress, skirt, layered skirt), (gauntlets, boots)
+pose: (straight-on), standing, waving, holding unworn skirt, (sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, friendly, energetic, sweet), (green eyes, long eyelashes), (red hair, pink hair, strawberry red hair, very long hair, wavy hair, fluffy hair), (brown bonnet, hood, cloth cap), freckles, (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white high-neck top, sleeveless, bare shoulders), (brown corset belt, laced front), (orange-red dress, apron skirt, layered skirt, patchwork cloth), (silver armored gauntlets, oversized gauntlets, boots)
+creative pose: (from front), standing, friendly pose, waving, other hand holding skirt, (healing sparkles, soft light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), young woman, colored extremities
+
+# UO 44 | Travis | Drakenhold | male
+tag: (travis \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, smug, half-closed eyes, grin), (grey hair, short hair, undercut)
+clothes: (hooded cloak, cloak, hood down), (leather armor, leather, chain, belt, pouch), (brown pants, leg wrap, boots, fingerless gloves)
+pose: (straight-on), standing, holding dagger, dual wielding, reverse grip, (dagger)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), toned, colored extremities
+creative face: (smirk, sly, cocky, half-closed eyes, sharp grin), (silver hair, short hair, undercut, swept hair, long bangs to one side)
+creative body: (fair skin)
+creative clothes: (dark purple hooded cloak, tattered cloak, hood down, ragged hem), (dark leather armor, stitched leather, chain, belts, pouches), (brown pants, striped leg wraps, soft boots, fingerless gloves)
+creative pose: (from front), standing, thief stance, crouched slightly, holding daggers, dual wielding, reverse grip, (twin curved daggers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, lean, colored extremities
+
+# UO 45 | Celeste | Elheim | female
+tag: (celeste \(unicorn overlord\), unicorn overlord:1.1),
+face: (light smile, tareme, closed mouth), (blue eyes, long eyelashes), (blonde hair, short hair, messy hair, updo), (eyelashes)
+clothes: (green dress, long skirt, bodice), (pauldrons, gauntlets), (brown belt, strap, harness, boots)
+pose: (straight-on), standing, fighting stance, holding polearm, polearm, (spear), (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, kind eyes, warm, closed mouth, soft, earnest), (blue eyes, long eyelashes), (blonde hair, short hair, messy hair, updo, loose strands), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (green dress, long skirt, fitted bodice), (silver pauldrons, armored sleeves, gauntlets, engraved steel), (brown belts, straps, leather harness, boots)
+creative pose: (from front), standing, gentle guard stance, holding spear, (long spear, slender steel head, wooden shaft), (griffin feather charm, wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 46 | Eltolinde | Elheim | female
+tag: (eltolinde \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tareme), (green eyes, long eyelashes), (blonde hair, very long hair, braided sidelock, straight hair, parted bangs), (elf), (eyelashes)
+body: (pointy ears)
+clothes: (short dress, white dress, dress, gold trim, bare shoulders), (aqua cape, cape, clasp), (greaves, sandals, armlet)
+pose: (straight-on), standing, contrapposto, holding polearm, polearm, spear, (sword), (leaf)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, serene, graceful, closed mouth, gentle gaze, dignified), (green eyes, long eyelashes), (blonde hair, very long hair, braided sidelocks, straight hair, parted bangs), (elf), (eyelashes, eyebrows)
+creative body: (pointy ears, long ears, fair skin)
+creative clothes: (white short dress, sheer dress, light flowing fabric, gold trim, bare shoulders), (teal cape, long cape, leaf clasp), (black knee-high greaves, sandals, gold armlets)
+creative pose: (from front), standing, graceful stance, holding long spear, (slender elven spear, leaf-shaped blade, silver inlay), (drifting leaves, soft forest light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 47 | Galadmir | Elheim | female
+tag: (galadmir \(unicorn overlord\), unicorn overlord:1.1),
+face: (light smile, tareme, closed mouth), (blue eyes, long eyelashes), (blonde hair, long hair, wavy hair, parted bangs), (elf), (green hat, beads), (eyelashes)
+body: (pointy ears)
+clothes: (off-shoulder dress, green dress, lace trim, bare shoulders, bodice, skirt, embroidery, leaf print), (strap, bracer)
+pose: (straight-on), standing, contrapposto, holding bow \(weapon\), bow \(weapon\), (arrow \(projectile\)), (leaf)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, soft eyes, kind, closed mouth, serene, graceful), (blue eyes, long eyelashes), (ash blonde hair, long hair, wavy hair, parted bangs), (elf), (green cap, pearl beads), (eyelashes, eyebrows)
+creative body: (pointy ears, fair skin)
+creative clothes: (green off-shoulder dress, lace trim, bare shoulders, fitted bodice, flowing skirt, leaf embroidery), (brown quiver strap, leather bracer)
+creative pose: (from front), standing, graceful archer pose, holding bow, (elven longbow, carved wood, arrows, white fletching), (drifting leaves, soft light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 48 | Ithilion | Elheim | male
+tag: (ithilion \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, cold, closed mouth, tsurime), (white hair, long hair, straight hair), (elf, dark elf)
+body: (pointy ears, dark skin)
+clothes: (armor, breastplate, pauldrons), (fur cloak, fur trim, capelet, over shoulder), (gauntlets, strap)
+pose: (straight-on), standing, serious, holding sword, (sword, guard)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (stern expression, cold, proud, closed mouth, sharp gaze), (white hair, long hair, straight hair), (elf, dark elf)
+creative body: (pointy ears, dark skin)
+creative clothes: (silver armor, engraved breastplate, pauldrons), (large fur cloak, fur mantle, thick dark fur over shoulders), (gauntlets, leather straps)
+creative pose: (from front, straight on), standing, imposing, holding sword, (elven blade, slender curved sword, silver guard)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 49 | Lhinalagos | Elheim | male
+tag: (lhinalagos \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth), (blonde hair, long hair, straight hair), (elf)
+body: (pointy ears)
+clothes: (shawl, hood down), (aqua cape, green tunic, leather belt, bracer), (quiver, arrow \(projectile\))
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), bow \(weapon\), (drawing bow, arrow \(projectile\))
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, quiet, serene, closed mouth, steady gaze), (ash blonde hair, long hair, straight hair), (elf)
+creative body: (pointy ears, fair skin)
+creative clothes: (pale pink hooded shawl, hood down, soft cloth), (teal cape, dark green tunic, leather belt, bracers), (quiver, arrows)
+creative pose: (from front), standing, archer stance, holding large bow, (tall elven longbow, carved limbs, arrow nocked)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, masculine, colored extremities
+
+# UO 50 | Railanor | Elheim | female
+tag: (railanor \(unicorn overlord\), unicorn overlord:1.1),
+face: (expressionless, serious, closed mouth, tsurime), (white hair, long hair, blunt bangs, headband), (dark elf), (eyelashes)
+body: (pointy ears, dark skin)
+clothes: (fur collar, fur cape, capelet), (black corset, cross-laced clothes, bare shoulders, strap)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (cold expression, aloof, stern, closed mouth, sharp gaze, proud), (white hair, mint hair, long hair, straight bangs, headband), (dark elf), (eyelashes, eyebrows)
+creative body: (pointy ears, dark skin)
+creative clothes: (purple fur collar, dark fur cape, heavy mantle), (black corset, laced front, fitted, bare shoulders, leather straps)
+creative pose: (from front), standing, composed, arms folded, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# UO 51 | Ridiel | Elheim | female
+tag: (ridiel \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, sad, tareme), (black hair, long hair, straight hair, hair ornament), (elf), (eyelashes)
+body: (pointy ears, pale skin)
+clothes: (off-shoulder dress, bare shoulders, bodice), (detached sleeves, corset, cross-laced clothes, strap, leather belt)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, quiet, melancholy, closed mouth, soft eyes), (black hair, long hair, straight hair, hair ornament), (elf), (eyelashes, eyebrows)
+creative body: (pointy ears, pale skin)
+creative clothes: (dark off-shoulder dress, bare shoulders, fitted bodice), (maroon sleeves, detached sleeves, corset, laced front, brown straps, leather belt)
+creative pose: (from front), standing, reserved pose, hands together in front, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# UO 52 | Rosalinde | Elheim | female
+tag: (rosalinde \(unicorn overlord\), unicorn overlord:1.1),
+face: (smirk, tsurime), (yellow eyes, long eyelashes), (aqua hair, very long hair, braid, floating hair), (dark elf), (eyelashes)
+body: (pointy ears, dark skin)
+clothes: (purple capelet, capelet), (black cape, cape), (white leotard, highleg, gold trim, thighs), (thigh boots, black footwear, high heels, elbow gloves)
+pose: (straight-on), dynamic pose, flying, holding polearm, polearm, (spear, sword), (wind, light trail)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (confident expression, bold, proud, smirk, fierce gaze), (yellow eyes, long eyelashes), (mint hair, aqua hair, very long hair, braids, flowing hair), (dark elf), (eyelashes, eyebrows)
+creative body: (pointy ears, dark skin)
+creative clothes: (purple capelet, fur-trimmed shoulder cape), (long black cape, flowing cape), (white leotard, high-cut, fitted, gold trim, bare thighs), (black thigh boots, high heels, long gloves)
+creative pose: (from front), dynamic pose, lunging, cape flying, holding lance, (ornate silver spear, long leaf-shaped blade, engraved shaft), (wind, light trail)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# UO 53 | Bertrand | Bastorias | male, safe
+tag: (bertrand \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (red eyes), (black fur, snout)
+body: (claws)
+clothes: (bear), (armor, breastplate, pauldrons, strap)
+pose: (straight-on), standing, tall, arms at sides
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, fierce, grim, closed mouth), (red eyes, small eyes), (bear head, black fur, thick fur, x-shaped scar on face, snout)
+creative body: (clawed hands, rounded ears)
+creative clothes: (anthropomorphic bear, beastman, huge build), (silver armor, breastplate, pauldrons, leather straps)
+creative pose: (from front), standing, towering, arms at sides, claws visible
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, huge, werebear, broad shoulders, colored extremities
+
+# UO 54 | Dinah | Bastorias | female, safe
+tag: (dinah \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth, tsurime), (blue eyes, slit pupils), (white hair, messy hair), fangs
+body: (livestream, wolf ears, animal ear fluff)
+clothes: (furry female, white fur, claws, feet), (gold armor, white armor, breastplate, shoulder guard, bracer), (blue skirt, waist cape, belt)
+pose: (straight-on), dynamic pose, holding polearm, polearm, spear, (tassel)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, alert, fierce, closed mouth, sharp gaze), (blue eyes, slit pupils), (white hair, messy hair, wild hair), snout-less beast face, fangs
+creative body: (tail streaming, large fluffy tail, white wolf ears, fluffy ear fur)
+creative clothes: (furry female, white fur, clawed hands and feet, digitigrade legs), (gold and white armor, breastplate, shoulder guards, bracers), (blue skirt, waist cloth, belts)
+creative pose: (from front), dynamic pose, leaping forward, holding long spear, (long spear, steel head, tassel)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, beastwoman, colored extremities
+
+# UO 55 | Govil | Bastorias | male, safe
+tag: (govil \(unicorn overlord\), unicorn overlord:1.1),
+face: (fangs, teeth, serious, crazy eyes), (red eyes, glowing eyes), (grey fur, snout, scar)
+body: (claws, pointy ears)
+clothes: (wolf, werewolf, strap, bracer)
+pose: (straight-on), standing, spread arms
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, werewolf, colored extremities
+creative face: (snarling, fangs, bared teeth, fierce, wild), (red eyes, glowing eyes), (wolf head, dark grey fur, long snout, scars)
+creative body: (clawed hands, pointed ears)
+creative clothes: (anthropomorphic wolf, werewolf, beastman, thick fur, leather straps, armored bracers)
+creative pose: (from front), standing, hunched predatory stance, claws out, arms spread
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, werewolf, colored extremities
+
+# UO 56 | Morard | Bastorias | male, safe
+tag: (morard \(unicorn overlord\), unicorn overlord:1.1),
+face: (roaring, fangs, open mouth, serious), (yellow eyes), (mane, whiskers)
+body: (claws)
+clothes: (lion, fur trim, brown trim, harness, shoulder guard)
+pose: (straight-on), standing, fighting stance, holding axe, axe, (battle axe, sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, colored extremities
+creative face: (roaring, fangs, open mouth, fierce, proud), (yellow eyes), (lion head, large brown and orange mane, thick mane, whiskers)
+creative body: (clawed hands)
+creative clothes: (anthropomorphic lion, werelion, beastman, huge muscular build, tawny fur, leather harness, armored shoulder guard)
+creative pose: (from front), standing, towering battle stance, holding axe, (heavy battle axe, broad blade, long haft)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, huge, werelion, colored extremities
+
+# UO 57 | Ramona | Bastorias | female, safe
+tag: (ramona \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth), (yellow eyes), (grey feathers, white feathers, green feathers, beak)
+body: (talons)
+clothes: (owl), (purple robe, robe, embroidery, fur trim, blue sleeves, bead necklace)
+pose: (straight-on), standing, holding staff, staff, (wooden staff, shirt), (sparkle, feathers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm expression, wise, serene, large round eyes), (yellow eyes), (owl head, grey-green and white feathers, feather tufts, curved beak, facial disc)
+creative body: (talons)
+creative clothes: (anthropomorphic owl, feathered body, wing-like arms), (purple robe, patterned robe, embroidered trim, fur trim, blue sleeves, bead necklace)
+creative pose: (from front), standing, composed, holding staff, (wooden staff, feather charms, crystal at top), (frost sparkles, drifting feathers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, wereowl, colored extremities
+
+# UO 58 | Yunifi | Bastorias | female, safe
+tag: (yunifi \(unicorn overlord\), unicorn overlord:1.1),
+face: (smile, open mouth), (green eyes, long eyelashes), (orange hair, red hair, twin braids, long braid, swept bangs), (fur-trimmed headwear, white fur), (eyelashes)
+body: (fox tail, fox ears)
+clothes: (purple coat, fur trim, white trim, fur collar, embroidery, patterned, belt), (arm guards, gloves, quiver, arrow \(projectile\)), (fur boots)
+pose: (straight-on), dynamic pose, holding bow \(weapon\), bow \(weapon\), (bow, drawing bow, arrow \(projectile\)), (snowflakes, wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, bright eyes, energetic, open mouth, friendly, spirited), (green eyes, long eyelashes), (orange hair, red hair, twin braids, long braids, swept bangs), (purple fur-trimmed hat, white fur), (eyelashes, eyebrows)
+creative body: (fox tail, fluffy tail, fox ears, fair skin)
+creative clothes: (purple short coat, white fur trim, fur collar, embroidered patterns, belt), (armored arm guard, archery glove, quiver, arrows), (fur boots)
+creative pose: (from front), dynamic pose, mid-leap, turning to shoot, holding large bow, (tall bow, arrow nocked), (snowflakes, cold wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 59 | Fodoquia | Albion | male
+tag: (fodoquia \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (grey hair, long hair, straight hair), mature male
+body: (feathered wings, white wings, angel wings, large wings)
+clothes: (plate armor, breastplate, pauldrons, gauntlets, greaves), (red tabard, black bodysuit), (shield, cross print)
+pose: (straight-on), standing, arm up, holding shield, shield, (holding sword, sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (stern expression, solemn, dignified, closed mouth, steady gaze), (silver hair, ash hair, long hair, straight hair), mature
+creative body: (wings half-spread, white feathered wings, angel wings, large wings on back, fair skin)
+creative clothes: (full silver plate armor, engraved breastplate, pauldrons, gauntlets, greaves), (red tabard, black bodysuit), (wooden kite shield, iron rim, cross emblem)
+creative pose: (from front, straight on), standing, commanding stance, sword raised, holding shield, (longsword held high, light on blade)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 60 | Jerome | Albion | male
+tag: (jerome \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, frown, closed mouth, tsurime), (black hair, short hair, hair slicked back)
+clothes: (plate armor, grey armor, breastplate, pauldrons), (high collar, cross ornament, cape)
+pose: (straight-on), standing, arms at sides, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, mature male, colored extremities
+creative face: (stern expression, frown, severe, closed mouth, cold gaze), (black hair, short hair, slicked back), sharp features
+creative body: (fair skin)
+creative clothes: (silver plate armor, engraved breastplate, pauldrons), (high collar, white cross ornament, dark cape)
+creative pose: (from front, straight on), standing, rigid upright posture, arms at sides, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, middle-aged man, colored extremities
+
+# UO 61 | Nigel | Albion | male
+tag: (nigel \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (blue eyes), (blonde hair, medium hair, wavy hair, swept bangs)
+clothes: (armor, breastplate, pauldrons, gauntlets), (tabard), (red cape, cape)
+pose: (straight-on), standing, fighting stance, holding crossbow, (crossbow)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (serious expression, earnest, focused, closed mouth, steady gaze), (blue eyes), (blonde hair, medium hair, wavy hair, swept bangs), youthful
+creative body: (fair skin)
+creative clothes: (silver armor, breastplate, pauldrons, gauntlets), (dark red cloth, tabard), (crimson cape, long cape)
+creative pose: (from front), standing, ready stance, holding crossbow, (sturdy crossbow, loaded bolt, steel prod)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# UO 62 | Ochlys | Albion | female
+tag: (ochlys \(unicorn overlord\), unicorn overlord:1.1),
+face: (determined, serious, closed mouth), (blonde hair, braid, long braid, swept bangs), (eyelashes)
+body: (folded, feathered wings, white wings, angel wings, large wings, head wings, temple)
+clothes: (breastplate, shoulder guard), (red leggings, white leggings, arm guards, greaves, waist cape)
+pose: (straight-on), standing, fighting stance, holding sword, holding shield, (sword, shield, cross print)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (determined expression, earnest, serious, closed mouth, brave gaze), (blonde hair, braid, long braid, swept bangs), (eyelashes, eyebrows)
+creative body: (wings folded, white feathered wings, angel wings, large wings on back, white head wings, small feathered wings at temples, fair skin)
+creative clothes: (silver breastplate, shoulder guards), (red and white leggings, red arm guards, silver greaves, waist cloth)
+creative pose: (from front), standing, guard stance, holding sword, holding shield, (straight sword, round shield with cross emblem)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 63 | Raenys | Albion | female
+tag: (raenys \(unicorn overlord\), unicorn overlord:1.1),
+face: (closed mouth, tareme), (green eyes, long eyelashes), (blonde hair, curly hair, double bun), (headpiece), (eyelashes)
+body: (feathered wings, white wings, angel wings, large wings)
+clothes: (turtleneck bodysuit, black bodysuit, breastplate, pauldrons, strap), (brown belt, red skirt, side slit, long skirt)
+pose: (straight-on), standing, holding bow \(weapon\), (bow \(weapon\), arrow \(projectile\)), (white feathers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, gentle, composed, closed mouth, soft gaze), (green eyes, long eyelashes), (pale blonde hair, curly hair, hair buns, twin buns, loose curls), (white winged headpiece), (eyelashes, eyebrows)
+creative body: (white feathered wings, angel wings, large wings on back, fair skin)
+creative clothes: (black turtleneck bodysuit, silver breastplate, brown leather pauldrons, leather straps), (brown belt, red skirt, side slit, long skirt)
+creative pose: (from front), standing, archer pose, holding bow, (longbow, white-fletched arrows), (drifting white feathers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 64 | Umerus | Albion | female
+tag: (umerus \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (brown eyes, long eyelashes), (blonde hair, short hair, wavy hair, bob cut), (eyelashes)
+body: (feathered wings, white wings, angel wings, large wings, head wings)
+clothes: (breastplate), (red pants, white pants, red gloves, belt)
+pose: (straight-on), standing, arms at sides, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, earnest, composed, closed mouth, steady gaze), (brown eyes, long eyelashes), (cream hair, blonde hair, short hair, wavy hair, bob cut), (eyelashes, eyebrows)
+creative body: (white feathered wings, angel wings, large wings on back, small white head wings, fair skin)
+creative clothes: (silver breastplate, checkered breastplate, engraved plate), (red and white pants, maroon gloves, belt)
+creative pose: (from front), standing, upright, hands at sides, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# UO 65 | Alcina | Zenoira | female
+tag: (alcina \(unicorn overlord\), unicorn overlord:1.1),
+face: (smug, smirk, half-closed eyes), (brown hair, blonde hair, very long hair, straight hair), (eyelashes)
+body: (pale skin)
+clothes: (black dress, long dress, gold trim, side slit, bodice, long sleeves, jewelry)
+pose: (straight-on), standing, hand up, (glowing, sparks), (looking at viewer)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, tall female, colored extremities
+creative face: (haughty expression, cold smile, arrogant, half-closed eyes), (light brown hair, blonde hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black dress, long dress, gold trim, high slit, fitted bodice, long sleeves, gold jewelry)
+creative pose: (from front), standing, imperious pose, hand raised, fingers curled, (dark magic glow, purple sparks), (looking down on viewer)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, tall, colored extremities
+
+# UO 66 | Elgor | Zenoira | male, safe
+tag: (elgor \(unicorn overlord\), unicorn overlord:1.1),
+face: (sneer, tongue out, sharp teeth, evil smile), (red eyes), (white fur, snout, whiskers)
+body: (claws)
+clothes: (mouse \(animal\)), (armor, pauldrons)
+pose: (straight-on), standing, hunched over, arms at sides
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (sneer, tongue out, mocking, sharp teeth, cruel), (red eyes, beady eyes), (rat head, white fur, long snout, whiskers)
+creative body: (tail curling, clawed hands, round ears)
+creative clothes: (anthropomorphic rat, hunched posture), (heavy dark steel armor, bulky armor, thick pauldrons, riveted plates)
+creative pose: (from front), standing, hunched, arms at sides
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), bulky, wererat, colored extremities
+
+# UO 67 | Gailey | Zenoira | male
+tag: (gailey \(unicorn overlord\), unicorn overlord:1.1),
+face: (evil grin, evil smile, teeth, narrowed eyes, smug), (blonde hair, grey hair, hair slicked back)
+clothes: (plate armor, grey armor, breastplate, pauldrons), (mail, belt, gauntlets)
+pose: (straight-on), standing, holding polearm, polearm, (halberd, sword, hook, spikes)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, mature male, colored extremities
+creative face: (wicked grin, cruel, teeth, narrowed eyes, smug), (blonde hair, grey hair, slicked back), sharp features
+creative body: (fair skin)
+creative clothes: (silver plate armor, breastplate, pauldrons), (blue padded sleeves, scale mail, belts, gauntlets)
+creative pose: (from front, straight on), standing, cocky stance, holding halberd, (long halberd, axe blade with hook and spike), weapon resting on shoulder
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, middle-aged man, colored extremities
+
+# UO 68 | Cesar |  | male
+tag: (cesar \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, cold), (brown hair, messy hair)
+clothes: (coat, high collar), (red cape, belt, pouch, boots, gloves)
+pose: (straight-on), standing, fighting stance, holding sword, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, male focus, colored extremities
+creative face: (serious expression, grim, tight-lipped, cold), (reddish-brown hair, messy hair), (dark goggles over eyes, tinted lenses)
+creative clothes: (dark red leather outfit, stitched leather coat, high collar), (tattered red cape, ragged hem, belts, pouches, boots, gloves)
+creative pose: (from front, straight on), standing, low ready stance, holding curved sword, (saber, single-edged curved blade)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, masculine, colored extremities
+
+# UO 69 | Gerard |  | male
+tag: (gerard \(unicorn overlord\), unicorn overlord:1.1),
+face: (serious, closed mouth), (white hair, grey hair, short hair), (beard, mature male)
+clothes: (gold armor, ornate armor, armor, pauldrons, gauntlets), (cloth, blue cape, tabard), (shield)
+pose: (straight-on), horseback riding, horse, barding, single horn, holding polearm, polearm, (lance)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (stern expression, regal, dignified, closed mouth, steady gaze), (white hair, silver hair, short hair), (short beard, mature)
+creative clothes: (golden armor, ornate armor, engraved plates, pauldrons, gauntlets), (blue cloth, blue cape, royal tabard), (shield, crest emblem)
+creative pose: (from front, straight on), riding horse, upright in saddle, ornate armored horse, horse armor with horn, gold barding, blue caparison, holding lance, (long golden lance)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 70 | Laurent |  | male
+tag: (laurent \(unicorn overlord\), unicorn overlord:1.1),
+face: (helmet, covered face, crest, plume)
+clothes: (full armor, plate armor, pauldrons, gauntlets, cape), (breastplate)
+pose: (straight-on), horseback riding, horse, barding, holding polearm, polearm, (lance), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (full helmet, covered face, golden horned crest, narrow visor slit, plume)
+creative clothes: (dark steel full armor, plate armor, heavy pauldrons, gauntlets, dark cape), (pauldrons, breastplate)
+creative pose: (from front, straight on), riding horse, upright in saddle, black armored horse, dark barding, chamfron, holding lance, (heavy black lance), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, tall, masculine, colored extremities
+
+# UO 71 | Galerius |  | male
+tag: (galerius \(unicorn overlord\), unicorn overlord:1.1),
+face: (helmet, horned helmet, covered face, serious)
+body: (curved horns)
+clothes: (plate armor, pauldrons, armor, spiked gauntlets), (red tabard, red cape, torn cape)
+pose: (straight-on), standing, tall, holding axe, (axe), (spear, weapon on back), (dark aura, embers)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, tall, male focus, colored extremities
+creative face: (full helmet, horned helmet, covered face, narrow eye slits, menacing)
+creative body: (two curved horns)
+creative clothes: (dark steel full plate armor, massive pauldrons, layered plates, spiked gauntlets), (red chest cloth, red tabard, red cape, long tattered cape)
+creative pose: (from front, straight on), standing, towering, immovable, holding giant double-bladed axe, (huge twin-headed axe, long haft), (spear on back), (dark aura, embers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, huge, tall, masculine, colored extremities
+
+# UO 72 | Norbelle |  | female
+tag: (norbelle \(unicorn overlord\), unicorn overlord:1.1),
+face: (evil grin, smug, evil smile, half-closed eyes), (blue eyes, long eyelashes), (blonde hair, long hair, curly hair, drill hair, ringlets), (hair ribbon, red ribbon), (eyelashes)
+clothes: (puffy sleeves, red sleeves, checkered sleeves, ribbed shirt, red shirt), (bodice, cross-laced clothes), (pink skirt, layered skirt), (cross ornament, gauntlets)
+pose: (straight-on), standing, hand up, (sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (sinister grin, smug, cruel, half-closed eyes, mocking), (blue eyes, long eyelashes), (blonde hair, long hair, curly hair, drill hair, long ringlets), (red hair ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red puffy sleeves, checkered sleeves, red ribbed top), (dark corset bodice, laced front), (pink skirt, layered skirt), (gold cross ornaments, armored gauntlet)
+creative pose: (from front), standing, mocking pose, hand near face, fingers at lips, (dark purple sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities

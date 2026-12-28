@@ -1,0 +1,418 @@
+ZENLESS ZONE ZERO    /    35 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# ZZ 01 | Ellen Joe | Victoria Housekeeping | female, safe
+tag: (ellen joe, zenless zone zero:1.1),
+face: (bored, half-closed eyes, deadpan, closed mouth, sharp teeth), (black hair, colored tips, medium hair, swept bangs), (eyelashes)
+body: (shark tail, thick tail)
+clothes: (maid, white apron, white collar, frills, short sleeves), (black thighhighs, black footwear)
+pose: (straight-on), standing, slouching, holding weapon, weapon, (scissors, sword), (ice shard, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (bored expression, half-closed eyes, deadpan, closed mouth, sharp teeth), (black hair, red hair tips, medium hair, swept bangs), (eyelashes, eyebrows)
+creative body: (shark tail, thick tail, fair skin)
+creative clothes: (maid, black maid dress, white apron, white collar, frills, short sleeves), (black thighhighs, black shoes)
+creative pose: (from front), standing, slouched, holding weapon, (giant scissors, shark-tooth blade), (ice shards, cold mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# ZZ 02 | Nicole Demara | Cunning Hares | female
+tag: (nicole demara, zenless zone zero:1.1),
+face: (smug, smirk, one eye closed), (green eyes), (pink hair, very long hair, wavy hair, swept bangs), (eyelashes)
+clothes: (white jacket, cropped jacket, off shoulder, black shirt, cleavage), (black shorts, black thighhighs, black footwear)
+pose: (straight-on), standing, contrapposto, holding briefcase, (weapon), (money, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (smug smile, confident, sly, wink, playful), (green eyes), (pink hair, very long hair, wavy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white jacket, cropped jacket, off-shoulder, black top, cleavage), (black shorts, black thighhighs, black boots)
+creative pose: (from front), standing, hip cocked, holding briefcase, (black briefcase weapon), (money, sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, young woman, colored extremities
+
+# ZZ 03 | Anby Demara | Cunning Hares | female
+tag: (anby demara, zenless zone zero:1.1),
+face: (expressionless, deadpan, closed mouth, blank stare), (green eyes), (white hair, grey hair, short hair, bob cut, swept bangs), (headphones, headphones around neck), (eyelashes)
+clothes: (black jacket, open jacket, white shirt, short sleeves), (black skirt, pleated skirt, black footwear)
+pose: (straight-on), standing, fighting stance, holding sword, (sword), (sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, deadpan, calm, closed mouth, blank stare), (green eyes), (white hair, silver hair, short hair, bob cut, swept bangs), (headphones, headphones around neck), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black jacket, open jacket, white shirt, short sleeves), (black skirt, pleated skirt, black boots)
+creative pose: (from front), standing, ready stance, holding sword, (electric blade, glowing edge), (blue electric sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, young woman, colored extremities
+
+# ZZ 04 | Billy Kid | Cunning Hares | male
+tag: (billy kid, zenless zone zero:1.1),
+face: (robot, android, red visor, glowing eyes, expressionless), (red scarf)
+body: (joints)
+clothes: (black jacket, red jacket, belt), (black pants, boots)
+pose: (straight-on), standing, dual wielding, holding gun, gun, revolver, (smoke, muzzle flash)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, colored extremities
+creative face: (robot, android, red visor, glowing eyes, mechanical face), (red scarf)
+creative body: (mechanical joints)
+creative clothes: (black and red jacket, robot body, panel lines, belts), (black trousers, boots)
+creative pose: (from front, straight on), standing, cowboy pose, dual wielding, holding revolver, (twin revolvers), (gunsmoke, muzzle flash)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, colored extremities
+
+# ZZ 05 | Von Lycaon | Victoria Housekeeping | male
+tag: (von lycaon, zenless zone zero:1.1),
+face: (closed mouth, expressionless), (animal head, grey fur, white fur), (furry male)
+body: (mechanical legs, pointy ears)
+clothes: (butler, black suit, tailcoat, white shirt, black necktie, white gloves), (armored boots)
+pose: (straight-on), standing, hand on own chest, (ice shard, fog)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, broad shoulders, colored extremities
+creative face: (calm expression, stoic, composed, closed mouth, dignified), (wolf head, animal head, grey fur, white fur), (furry male)
+creative body: (mechanical legs, pointed ears)
+creative clothes: (butler, black suit, tailcoat, white shirt, black necktie, white gloves), (metal boots)
+creative pose: (from front, straight on), standing, upright, gentlemanly pose, hand at chest, (ice shards, frost mist)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, broad shoulders, colored extremities
+
+# ZZ 06 | Hoshimi Miyabi | Section 6 | female
+tag: (hoshimi miyabi, zenless zone zero:1.1),
+face: (closed mouth, half-closed eyes), (black hair, very long hair, straight hair, swept bangs), (eyelashes)
+body: (fox tail, fox ears, animal ears)
+clothes: (jacket, long sleeves, black skirt), (black thighhighs, black footwear)
+pose: (straight-on), standing, fighting stance, hand on hilt, holding sword, (katana, sword), (frost, ice crystal, snowflakes)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serene, cool, closed mouth, half-closed eyes), (black hair, very long hair, straight hair, swept bangs), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears, animal ears, fair skin)
+creative clothes: (white and blue outfit, haori-style jacket, long sleeves, black skirt), (black thighhighs, black boots)
+creative pose: (from front), standing, swordswoman stance, hand on hilt, holding katana, (long katana, sheathed blade), (frost, ice crystals, snowflakes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, young woman, colored extremities
+
+# ZZ 07 | Zhu Yuan | Criminal Investigation | female
+tag: (zhu yuan, zenless zone zero:1.1),
+face: (serious, closed mouth), (purple eyes), (black hair, long hair, ponytail), (eyelashes)
+clothes: (police uniform, black jacket, cleavage, badge), (black skirt, belt, holster), (gloves, black pantyhose, boots)
+pose: (straight-on), standing, fighting stance, holding gun, gun, shotgun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth), (purple eyes), (black hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (police uniform, black jacket, cleavage, badge), (black skirt, belts, holster), (gloves, black pantyhose, boots)
+creative pose: (from front), standing, ready stance, holding shotgun, (tactical shotgun)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# ZZ 08 | Soldier 11 | Obol Squad | female
+tag: (soldier 11 \(zenless zone zero\), zenless zone zero:1.1),
+face: (serious, closed mouth), (orange eyes), (red hair, orange hair, long hair, ponytail), (eyelashes)
+clothes: (military uniform, black jacket, belt, armor), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (flaming sword, fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, medium breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth), (orange eyes), (red hair, orange hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (military uniform, black jacket, belts, armor pieces), (gloves, boots)
+creative pose: (from front), standing, soldier stance, holding sword, (flaming sword, fire)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, medium breasts, adult woman, colored extremities
+
+# ZZ 09 | Jane Doe | Criminal Investigation | female, unsure
+tag: (jane doe \(zenless zone zero\), zenless zone zero:1.1),
+face: (smirk, half-closed eyes, teasing), (red eyes), (black hair, long hair), (eyelashes)
+body: (mouse tail, mouse ears)
+clothes: (cropped jacket, cleavage, short shorts), (gloves, thighhighs, boots)
+pose: (straight-on), standing, head tilt, holding knife, knife, (dagger)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (sly smile, half-closed eyes, teasing), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (mouse tail, mouse ears, round ears, fair skin)
+creative clothes: (black outfit, cropped jacket, cleavage, short shorts), (gloves, thighhighs, boots)
+creative pose: (from front), standing, playful pose, holding knife, (dagger)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# ZZ 10 | Grace Howard | Belobog | female, unsure
+tag: (grace howard, zenless zone zero:1.1),
+face: (smile, half-closed eyes), (yellow eyes), (white hair, long hair), (goggles on head), (eyelashes)
+clothes: (yellow jacket, crop top, cleavage), (gloves, boots, tool belt)
+pose: (straight-on), standing, holding gun, gun, (sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (dreamy smile, half-closed eyes, distracted), (yellow eyes), (white hair, long hair), (goggles on head), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (yellow work jacket, crop top, cleavage), (gloves, boots, tool belt)
+creative pose: (from front), standing, relaxed, holding nail gun, (sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# ZZ 11 | Nekomata | Cunning Hares | female, safe, unsure
+tag: (nekomiya mana, zenless zone zero:1.1),
+face: (smile, fang, smirk), (yellow eyes), (white hair, long hair), (eyelashes)
+body: (cat tail, two tails, cat ears, animal ear fluff)
+clothes: (jacket, shorts), (gloves, boots)
+pose: (straight-on), standing, squatting, holding sword, sword
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (playful smile, fang, mischievous), (yellow eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (cat tail, two tails, cat ears, white ear fur, fair skin)
+creative clothes: (black outfit, jacket, shorts), (gloves, boots)
+creative pose: (from front), standing, crouching, holding katana
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, adult woman, colored extremities
+
+# ZZ 12 | Alexandrina Sebastiane | Victoria Housekeeping | female, unsure
+tag: (alexandrina sebastiane, zenless zone zero:1.1),
+face: (light smile, half-closed eyes), (blue eyes), (white hair, black hair, long hair, twin drills), (eyelashes), (grey hair, very long hair, maid headdress)
+clothes: (maid, frills), (gloves, high heels), (black dress, white apron)
+pose: (straight-on), standing, contrapposto, holding polearm, polearm, (puppet strings)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, elegant, half-closed eyes), (blue eyes), (white hair, black hair, long hair, twin drills), (eyelashes, eyebrows), (grey hair, very long hair, maid headdress)
+creative body: (fair skin)
+creative clothes: (maid outfit, black and white maid dress, frills), (gloves, heels), (maid, black dress, white apron)
+creative pose: (from front), standing, elegant pose, holding polearm, (puppet strings)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# ZZ 13 | Caesar King | Sons of Calydon | female, unsure
+tag: (caesar king, zenless zone zero:1.1),
+face: (grin, serious), (yellow eyes), (blonde hair, long hair, ponytail), (eyelashes)
+clothes: (jacket, crop top, cleavage), (gloves, boots), (black jacket)
+pose: (straight-on), standing, legs apart, holding shield, shield, (machete), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin, bold, fierce), (yellow eyes), (blonde hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (biker jacket, crop top, cleavage), (gloves, boots), (black jacket)
+creative pose: (from front), standing, bold stance, holding shield, (machete), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# ZZ 14 | Burnice White | Sons of Calydon | female, unsure
+tag: (burnice white, zenless zone zero:1.1),
+face: (grin, open mouth), (orange eyes), (red hair, orange hair, twintails), (eyelashes)
+clothes: (crop top, cleavage, shorts), (gloves, boots)
+pose: (straight-on), standing, holding flamethrower, (fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (excited grin, open mouth, energetic), (orange eyes), (red hair, orange hair, twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (biker outfit, crop top, cleavage, shorts), (gloves, boots)
+creative pose: (from front), standing, excited pose, holding flamethrower, (flames)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# ZZ 15 | Lighter | Sons of Calydon | male, unsure
+tag: (lighter \(zenless zone zero\), zenless zone zero:1.1),
+face: (closed mouth), (blue eyes), (white hair, short hair), (scarf over mouth)
+clothes: (jacket, long scarf, belt), (gloves, boots)
+pose: (straight-on), standing, fighting stance, clenched hands, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), toned, colored extremities
+creative face: (calm expression, confident, closed mouth), (blue eyes), (white hair, short hair), (scarf over mouth), handsome
+creative body: (fair skin)
+creative clothes: (biker jacket, long scarf, belts), (gloves, boots)
+creative pose: (from front, straight on), standing, boxer stance, fists raised, (flames), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), athletic, adult man, colored extremities
+
+# ZZ 16 | Tsukishiro Yanagi | Section 6 | female, unsure
+tag: (tsukishiro yanagi, zenless zone zero:1.1),
+face: (closed mouth, serious), (purple eyes), (black hair, long hair), (glasses), (eyelashes)
+clothes: (long coat, cleavage), (gloves, high heels), (white shirt, black skirt)
+pose: (straight-on), standing, fighting stance, holding polearm, polearm, (naginata, lightning), (electricity)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (calm expression, serious, closed mouth), (purple eyes), (black hair, long hair), (glasses), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and black outfit, long coat, cleavage), (gloves, heels), (white shirt, black skirt)
+creative pose: (from front), standing, ready stance, holding polearm, (naginata, purple lightning), (electricity)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# ZZ 17 | Asaba Harumasa | Section 6 | male, unsure, unmixed
+tag: (asaba harumasa, zenless zone zero:1.1),
+face: (smile, half-closed eyes), (blue eyes), (black hair, medium hair)
+clothes: (school uniform, jacket, cape), (gloves, boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (lazy smile, half-closed eyes, relaxed), (blue eyes), (dark hair, medium hair), handsome
+creative body: (fair skin)
+creative clothes: (school-style uniform, jacket, cape), (gloves, boots)
+creative pose: (from front, straight on), standing, relaxed, holding bow, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# ZZ 18 | Evelyn Chevalier | Stars of Lyra | female, unsure
+tag: (evelyn chevalier, zenless zone zero:1.1),
+face: (closed mouth), (red eyes), (blonde hair, long hair), (eyelashes)
+clothes: (black suit, bodyguard, cleavage), (gloves, high heels)
+pose: (straight-on), standing, fighting stance, holding, garrote, (wire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, cool, closed mouth), (red eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black suit, bodyguard, cleavage), (gloves, heels)
+creative pose: (from front), standing, ready stance, holding garrote, (wire), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# ZZ 19 | Belle |  | female, safe, unsure
+tag: (belle \(zenless zone zero\), zenless zone zero:1.1),
+face: (smile), (blue eyes), (blue hair, short hair, bob cut), (eyelashes)
+clothes: (white jacket, jacket, black shirt, shorts, headphones), (sneakers)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, bright eyes), (blue eyes), (blue hair, short hair, bob cut), (eyelashes, eyebrows)
+creative clothes: (white jacket, oversized jacket, black top, shorts, headphones), (sneakers)
+creative pose: (from front), standing, cheerful pose, (bangboo companion), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# ZZ 20 | Wise |  | male, safe, unsure
+tag: (wise \(zenless zone zero\), zenless zone zero:1.1),
+face: (closed mouth), (grey eyes), (black hair, short hair)
+clothes: (jacket, hoodie, casual), (sneakers)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, gentle), (grey eyes), (black hair, short hair)
+creative clothes: (dark jacket, hoodie, casual clothes), (sneakers)
+creative pose: (from front), standing, relaxed, (bangboo companion), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# ZZ 21 | Corin Wickes |  | female, safe, unsure
+tag: (corin wickes:1.1),
+face: (nervous, tearing up), (purple eyes), (brown hair, twintails), (eyelashes), (short hair, maid headdress)
+clothes: (maid, apron), (shoes), (maid apron)
+pose: (straight-on), standing, holding chainsaw, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (nervous expression, teary eyes), (purple eyes), (brown hair, twintails), (eyelashes, eyebrows), (short hair, maid headdress)
+creative clothes: (maid outfit, black and white, apron), (shoes), (maid), (maid apron)
+creative pose: (from front), standing, timid pose, holding chainsaw, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# ZZ 22 | Anton Ivanov |  | male, unsure
+tag: (anton ivanov:1.1),
+face: (grin), (brown eyes), (brown hair, short hair)
+clothes: (jacket, goggles, belt), (boots)
+pose: (straight-on), standing, holding, drill, (sparks), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (energetic grin, loud), (brown eyes), (brown hair, short hair)
+creative clothes: (orange work outfit, jacket, goggles, belts), (boots)
+creative pose: (from front), standing, holding drill, (sparks), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# ZZ 23 | Ben Bigger |  | other, safe, unsure
+tag: (ben bigger:1.1),
+face: (closed mouth, brown fur)
+clothes: (orange vest, hard hat)
+pose: (straight-on), standing, holding, steel beam, looking at viewer
+scene: (white background, simple background), (solo, no humans, cowboy shot), colored extremities
+creative face: (friendly expression, bear face, brown fur)
+creative clothes: (orange work vest, hard hat, bear body)
+creative pose: (from front), standing, holding steel beam, looking at viewer
+creative scene: (white background, no background), (solo, no humans, cowboy shot), colored extremities
+
+# ZZ 24 | Lucy |  | female, safe, unsure
+tag: (luciana de montefio:1.1),
+face: (smug), (red eyes), (pink hair, long hair, twin drills), (eyelashes)
+clothes: (red shirt, black jacket), (miniskirt, accessories), (boots)
+pose: (straight-on), standing, holding baseball bat, (piglet), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smug smile, proud), (red eyes), (pink hair, long hair, twin drills), (eyelashes, eyebrows)
+creative clothes: (red and black outfit, short skirt, bat-like accessories), (boots)
+creative pose: (from front), standing, holding baseball bat, (guard boar piglets), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# ZZ 25 | Piper Wheel |  | female, safe, unsure
+tag: (piper wheel:1.1),
+face: (sleepy, half-closed eyes), (yellow eyes), (pink hair, long hair), (eyelashes)
+clothes: (hat, jacket), (boots)
+pose: (straight-on), standing, holding wrench, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, lazy), (yellow eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative clothes: (trucker outfit, cap, oversized jacket), (boots)
+creative pose: (from front), standing, holding huge wrench, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# ZZ 26 | Seth Lowell |  | male, safe, unsure
+tag: (seth lowell:1.1),
+face: (determined, serious), (blue eyes), (light blue hair, short hair)
+body: (wolf ears)
+clothes: (police uniform, armor), (boots)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (earnest expression, dutiful), (blue eyes), (light blue hair, short hair)
+creative body: (wolf ears)
+creative clothes: (police uniform, armor pieces), (boots)
+creative pose: (from front), standing, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# ZZ 27 | Qingyi |  | female, safe, unsure
+tag: (qingyi \(zenless zone zero\), zenless zone zero:1.1),
+face: (closed mouth, expressionless), (green eyes), (white hair, long hair), (android), (eyelashes)
+clothes: (police, armor)
+pose: (straight-on), standing, fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm expression, robotic), (green eyes), (white hair, long hair), (android), (eyelashes, eyebrows)
+creative clothes: (police officer outfit, green and white, armor pieces)
+creative pose: (from front), standing, fighting stance, (electric baton), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, adult woman, colored extremities
+
+# ZZ 28 | Astra Yao |  | female, unsure
+tag: (astra yao:1.1),
+face: (smile, one eye closed), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (white dress, gold dress, gloves)
+pose: (straight-on), standing, singing, holding microphone, microphone, (musical note), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (idol smile, wink), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold idol dress, gloves)
+creative pose: (from front), standing, singing pose, holding microphone, (music notes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# ZZ 29 | Trigger |  | female, unsure
+tag: (trigger \(zenless zone zero\), zenless zone zero:1.1),
+face: (expressionless, serious), (blindfold, covered eyes), (black hair, long hair), (eyelashes)
+clothes: (military uniform, long coat), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (cool expression, serious), (blindfold, covered eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black military outfit, long coat), (long sleeves)
+creative pose: (from front), standing, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# ZZ 30 | Pulchra Fellini |  | female, unsure
+tag: (pulchra:1.1),
+face: (smirk), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (jacket, short shorts), (boots)
+pose: (straight-on), standing, holding gun, gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (sly smile, playful), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (black and red outfit, jacket, short shorts), (boots)
+creative pose: (from front), standing, holding gun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# ZZ 31 | Vivian Banshee |  | female, unsure
+tag: (vivian banshee:1.1),
+face: (light smile, goth fashion), (red eyes), (white hair, long hair), (eyelashes)
+clothes: (black dress, frills, umbrella)
+pose: (straight-on), standing, holding umbrella, umbrella, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, gothic), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black gothic dress, frills, umbrella)
+creative pose: (from front), standing, holding umbrella, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# ZZ 32 | Hugo Vlad |  | male, unsure
+tag: (hugo vlad:1.1),
+face: (light smile, sinister), (red eyes), (black hair, short hair)
+clothes: (black suit, long coat, gloves), (long sleeves)
+pose: (straight-on), standing, holding scythe, scythe, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm smile, sinister), (red eyes), (black hair, short hair)
+creative clothes: (black suit, long coat, gloves), (long sleeves)
+creative pose: (from front), standing, holding scythe, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# ZZ 33 | Yixuan |  | female, unsure
+tag: (yixuan \(zenless zone zero\), zenless zone zero:1.1),
+face: (closed mouth), (blue eyes), (black hair, very long hair), (eyelashes)
+clothes: (chinese clothes)
+pose: (straight-on), standing, fighting stance, (ink), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, serene), (blue eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (chinese-style white and black outfit, ink motifs)
+creative pose: (from front), standing, martial arts pose, (ink splashes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# ZZ 34 | Pan Yinhu |  | other, safe, unsure
+tag: (pan yinhu:1.1),
+face: (smile)
+clothes: (chef, apron)
+pose: (straight-on), standing, holding, wok, looking at viewer
+scene: (white background, simple background), (solo, no humans, cowboy shot), colored extremities
+creative face: (cheerful expression, panda face)
+creative clothes: (chef outfit, apron, panda body)
+creative pose: (from front), standing, holding wok, looking at viewer
+creative scene: (white background, no background), (solo, no humans, cowboy shot), colored extremities
+
+# ZZ 35 | Soukaku |  | female, safe, unsure
+tag: (soukaku \(zenless zone zero\), zenless zone zero:1.1),
+face: (smile, hungry), (blue eyes), (white hair, long hair), (mask on head), (eyelashes)
+body: (single horn)
+clothes: (japanese clothes)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, hungry), (blue eyes), (white hair, long hair), (oni mask on head), (eyelashes, eyebrows)
+creative body: (single horn)
+creative clothes: (blue and white japanese-style outfit)
+creative pose: (from front), standing, holding glaive, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities

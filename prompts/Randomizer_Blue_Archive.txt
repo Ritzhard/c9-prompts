@@ -1,0 +1,1374 @@
+BLUE ARCHIVE    /    105 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# BA 01 | Shiroko | Abydos | female, safe
+tag: (shiroko \(blue archive\), blue archive:1.1),
+face: (expressionless, closed mouth, blank stare), (grey hair, medium hair, messy hair), (eyelashes)
+body: (wolf ears, animal ears, halo)
+clothes: (school uniform, blue scarf, long scarf, jacket, pleated skirt, gloves), (sneakers)
+pose: (straight-on), standing, fighting stance, holding gun, gun, rifle, (assault rifle), (sand, dust)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, calm, quiet, closed mouth, blank stare), (grey hair, silver hair, medium hair, messy hair), (eyelashes, eyebrows)
+creative body: (wolf ears, animal ears, halo)
+creative clothes: (school uniform, blue scarf, long scarf, jacket, pleated skirt, gloves), (sneakers)
+creative pose: (from front), standing, ready stance, holding rifle, (assault rifle), (drifting sand, dust)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: Riding | (jersey, shorts, helmet, gloves) | (straight-on), standing, holding, bicycle
+creative outfit: (cycling outfit, blue and white cycling jersey, cycling shorts, helmet, gloves) | (from front), standing, holding bicycle
+
+# BA 02 | Hoshino | Abydos | female, safe
+tag: (hoshino \(blue archive\), blue archive:1.1),
+face: (sleepy, half-closed eyes, smile), (heterochromia, yellow eyes, blue eyes), (pink hair, very long hair, ahoge, messy hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, white shirt, necktie, pleated skirt, belt), (sneakers)
+pose: (straight-on), standing, slouching, holding gun, gun, shotgun, holding shield, shield, (riot shield)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, half-closed eyes, lazy smile, relaxed), (heterochromia, yellow eye, blue eye), (pink hair, very long hair, ahoge, messy hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (school uniform, white shirt, necktie, pleated skirt, belts), (sneakers)
+creative pose: (from front), standing, slouched, holding shotgun, holding shield, (shotgun, folding riot shield)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+
+# BA 03 | Aru | Gehenna | female, safe
+tag: (aru \(blue archive\), blue archive:1.1),
+face: (smile, smug), (red hair, pink hair, long hair, wavy hair), (eyelashes)
+body: (horns, small horns, halo)
+clothes: (white shirt, red necktie, black skirt), (brown coat, coat on shoulders, fur collar), (black pantyhose, high heels, black footwear)
+pose: (straight-on), standing, hand on own hip, holding gun, gun, rifle, (sniper rifle), (smoke)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident smile, proud, smug, raised chin, bold), (red hair, pink hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (horns, small horns, halo)
+creative clothes: (white shirt, red necktie, black skirt), (brown coat, coat on shoulders, fur collar), (black pantyhose, black heels)
+creative pose: (from front), standing, boss pose, hand on hip, holding rifle, (sniper rifle), (gunsmoke)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+outfit: New Year | (red kimono, floral print, fur shawl, obi) | (straight-on), standing, hand on own hip, (decorations)
+creative outfit: (red kimono, flower pattern, fur shawl, obi) | (from front), standing, proud pose, (new year decorations)
+
+# BA 04 | Hina | Gehenna | female, safe
+tag: (hina \(blue archive\), blue archive:1.1),
+face: (half-closed eyes, serious, closed mouth), (purple eyes), (white hair, very long hair, messy hair), (eyelashes)
+body: (curled horns, demon horns, halo)
+clothes: (black coat, coat on shoulders, fur collar, gold trim, white shirt, skirt), (black footwear)
+pose: (straight-on), standing, holding gun, gun, machine gun, (smoke, shell casing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (tired expression, half-closed eyes, serious, closed mouth, stern), (purple eyes), (white hair, very long hair, messy hair), (eyelashes, eyebrows)
+creative body: (curled horns, demon horns, halo)
+creative clothes: (prefect uniform, black coat, coat on shoulders, fur collar, gold trim, white shirt, skirt), (black boots)
+creative pose: (from front), standing, still, holding machine gun, (large machine gun), (gunsmoke, shell casings)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, petite, colored extremities
+
+# BA 05 | Yuuka | Millennium | female, safe
+tag: (yuuka \(blue archive\), blue archive:1.1),
+face: (serious, annoyed, closed mouth, tsurime), (blue eyes), (purple hair, dark blue hair, long hair, twintails, swept bangs), (eyelashes)
+body: (halo)
+clothes: (school uniform, white shirt, black jacket, open jacket, necktie, pleated skirt), (black thighhighs, shoes)
+pose: (straight-on), standing, hand on own hip, holding, calculator, (submachine gun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (stern expression, annoyed, focused, closed mouth, sharp gaze), (blue eyes), (purple hair, dark blue hair, long hair, twintails, swept bangs), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, white shirt, black jacket, open jacket, necktie, pleated skirt), (black thighhighs, shoes)
+creative pose: (from front), standing, hand on hip, holding calculator, (submachine gun at side)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+
+# BA 06 | Mika | Trinity | female, safe
+tag: (mika \(blue archive\), blue archive:1.1),
+face: (smile, closed mouth), (pink hair, very long hair, wavy hair), (eyelashes)
+body: (white wings, angel wings, feathered wings, halo)
+clothes: (school uniform, white dress, white capelet, frills, gold trim), (white thighhighs, shoes)
+pose: (straight-on), standing, head tilt, arms behind back, (white feathers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, bright eyes, playful, closed mouth, sweet), (pink hair, very long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (white wings, angel wings, feathered wings, halo)
+creative clothes: (trinity school uniform, white dress, white capelet, frills, gold trim), (white thighhighs, shoes)
+creative pose: (from front), standing, playful pose, hands behind back, (white feathers, soft light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+
+# BA 07 | Arona | Schale | female, safe
+tag: (arona \(blue archive\), blue archive:1.1),
+face: (smile, open mouth), (blue eyes), (blue hair, light blue hair, short hair, swept bangs), (eyelashes)
+body: (halo)
+clothes: (white serafuku, sailor collar, blue ribbon, long sleeves, pleated skirt), (white socks, shoes)
+pose: (straight-on), standing, waving, (floating screen, blue sky, cloud)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, energetic, innocent), (blue eyes), (blue hair, light blue hair, short hair, swept bangs), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (white sailor uniform, sailor collar, blue ribbon, long sleeves, pleated skirt), (white socks, shoes)
+creative pose: (from front), standing, lively pose, waving, (floating screens, blue sky, white clouds)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, petite, colored extremities
+
+# BA 08 | Hifumi | Trinity | female, safe
+tag: (hifumi \(blue archive\), blue archive:1.1),
+face: (shy, smile, nervous, closed mouth, light blush), (blonde hair, long hair, low twintails), (eyelashes)
+body: (halo)
+clothes: (school uniform, white shirt, sweater vest, pleated skirt), (white socks, shoes), (bag)
+pose: (straight-on), standing, own hands together, bag, (stuffed toy, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy smile, gentle, nervous, closed mouth, soft blush), (blonde hair, long hair, low twintails), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, white shirt, sweater vest, pleated skirt), (white socks, shoes), (peroro bag, bird plush bag)
+creative pose: (from front), standing, timid pose, hugging bag, (peroro plush, sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+
+# BA 09 | Azusa | Trinity | female, safe
+tag: (azusa \(blue archive\), blue archive:1.1),
+face: (serious, closed mouth), (white hair, grey hair, very long hair, straight hair), (eyelashes)
+body: (white wings, feathered wings, halo)
+clothes: (school uniform, white shirt, jacket, pleated skirt, belt, pouch), (shoes)
+pose: (straight-on), standing, fighting stance, holding gun, gun, rifle, (assault rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, calm, focused, closed mouth, steady gaze), (white hair, silver hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (small white wings, feathered wings, halo)
+creative clothes: (trinity school uniform, white shirt, jacket, pleated skirt, belts, pouches), (shoes)
+creative pose: (from front), standing, ready stance, holding rifle, (assault rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, colored extremities
+
+# BA 10 | Neru | Millennium | female, safe
+tag: (neru \(blue archive\), blue archive:1.1),
+face: (angry, scowl, serious, fang), (red eyes), (orange hair, red hair, long hair, messy hair), (eyelashes)
+body: (halo)
+clothes: (sukajan, embroidery, jacket, open jacket, white shirt, skirt), (sneakers)
+pose: (straight-on), standing, fighting stance, dual wielding, holding gun, gun, submachine gun, (smoke, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (angry expression, scowl, fierce, fang, bold), (red eyes), (orange hair, red hair, long hair, messy hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (sukajan, embroidered jacket, open jacket, white shirt, skirt), (sneakers)
+creative pose: (from front), standing, aggressive stance, dual wielding, holding submachine gun, (twin submachine guns), (gunsmoke, sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), teenage, petite, colored extremities
+
+# BA 11 | Serika | Abydos | female, safe
+tag: (serika \(blue archive\), blue archive:1.1),
+face: (pout, annoyed, tsundere, frown, blush), (red eyes), (black hair, long hair, twintails), (eyelashes)
+body: (cat ears, animal ear fluff, halo, red halo)
+clothes: (school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, crossed arms, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (pout, annoyed, tsundere, frown, blush), (red eyes), (black hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (cat ears, black ear fur, halo, red halo)
+creative clothes: (abydos school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, arms crossed, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: New Year | (red kimono, white kimono, obi) | (straight-on), standing, holding broom, broom
+creative outfit: (red and white shrine maiden kimono, obi) | (from front), standing, holding broom
+
+# BA 12 | Nonomi | Abydos | female, safe
+tag: (nonomi \(blue archive\), blue archive:1.1),
+face: (light smile, smile, closed eyes, open mouth), (green eyes), (brown hair, long hair, wavy hair), (eyelashes)
+body: (halo, yellow halo)
+clothes: (school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, holding, minigun, (gatling gun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gentle smile, cheerful, closed eyes, open mouth), (green eyes), (light brown hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (halo, yellow halo)
+creative clothes: (abydos school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, cheerful pose, holding minigun, (gatling gun)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+
+# BA 13 | Ayane | Abydos | female, safe
+tag: (ayane \(blue archive\), blue archive:1.1),
+face: (light smile, closed mouth), (red eyes), (black hair, short hair, bob cut), (red-framed eyewear), (eyelashes)
+body: (pointy ears, halo, red halo)
+clothes: (school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, holding tablet pc, (computer)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (calm smile, polite, closed mouth, earnest), (red eyes), (black hair, short hair, bob cut), (red-framed glasses), (eyelashes, eyebrows)
+creative body: (pointy ears, halo, red halo)
+creative clothes: (abydos school uniform, white shirt, necktie, blazer), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, polite pose, holding tablet, (tablet computer)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 14 | Iori | Gehenna Prefect Team | female, safe
+tag: (iori \(blue archive\), blue archive:1.1),
+face: (smirk, fang), (red eyes), (grey hair, white hair, very long hair, twintails), (eyelashes)
+body: (demon tail, black horns, small horns, halo, red halo)
+clothes: (school uniform, white shirt, black coat, armband), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (sniper rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident expression, proud, smirk, fang), (red eyes), (silver hair, white hair, very long hair, twintails), (eyelashes, eyebrows)
+creative body: (demon tail, black horns, small horns, halo, red halo)
+creative clothes: (gehenna school uniform, white shirt, black coat, armband), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, confident pose, holding rifle, (sniper rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 15 | Mutsuki | Problem Solver 68 | female, safe
+tag: (mutsuki \(blue archive\), blue archive:1.1),
+face: (smirk, fang), (purple eyes), (white hair, side ponytail), (eyelashes)
+body: (small horns, halo, pink halo)
+clothes: (white shirt, black jacket, jacket), (black skirt), (black socks, shoes)
+pose: (straight-on), standing, head tilt, holding bag, (explosive, bomb)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (mischievous smile, fang, playful), (purple eyes), (white hair, side ponytail), (eyelashes, eyebrows)
+creative body: (small horns, halo, pink halo)
+creative clothes: (white shirt, black jacket, oversized jacket), (black skirt), (black socks, shoes)
+creative pose: (from front), standing, playful pose, holding bag, (explosives, bombs)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: New Year | (pink kimono, floral print, obi) | (straight-on), standing, head tilt
+creative outfit: (pink kimono, flower pattern, obi) | (from front), standing, playful pose
+
+# BA 16 | Kayoko | Problem Solver 68 | female, safe
+tag: (kayoko \(blue archive\), blue archive:1.1),
+face: (closed mouth, tsurime), (yellow eyes), (black hair, long hair, streaked hair), (eyelashes)
+body: (black horns, halo, purple halo)
+clothes: (white hoodie, hood down, black jacket), (black skirt), (black pantyhose, boots)
+pose: (straight-on), standing, holding gun, gun, handgun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, cool, cold eyes, closed mouth), (yellow eyes), (black hair, long hair, white streak), (eyelashes, eyebrows)
+creative body: (black horns, halo, purple halo)
+creative clothes: (white hoodie, hood down, black jacket), (black skirt), (black pantyhose, boots)
+creative pose: (from front), standing, cool pose, holding handgun
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: New Year | (kimono, floral print, obi) | (straight-on), standing, crossed arms
+creative outfit: (dark kimono, flower pattern, obi) | (from front), standing, cool pose
+
+# BA 17 | Noa | Seminar | female, safe
+tag: (noa \(blue archive\), blue archive:1.1),
+face: (light smile, closed eyes, closed mouth), (purple eyes), (white hair, very long hair, straight hair), (eyelashes)
+body: (halo, white halo)
+clothes: (school uniform, white shirt, black jacket, necktie), (black skirt), (socks, shoes)
+pose: (straight-on), standing, contrapposto, holding notebook, (handgun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, calm, closed eyes, closed mouth), (purple eyes), (white hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (halo, white halo)
+creative clothes: (millennium school uniform, white shirt, black jacket, necktie), (black skirt), (socks, shoes)
+creative pose: (from front), standing, calm pose, holding notebook, (handgun)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 18 | Momoi | Game Development Club | female, safe
+tag: (momoi \(blue archive\), blue archive:1.1),
+face: (smile, open mouth, one eye closed), (pink eyes), (pink hair, short hair), (cat ear headphones, red headphones), (eyelashes)
+body: (halo, pink halo)
+clothes: (white shirt, blue necktie, white jacket, jacket), (black skirt), (socks, sneakers)
+pose: (straight-on), standing, head tilt, holding game controller, (rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, energetic, wink), (pink eyes), (pink hair, short hair), (cat ear headphones, red headphones), (eyelashes, eyebrows)
+creative body: (halo, pink halo)
+creative clothes: (white shirt, blue necktie, oversized white jacket, cat-themed jacket), (black skirt), (socks, sneakers)
+creative pose: (from front), standing, playful pose, holding game controller, (rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 19 | Midori | Game Development Club | female, safe
+tag: (midori \(blue archive\), blue archive:1.1),
+face: (closed mouth, shy, light smile), (green eyes), (green hair, short hair), (cat ear headphones, headphones), (eyelashes)
+body: (halo, green halo)
+clothes: (white shirt, blue necktie, white jacket, jacket), (black skirt), (socks, sneakers)
+pose: (straight-on), standing, holding stylus, (rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (calm expression, shy, small smile, closed mouth), (green eyes), (green hair, short hair), (cat ear headphones, green headphones), (eyelashes, eyebrows)
+creative body: (halo, green halo)
+creative clothes: (white shirt, blue necktie, oversized white jacket, cat-themed jacket), (black skirt), (socks, sneakers)
+creative pose: (from front), standing, shy pose, holding stylus, (rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 20 | Alice | Game Development Club | female, safe
+tag: (aris \(blue archive\), blue archive:1.1),
+face: (smile, open mouth), (blue eyes), (black hair, very long hair, straight hair, absurdly long hair), (eyelashes)
+body: (halo, blue halo)
+clothes: (school uniform, white shirt, blue necktie, white jacket), (black skirt), (socks, shoes)
+pose: (straight-on), standing, holding, railgun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, innocent, bright eyes), (blue eyes), (black hair, very long hair, straight hair, absurdly long hair), (eyelashes, eyebrows)
+creative body: (halo, blue halo)
+creative clothes: (millennium school uniform, white shirt, blue necktie, white jacket), (black skirt), (socks, shoes)
+creative pose: (from front), standing, excited pose, holding railgun, (huge railgun, glowing blue)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 21 | Asuna | C&C | female, safe
+tag: (asuna \(blue archive\), blue archive:1.1),
+face: (smile, open mouth), (blue eyes), (blonde hair, very long hair, hair over one eye), (eyelashes)
+body: (halo, blue halo)
+clothes: (maid, maid headdress, frills, apron), (white gloves, black thighhighs, shoes)
+pose: (straight-on), standing, head tilt, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, open mouth, energetic, bright eyes), (blue eyes), (blonde hair, very long hair, hair over one eye), (eyelashes, eyebrows)
+creative body: (halo, blue halo)
+creative clothes: (maid outfit, maid headdress, black and white maid dress, frills, apron), (white gloves, black thighhighs, shoes)
+creative pose: (from front), standing, playful pose, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 22 | Karin | C&C | female, safe
+tag: (karin \(blue archive\), blue archive:1.1),
+face: (closed mouth, serious), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes)
+body: (halo, yellow halo, dark skin)
+clothes: (maid, maid headdress, apron), (white gloves, black thighhighs, shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (anti-materiel rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm expression, serious, cool, closed mouth), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (halo, yellow halo, dark skin)
+creative clothes: (maid outfit, maid headdress, black and white maid dress, apron), (white gloves, black thighhighs, shoes)
+creative pose: (from front), standing, still, holding rifle, (anti-materiel rifle, long barrel)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 23 | Koharu | Make-Up Work Club | female, safe
+tag: (koharu \(blue archive\), blue archive:1.1),
+face: (embarrassed, blush, open mouth), (pink eyes), (pink hair, twintails), (eyelashes)
+body: (halo, pink halo, pink wings, mini wings)
+clothes: (school uniform, white shirt, sailor collar, necktie), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, holding weapon, weapon, grenade launcher
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (flustered expression, blush, embarrassed, open mouth), (pink eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative body: (halo, pink halo, pink wings, small wings)
+creative clothes: (trinity school uniform, white shirt, sailor collar, necktie), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, flustered pose, holding grenade launcher
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 24 | Tsurugi | Justice Task Force | female, safe
+tag: (tsurugi \(blue archive\), blue archive:1.1),
+face: (crazy smile, wide-eyed, crazy eyes, teeth), (red eyes), (black hair, very long hair, messy hair), (eyelashes)
+body: (halo, red halo, black wings, feathered wings)
+clothes: (school uniform, armband), (skirt), (socks, boots)
+pose: (straight-on), standing, dual wielding, (shotgun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (crazy smile, wide eyes, manic, teeth), (red eyes), (black hair, very long hair, messy hair), (eyelashes, eyebrows)
+creative body: (halo, red halo, black wings, feathered wings)
+creative clothes: (trinity school uniform, black outfit, armband), (skirt), (socks, boots)
+creative pose: (from front), standing, aggressive pose, dual wielding, (shotguns)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+
+# BA 25 | Izuna | Ninjutsu Research Club | female, safe
+tag: (izuna \(blue archive\), blue archive:1.1),
+face: (smile, open mouth), (yellow eyes), (blonde hair, long hair, ponytail), (eyelashes)
+body: (fox tail, fox ears, animal ear fluff, halo, yellow halo)
+clothes: (ninja, red scarf, shirt), (socks, sandals)
+pose: (straight-on), standing, holding knife, knife, kunai
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth, energetic, bright eyes), (yellow eyes), (blonde hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears, blonde ear fur, halo, yellow halo)
+creative clothes: (ninja outfit, kunoichi, red scarf, short kimono top), (socks, sandals)
+creative pose: (from front), standing, ninja pose, holding kunai, (smoke puff)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 26 | Wakamo | Hyakkiyako | female, safe
+tag: (wakamo \(blue archive\), blue archive:1.1),
+face: (closed mouth), (yellow eyes), (black hair, long hair), (fox mask, white mask)
+body: (fox tail, black tail, fox ears, animal ear fluff, halo, red halo)
+clothes: (black kimono, red trim, wide sleeves, kimono), (sandals)
+pose: (straight-on), standing, contrapposto, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm expression, hidden face), (yellow eyes), (black hair, long hair), (fox mask, white fox mask, mask on face)
+creative body: (fox tail, black tail, fox ears, black ear fur, halo, red halo)
+creative clothes: (black kimono, red trim, wide sleeves, long kimono), (sandals)
+creative pose: (from front), standing, elegant pose, holding rifle, (bolt-action rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 27 | Nagisa | Tea Party | female, safe, unsure
+tag: (nagisa \(blue archive\), blue archive:1.1),
+face: (closed mouth), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (halo, yellow halo, white wings, feathered wings)
+clothes: (school uniform, white dress, capelet, gold trim), (white gloves, socks, shoes)
+pose: (straight-on), standing, contrapposto, holding cup, cup
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, elegant, closed mouth), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (halo, yellow halo, white wings, feathered wings)
+creative clothes: (trinity school uniform, white dress, capelet, gold trim), (white gloves, socks, shoes)
+creative pose: (from front), standing, elegant pose, holding teacup
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 28 | Seia | Tea Party | female, safe, unsure
+tag: (seia \(blue archive\), blue archive:1.1),
+face: (closed mouth, half-closed eyes), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (fox tail, fox ears, animal ear fluff, halo)
+clothes: (school uniform, white dress, long sleeves, capelet), (socks, shoes)
+pose: (straight-on), standing, contrapposto, own hands together
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (calm expression, quiet, half-closed eyes, closed mouth), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears, blonde ear fur, halo)
+creative clothes: (trinity school uniform, white dress, long sleeves, capelet), (socks, shoes)
+creative pose: (from front), standing, calm pose, hands together
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 29 | Hasumi | Justice Task Force | female, safe, unsure
+tag: (hasumi \(blue archive\), blue archive:1.1),
+face: (light smile, closed mouth), (red eyes), (black hair, very long hair), (eyelashes)
+body: (halo, red halo, black wings, feathered wings)
+clothes: (school uniform, armband), (pantyhose, shoes)
+pose: (straight-on), standing, contrapposto, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm smile, gentle, closed mouth), (red eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative body: (halo, red halo, black wings, feathered wings)
+creative clothes: (trinity school uniform, black outfit, armband), (pantyhose, shoes)
+creative pose: (from front), standing, calm pose, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, colored extremities
+
+# BA 30 | Hanako | Make-Up Work Club | female, safe, unsure
+tag: (hanako \(blue archive\), blue archive:1.1),
+face: (smirk, half-closed eyes), (green eyes), (pink hair, long hair, wavy hair), (eyelashes)
+body: (halo, pink halo)
+clothes: (school uniform, white shirt, sailor collar, necktie), (pleated skirt), (socks, shoes)
+pose: (straight-on), standing, head tilt, finger to mouth, holding gun, gun, handgun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sly smile, half-closed eyes), (green eyes), (pink hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (halo, pink halo)
+creative clothes: (trinity school uniform, white shirt, sailor collar, necktie), (pleated skirt), (socks, shoes)
+creative pose: (from front), standing, playful pose, finger to lips, holding handgun
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 31 | Kazusa | After-School Sweets Club | female, safe, unsure
+tag: (kazusa \(blue archive\), blue archive:1.1),
+face: (expressionless, closed mouth), (red eyes), (black hair, short hair, pink hair), (hood, cat ears), (eyelashes)
+body: (cat ears, animal ear fluff, halo)
+clothes: (black hoodie, hood, school uniform), (pleated skirt), (thighhighs, shoes)
+pose: (straight-on), standing, hands in pockets, holding gun, gun, submachine gun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cool expression, aloof, closed mouth), (red eyes), (black hair, short hair, pink inner hair), (hood with cat ears), (eyelashes, eyebrows)
+creative body: (cat ears, black ear fur, halo)
+creative clothes: (black hoodie, cat-ear hood, trinity school uniform), (pleated skirt), (thighhighs, shoes)
+creative pose: (from front), standing, cool pose, hands in pockets, holding submachine gun
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 32 | Haruna | Gourmet Research Society | female, safe, unsure
+tag: (haruna \(blue archive\), blue archive:1.1),
+face: (light smile, closed mouth), (red eyes), (grey hair, white hair, long hair), (eyelashes)
+body: (small horns, halo, red halo)
+clothes: (school uniform, white shirt, black jacket), (pleated skirt), (pantyhose, shoes)
+pose: (straight-on), standing, contrapposto, holding gun, gun, rifle, (fork, knife)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, elegant, closed mouth), (red eyes), (silver hair, white hair, long hair), (eyelashes, eyebrows)
+creative body: (small horns, halo, red halo)
+creative clothes: (gehenna school uniform, white shirt, black jacket), (pleated skirt), (pantyhose, shoes)
+creative pose: (from front), standing, elegant pose, holding rifle, (fork and knife)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 33 | Ako | Gehenna Prefect Team | female, safe, unsure
+tag: (ako \(blue archive\), blue archive:1.1),
+face: (serious, closed mouth), (blue eyes), (light blue hair, short hair), (eyelashes)
+body: (small horns, halo, blue halo)
+clothes: (school uniform, white shirt, black jacket, armband), (black skirt), (pantyhose, shoes)
+pose: (straight-on), standing, holding clipboard, (handgun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, earnest, closed mouth), (blue eyes), (light blue hair, short hair), (eyelashes, eyebrows)
+creative body: (small horns, halo, blue halo)
+creative clothes: (gehenna school uniform, white shirt, black jacket, armband), (black skirt), (pantyhose, shoes)
+creative pose: (from front), standing, secretary pose, holding clipboard, (handgun)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 34 | Fuuka | Gehenna School Lunch Club | female, safe, unsure
+tag: (fuuka \(blue archive\), blue archive:1.1),
+face: (light smile, half-closed eyes, tareme), (red eyes), (brown hair, long hair, braid), (eyelashes)
+body: (small horns, halo)
+clothes: (school uniform, white apron, chef), (skirt), (socks, shoes)
+pose: (straight-on), standing, holding ladle, (steam)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, tired, kind eyes), (red eyes), (brown hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (small horns, halo)
+creative clothes: (gehenna school uniform, white apron, chef outfit), (skirt), (socks, shoes)
+creative pose: (from front), standing, cooking pose, holding ladle, (large pot, steam)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 35 | Toki | C&C | female, safe, unsure
+tag: (toki \(blue archive\), blue archive:1.1),
+face: (expressionless, deadpan, closed mouth), (blue eyes), (blonde hair, long hair), (eyelashes)
+body: (halo, blue halo)
+clothes: (maid, maid headdress, apron), (white gloves, thighhighs, shoes)
+pose: (straight-on), standing, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, deadpan, calm, closed mouth), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (halo, blue halo)
+creative clothes: (maid outfit, maid headdress, black and white maid dress, apron), (white gloves, thighhighs, shoes), (maid)
+creative pose: (from front), standing, still, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 36 | Rio | Seminar | female, safe, unsure
+tag: (rio \(blue archive\), blue archive:1.1),
+face: (expressionless, serious, closed mouth), (red eyes), (black hair, very long hair), (eyelashes)
+body: (halo, red halo)
+clothes: (school uniform, white shirt, black jacket, coat on shoulders), (black skirt), (pantyhose, shoes)
+pose: (straight-on), standing, crossed arms
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cold expression, serious, closed mouth), (red eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative body: (halo, red halo)
+creative clothes: (millennium school uniform, white shirt, black jacket, coat on shoulders), (black skirt), (pantyhose, shoes)
+creative pose: (from front), standing, commanding pose, arms crossed
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 37 | Himari | Veritas | female, safe, unsure
+tag: (himari \(blue archive\), blue archive:1.1),
+face: (smile, smug, closed mouth), (purple eyes), (white hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, white dress, on lap), (wheelchair)
+pose: (straight-on), wheelchair, hand up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident smile, smug, closed mouth), (purple eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, white dress, blanket on lap), (wheelchair)
+creative pose: (from front), sitting in wheelchair, confident pose, hand raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 38 | Utaha | Engineering Club | female, safe, unsure
+tag: (utaha \(blue archive\), blue archive:1.1),
+face: (closed mouth, serious, half-closed eyes), (purple eyes), (black hair, long hair, ponytail), (eyelashes)
+body: (halo)
+clothes: (school uniform, white shirt, lab coat, tool belt), (skirt), (socks, shoes)
+pose: (straight-on), standing, holding wrench, (robot)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, focused, half-closed eyes), (purple eyes), (dark hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, white shirt, lab coat, tool belt), (skirt), (socks, shoes)
+creative pose: (from front), standing, inventor pose, holding wrench, (small robot)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 39 | Hibiki | Engineering Club | female, safe, unsure
+tag: (hibiki \(blue archive\), blue archive:1.1),
+face: (expressionless, half-closed eyes, closed mouth), (purple eyes), (black hair, short hair), (headphones), (eyelashes)
+body: (cat ears, halo)
+clothes: (school uniform, white shirt, jacket), (skirt), (socks, shoes)
+pose: (straight-on), standing, holding, mortar \(bowl\), (artillery)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (expressionless, sleepy eyes, quiet), (purple eyes), (dark hair, short hair), (headphones), (eyelashes, eyebrows)
+creative body: (cat ears, halo)
+creative clothes: (millennium school uniform, white shirt, oversized jacket), (skirt), (socks, shoes)
+creative pose: (from front), standing, quiet pose, holding mortar, (artillery)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 40 | Yuzu | Game Development Club | female, safe, unsure
+tag: (yuzu \(blue archive\), blue archive:1.1),
+face: (shy, nervous, blush, closed mouth), (green eyes), (red hair, long hair), (eyelashes)
+body: (halo)
+clothes: (jacket, white shirt, necktie), (skirt), (socks, shoes)
+pose: (straight-on), standing, holding game controller, (grenade launcher)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy expression, nervous, blush, closed mouth), (green eyes), (red hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (oversized jacket, white shirt, necktie), (skirt), (socks, shoes)
+creative pose: (from front), standing, shy pose, holding game controller, (grenade launcher)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 41 | Miyako | RABBIT Squad | female, safe, unsure
+tag: (miyako \(blue archive\), blue archive:1.1),
+face: (closed mouth, serious), (purple eyes), (white hair, grey hair, medium hair), (headgear), (eyelashes)
+body: (halo)
+clothes: (tactical clothes, black jacket, vest, belt), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, serious, closed mouth), (purple eyes), (white hair, silver hair, medium hair), (rabbit ears headgear), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (tactical outfit, black jacket, vest, belts), (gloves, boots)
+creative pose: (from front), standing, soldier stance, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 42 | Saori | Arius Squad | female, safe, unsure
+tag: (saori \(blue archive\), blue archive:1.1),
+face: (expressionless, serious, closed mouth), (blue eyes), (black hair, long hair), (mouth mask, black mask), (eyelashes)
+body: (halo)
+clothes: (long coat, hood down), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cold expression, serious, closed mouth), (blue eyes), (black hair, long hair), (black face mask, mouth mask), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black outfit, long coat, hood down), (gloves, boots)
+creative pose: (from front), standing, ready stance, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 43 | Misaki | Arius Squad | female, safe, unsure
+tag: (misaki \(blue archive\), blue archive:1.1),
+face: (expressionless, half-closed eyes, sad), (blue eyes), (white hair, short hair), (mouth mask, black mask), (eyelashes)
+body: (halo)
+clothes: (coat, hood), (gloves, boots)
+pose: (straight-on), standing, holding rocket launcher, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, tired eyes, gloomy), (blue eyes), (white hair, short hair), (black face mask, mouth mask), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black outfit, coat, hood), (gloves, boots)
+creative pose: (from front), standing, still, holding rocket launcher, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 44 | Atsuko | Arius Squad | female, safe, unsure
+tag: (atsuko \(blue archive\), blue archive:1.1),
+face: (closed mouth), (green eyes), (blonde hair, long hair), (head wreath), (eyelashes)
+body: (halo)
+clothes: (white dress, black cloak, hood), (gloves, boots)
+pose: (straight-on), standing, contrapposto, holding gun, gun, handgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (calm expression, gentle, closed mouth), (green eyes), (blonde hair, long hair), (flower crown), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (white dress, black cloak, hood), (gloves, boots)
+creative pose: (from front), standing, calm pose, holding handgun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 45 | Miyu | RABBIT Squad | female, safe, unsure
+tag: (miyu \(blue archive\), blue archive:1.1),
+face: (nervous, shy, tearing up), (green eyes), (black hair, long hair, hair over one eye), (headgear), (eyelashes)
+body: (halo)
+clothes: (tactical clothes, hooded jacket, vest), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, rifle, (sniper rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (nervous expression, shy, teary eyes), (green eyes), (black hair, long hair, hair over one eye), (rabbit ears headgear), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (tactical outfit, hooded jacket, vest), (gloves, boots)
+creative pose: (from front), standing, timid pose, holding rifle, (sniper rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 46 | Kanna | Valkyrie Police | female, safe, unsure
+tag: (kanna \(blue archive\), blue archive:1.1),
+face: (serious, closed mouth), (yellow eyes), (black hair, long hair), (eyelashes)
+body: (dog ears, halo)
+clothes: (police uniform, blue jacket, necktie), (skirt, pantyhose, boots)
+pose: (straight-on), standing, holding gun, gun, handgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (stern expression, serious, closed mouth), (yellow eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (dog ears, halo)
+creative clothes: (police uniform, blue jacket, necktie), (skirt, pantyhose, boots)
+creative pose: (from front), standing, officer pose, holding handgun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 47 | Chinatsu | Gehenna | female, safe, unsure
+tag: (chinatsu \(blue archive\):1.1),
+face: (light smile, glasses), (red eyes), (white hair, short hair), (eyelashes)
+body: (small horns, halo)
+clothes: (school uniform, armband, coat), (pantyhose, shoes), (long sleeves)
+pose: (straight-on), standing, holding, first aid kit, (handgun), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, glasses), (red eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (small horns, halo)
+creative clothes: (gehenna school uniform, armband, coat), (pantyhose, shoes), (long sleeves)
+creative pose: (from front), standing, holding first aid kit, (handgun), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 48 | Haruka | Gehenna | female, safe, unsure
+tag: (haruka \(blue archive\):1.1),
+face: (nervous, tearing up), (purple eyes), (purple hair, short hair, hair over one eye), (eyelashes)
+body: (halo)
+clothes: (black jacket, white shirt, skirt), (shoes)
+pose: (straight-on), standing, holding gun, gun, shotgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (nervous expression, teary eyes), (purple eyes), (dark purple hair, short hair, hair over one eye), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black jacket, white shirt, skirt), (shoes)
+creative pose: (from front), standing, timid pose, holding shotgun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: New Year | (purple kimono, floral print, obi, haori) | (straight-on), standing, own hands together, (decorations)
+creative outfit: (purple kimono, flower pattern, obi, haori) | (from front), standing, timid pose, (new year decorations)
+
+# BA 49 | Junko | Gehenna | female, safe, unsure
+tag: (junko \(blue archive\):1.1),
+face: (pout), (red eyes), (red hair, twintails), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket, miniskirt), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (food), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (hungry pout, energetic), (red eyes), (red hair, twintails), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (gehenna school uniform, jacket, short skirt), (shoes)
+creative pose: (from front), standing, holding rifle, (food), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 50 | Akari | Gehenna | female, safe, unsure
+tag: (akari \(blue archive\):1.1),
+face: (light smile, closed eyes), (orange eyes), (blonde hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, cardigan, skirt), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (fork, knife)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, closed eyes), (orange eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (gehenna school uniform, cardigan, skirt), (shoes)
+creative pose: (from front), standing, holding rifle, (fork and knife)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 51 | Izumi | Gehenna | female, safe, unsure
+tag: (izumi \(blue archive\):1.1),
+face: (grin, fang), (yellow eyes), (orange hair, short hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket, skirt), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (snack), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, fang), (yellow eyes), (orange hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (gehenna school uniform, jacket, skirt), (shoes)
+creative pose: (from front), standing, holding rifle, (snacks), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 52 | Juri | Gehenna | female, safe, unsure
+tag: (juri \(blue archive\):1.1),
+face: (smile, flustered), (green eyes), (brown hair, short hair), (eyelashes)
+body: (cow horns, halo)
+clothes: (chef, apron, school uniform), (shoes)
+pose: (straight-on), standing, holding ladle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, flustered), (green eyes), (brown hair, short hair), (eyelashes, eyebrows)
+creative body: (cow horns, halo)
+creative clothes: (chef outfit, apron, school uniform), (shoes)
+creative pose: (from front), standing, holding ladle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 53 | Iroha | Gehenna | female, safe, unsure
+tag: (iroha \(blue archive\):1.1),
+face: (sleepy, bored), (red eyes), (red hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, military jacket, hat), (boots)
+pose: (straight-on), standing, (tank), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (lazy expression, bored), (red eyes), (red hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (gehenna school uniform, military jacket, cap), (boots)
+creative pose: (from front), standing, lazy pose, (tank), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 54 | Makoto | Gehenna | female, safe, unsure
+tag: (makoto \(blue archive\):1.1),
+face: (grin), (red eyes), (white hair, long hair), (eyelashes)
+body: (black horns, halo)
+clothes: (military uniform, long coat, hat), (boots), (buttons, long sleeves)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smug grin, proud), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (black horns, halo)
+creative clothes: (gehenna military uniform, long coat, cap), (boots), (buttons, long sleeves)
+creative pose: (from front), standing, arms crossed, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 55 | Satsuki | Gehenna | female, safe, unsure
+tag: (satsuki \(blue archive\):1.1),
+face: (light smile), (purple eyes), (black hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, long coat), (pantyhose, shoes), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (calm smile, mature), (purple eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (gehenna school uniform, long coat), (pantyhose, shoes), (long sleeves)
+creative pose: (from front), standing, holding gun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 56 | Koyuki | Millennium | female, safe, unsure
+tag: (koyuki \(blue archive\):1.1),
+face: (grin, one eye closed), (pink eyes), (pink hair, twintails), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket, skirt), (shoes)
+pose: (straight-on), standing, head tilt, (dice), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (mischievous grin, wink), (pink eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, jacket, skirt), (shoes)
+creative pose: (from front), standing, playful pose, (dice), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 57 | Kotori | Millennium | female, safe, unsure
+tag: (kotori \(blue archive\):1.1),
+face: (smile, open mouth), (blue eyes), (light blue hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket), (shoes)
+pose: (straight-on), standing, holding pointer, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, oversized jacket), (shoes)
+creative pose: (from front), standing, explaining pose, holding pointer, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 58 | Chihiro | Millennium | female, safe, unsure
+tag: (kagami chihiro:1.1),
+face: (closed mouth, glasses), (blue eyes), (black hair, short hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, hoodie), (shoes)
+pose: (straight-on), standing, holding laptop, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, glasses), (blue eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, hoodie), (shoes)
+creative pose: (from front), standing, holding laptop, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 59 | Hare | Millennium | female, safe, unsure
+tag: (hare \(blue archive\):1.1),
+face: (sleepy, energy drink), (green eyes), (long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, hoodie), (shoes)
+pose: (straight-on), standing, holding, energy drink, (laptop), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, energy drink), (green eyes), (light hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, hoodie), (shoes)
+creative pose: (from front), standing, holding energy drink, (laptop), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 60 | Maki | Millennium | female, safe, unsure
+tag: (maki \(blue archive\):1.1),
+face: (grin), (orange eyes), (red hair, short hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket), (shoes)
+pose: (straight-on), standing, holding, spray can, (graffiti), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, artist), (orange eyes), (red hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, paint-stained jacket), (shoes)
+creative pose: (from front), standing, holding spray can, (graffiti), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 61 | Eimi | Millennium | female, safe, unsure
+tag: (eimi \(blue archive\):1.1),
+face: (expressionless), (yellow eyes), (white hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, open jacket), (boots)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (expressionless, calm), (yellow eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, open jacket), (boots)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 62 | Sumire | Millennium | female, safe, unsure
+tag: (sumire \(blue archive\):1.1),
+face: (grin), (green eyes), (black hair, ponytail), (eyelashes)
+body: (halo)
+clothes: (track jacket, school uniform), (sneakers)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (energetic grin, sporty), (green eyes), (dark hair, ponytail), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium track jacket, school uniform), (sneakers)
+creative pose: (from front), standing, sporty pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 63 | Akane | Millennium | female, safe, unsure
+tag: (akane \(blue archive\):1.1),
+face: (light smile, glasses), (blue eyes), (brown hair, long hair), (eyelashes)
+body: (halo)
+clothes: (maid, maid headdress, apron, gloves), (shoes), (maid apron)
+pose: (straight-on), standing, holding, explosive, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, glasses), (blue eyes), (brown hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (maid outfit, maid headdress, apron, gloves), (shoes), (maid apron)
+creative pose: (from front), standing, polite pose, holding explosives, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 64 | Kei | Millennium | female, safe, unsure
+tag: (kei \(blue archive\), blue archive:1.1),
+face: (closed mouth), (blue eyes), (black hair, very long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, white jacket), (shoes)
+pose: (straight-on), standing, (holographic monitor), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, aloof), (blue eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (millennium school uniform, white jacket), (shoes)
+creative pose: (from front), standing, still, (holographic screens), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 65 | Mashiro | Trinity | female, safe, unsure
+tag: (mashiro \(blue archive\):1.1),
+face: (serious), (purple eyes), (white hair, short hair), (eyelashes)
+body: (halo, mini wings)
+clothes: (school uniform, armband, cape), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (sniper rifle), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (serious expression, justice), (purple eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (halo, small wings)
+creative clothes: (trinity school uniform, armband, cape), (shoes)
+creative pose: (from front), standing, holding rifle, (sniper rifle), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 66 | Ichika | Trinity | female, safe, unsure
+tag: (ichika \(blue archive\):1.1),
+face: (light smile, closed eyes), (purple eyes), (black hair, long hair), (eyelashes)
+body: (halo, black wings)
+clothes: (school uniform, armband), (pantyhose, shoes)
+pose: (straight-on), standing, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, closed eyes), (purple eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (halo, black wings)
+creative clothes: (trinity school uniform, armband), (pantyhose, shoes)
+creative pose: (from front), standing, gentle pose, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 67 | Natsu | Trinity | female, safe, unsure
+tag: (natsu \(blue archive\):1.1),
+face: (smile), (pink eyes), (pink hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, cardigan), (shoes)
+pose: (straight-on), standing, holding, sweets, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (dreamy smile, philosophical), (pink eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, cardigan), (shoes)
+creative pose: (from front), standing, holding sweets, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 68 | Airi | Trinity | female, safe, unsure
+tag: (airi \(blue archive\):1.1),
+face: (shy, smile), (blue eyes), (light blue hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, cardigan), (shoes)
+pose: (straight-on), standing, holding cake, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (shy smile, gentle), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, cardigan), (shoes)
+creative pose: (from front), standing, timid pose, holding cake, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 69 | Yoshimi | Trinity | female, safe, unsure
+tag: (yoshimi \(blue archive\):1.1),
+face: (grin), (pink eyes), (blonde hair, twintails), (eyelashes)
+body: (halo)
+clothes: (school uniform, jacket), (shoes)
+pose: (straight-on), standing, holding, parfait, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug grin, sweets lover), (pink eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, jacket), (shoes)
+creative pose: (from front), standing, holding parfait, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 70 | Serina | Trinity | female, safe, unsure
+tag: (serina \(blue archive\):1.1),
+face: (light smile, tareme), (pink eyes), (pink hair, long hair), (nurse cap), (eyelashes)
+body: (halo)
+clothes: (school uniform, armband, apron), (shoes)
+pose: (straight-on), standing, holding, first aid kit, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, kind eyes), (pink eyes), (pink hair, long hair), (nurse cap), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, nurse armband, apron), (shoes)
+creative pose: (from front), standing, holding first aid kit, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 71 | Hanae | Trinity | female, safe, unsure
+tag: (hanae \(blue archive\):1.1),
+face: (smile), (pink eyes), (blonde hair, long hair), (nurse cap), (eyelashes)
+body: (halo)
+clothes: (school uniform, armband), (shoes)
+pose: (straight-on), standing, holding syringe, (bandages), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, energetic), (pink eyes), (blonde hair, long hair), (nurse cap), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, nurse armband), (shoes)
+creative pose: (from front), standing, holding syringe, (bandages), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 72 | Mine | Trinity | female, safe, unsure
+tag: (mine \(blue archive\):1.1),
+face: (serious, determined), (blue eyes), (blue hair, long hair), (eyelashes)
+body: (halo, mini wings)
+clothes: (school uniform, armband), (shoes)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, determined), (blue eyes), (blue hair, long hair), (eyelashes, eyebrows)
+creative body: (halo, small wings)
+creative clothes: (trinity school uniform, rescue team armband), (shoes)
+creative pose: (from front), standing, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 73 | Sakurako | Trinity | female, safe, unsure
+tag: (sakurako \(blue archive\):1.1),
+face: (light smile, nun), (pink eyes), (pink hair, long hair), (veil), (eyelashes)
+body: (halo)
+clothes: (habit, school uniform), (shoes), (veil)
+pose: (straight-on), standing, praying, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, nun), (pink eyes), (pink hair, long hair), (nun veil), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black nun habit, school uniform), (shoes), (veil)
+creative pose: (from front), standing, prayerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 74 | Mari | Trinity | female, safe, unsure
+tag: (mari \(blue archive\):1.1),
+face: (shy, smile), (blue eyes), (blonde hair, long hair), (veil), (eyelashes)
+body: (halo)
+clothes: (habit, school uniform), (shoes), (veil)
+pose: (straight-on), standing, praying, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy smile, gentle), (blue eyes), (blonde hair, long hair), (nun veil), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black nun habit, school uniform), (shoes), (veil)
+creative pose: (from front), standing, prayerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 75 | Hinata | Trinity | female, safe, unsure
+tag: (wakaba hinata:1.1),
+face: (smile, clumsy), (green eyes), (long hair), (veil), (eyelashes)
+body: (halo)
+clothes: (habit, school uniform), (shoes), (veil)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (cheerful smile, clumsy), (green eyes), (light hair, long hair), (nun veil), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black nun habit, school uniform), (shoes), (veil)
+creative pose: (from front), standing, cheerful pose, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 76 | Ui | Trinity | female, safe, unsure
+tag: (ui \(blue archive\):1.1),
+face: (half-closed eyes, glasses, bags under eyes), (purple eyes), (black hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, armband), (shoes)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (tired expression, glasses, dark circles), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, librarian armband), (shoes)
+creative pose: (from front), standing, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 77 | Suzumi | Trinity | female, safe, unsure
+tag: (suzumi \(blue archive\):1.1),
+face: (serious), (blue eyes), (white hair, short hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, armband), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, calm), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, armband), (shoes)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 78 | Reisa | Trinity | female, safe, unsure
+tag: (reisa \(blue archive\):1.1),
+face: (grin, one eye closed), (yellow eyes), (blonde hair, twintails), (eyelashes)
+body: (halo)
+clothes: (school uniform, accessories), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, (star \(symbol\)), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (energetic grin, wink), (yellow eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (trinity school uniform, magical girl accessories), (shoes)
+creative pose: (from front), standing, magical girl pose, holding rifle, (stars), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 79 | Tsukuyo | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (tsukuyo \(blue archive\):1.1),
+face: (shy, nervous), (purple eyes), (black hair, long hair), (eyelashes)
+body: (halo)
+clothes: (ninja, scarf, school uniform), (shoes)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (shy expression, nervous), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (ninja outfit, scarf, school uniform), (shoes)
+creative pose: (from front), standing, timid pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 80 | Michiru | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (michiru \(blue archive\):1.1),
+face: (grin, chuunibyou), (orange eyes), (orange hair, ponytail), (eyelashes)
+body: (halo)
+clothes: (ninja, scarf, school uniform), (sandals)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (energetic grin, chuuni), (orange eyes), (orange hair, ponytail), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (ninja outfit, scarf, school uniform), (sandals)
+creative pose: (from front), standing, ninja pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 81 | Shizuko | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (shizuko \(blue archive\):1.1),
+face: (smile), (purple eyes), (purple hair, long hair), (eyelashes)
+body: (halo)
+clothes: (kimono, apron), (sandals), (obi)
+pose: (straight-on), standing, holding tray, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (sweet smile, two-faced), (purple eyes), (dark purple hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (waitress kimono, apron), (sandals), (obi)
+creative pose: (from front), standing, polite pose, holding tray, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 82 | Pina | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (pina \(blue archive\):1.1),
+face: (smile), (orange eyes), (orange hair, short hair), (eyelashes)
+body: (halo)
+clothes: (kimono, apron), (sandals), (obi)
+pose: (straight-on), standing, holding tray, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, energetic), (orange eyes), (orange hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (waitress kimono, apron), (sandals), (obi)
+creative pose: (from front), standing, holding tray, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 83 | Chise | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (chise \(blue archive\):1.1),
+face: (smile), (red eyes), (white hair, long hair), (eyelashes)
+body: (halo, horns)
+clothes: (kimono, wide sleeves), (obi)
+pose: (straight-on), standing, holding brush, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (dreamy smile, poet), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo, horns)
+creative clothes: (kimono, wide sleeves, brush), (obi)
+creative pose: (from front), standing, holding brush, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 84 | Kikyou | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (kikyou \(blue archive\):1.1),
+face: (closed mouth), (yellow eyes), (black hair, long hair), (eyelashes)
+body: (cat ears, halo)
+clothes: (school uniform, haori), (shoes)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, cool), (yellow eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (cat ears, halo)
+creative clothes: (hyakkiyako school uniform, haori), (shoes)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 85 | Renge | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (renge \(blue archive\):1.1),
+face: (grin, delinquent), (red eyes), (red hair, ponytail), (eyelashes)
+body: (halo)
+clothes: (school uniform, open jacket), (shoes)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (energetic grin, delinquent), (red eyes), (red hair, ponytail), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (hyakkiyako school uniform, open jacket), (shoes)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 86 | Yukari | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (yukari \(blue archive\):1.1),
+face: (smug), (purple eyes), (blonde hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, flower ornament), (shoes)
+pose: (straight-on), standing, contrapposto, holding fan, hand fan, folding fan, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (proud smile, noble), (purple eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (hyakkiyako school uniform, flower ornaments), (shoes)
+creative pose: (from front), standing, elegant pose, holding folding fan, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 87 | Mimori | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (mimori \(blue archive\):1.1),
+face: (light smile), (blue eyes), (dark blue hair, long hair), (eyelashes)
+body: (halo)
+clothes: (miko, wide sleeves)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, refined), (blue eyes), (dark blue hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (shrine maiden-style uniform, wide sleeves)
+creative pose: (from front), standing, polite pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 88 | Tsubaki | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (tsubaki \(blue archive\):1.1),
+face: (sleepy, half-closed eyes), (blue eyes), (black hair, long hair), (eyelashes)
+body: (halo)
+clothes: (school uniform, shield)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy expression, half-closed eyes), (blue eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (hyakkiyako school uniform, shield)
+creative pose: (from front), standing, drowsy pose, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 89 | Nagusa | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (nagusa \(blue archive\):1.1),
+face: (light smile), (purple eyes), (white hair, long hair), (eyelashes)
+body: (fox ears, halo)
+clothes: (white kimono, wide sleeves), (obi)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, elegant), (purple eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (fox ears, halo)
+creative clothes: (white kimono-style uniform, wide sleeves), (obi)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 90 | Shun | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (shun \(blue archive\):1.1),
+face: (light smile), (purple eyes), (black hair, long hair), (eyelashes)
+body: (tiger ears, halo)
+clothes: (school uniform, chinese clothes, coat), (long sleeves)
+pose: (straight-on), standing, holding weapon, weapon, grenade launcher, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, mature), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (tiger ears, halo)
+creative clothes: (shanhaijing school uniform, chinese style, coat), (long sleeves)
+creative pose: (from front), standing, gentle pose, holding grenade launcher, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 91 | Saya | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (saya \(blue archive\):1.1),
+face: (grin, scientist), (yellow eyes), (green hair, long hair), (eyelashes)
+body: (mouse ears, halo)
+clothes: (lab coat, chinese clothes), (long sleeves)
+pose: (straight-on), standing, holding flask, (pill), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug grin, mad scientist), (yellow eyes), (green hair, long hair), (eyelashes, eyebrows)
+creative body: (mouse ears, halo)
+creative clothes: (oversized lab coat, chinese style), (long sleeves)
+creative pose: (from front), standing, holding flask, (pills), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 92 | Rumi | Hyakkiyako and Shanhaijing | female, safe, unsure
+tag: (rumi \(blue archive\):1.1),
+face: (smile, motherly), (red eyes), (orange hair, long hair), (eyelashes)
+body: (halo)
+clothes: (apron, chinese clothes, chef)
+pose: (straight-on), standing, holding, wok, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, motherly), (red eyes), (orange hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (chinese-style apron, chef outfit)
+creative pose: (from front), standing, holding wok, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 93 | Tomoe | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (tomoe \(blue archive\):1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+body: (halo)
+clothes: (winter, fur hat, coat), (long sleeves)
+pose: (straight-on), standing, holding clipboard, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm smile, secretary), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (red winter school uniform, fur hat, coat), (long sleeves)
+creative pose: (from front), standing, holding clipboard, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 94 | Marina | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (marina \(blue archive\):1.1),
+face: (serious), (red eyes), (white hair, long hair), (eyelashes)
+body: (halo)
+clothes: (military coat, red coat, fur hat), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (serious expression, stern), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (red winter military coat, fur hat), (long sleeves)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 95 | Minori | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (minori \(blue archive\):1.1),
+face: (determined), (yellow eyes), (black hair, short hair), (eyelashes)
+body: (halo)
+clothes: (winter, jacket)
+pose: (straight-on), standing, holding gun, gun, rifle, (sign), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (determined expression), (yellow eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (red winter work clothes, jacket)
+creative pose: (from front), standing, holding rifle, (protest sign), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 96 | Kirino | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (kirino \(blue archive\):1.1),
+face: (smile, clumsy), (blue eyes), (blonde hair, short hair), (eyelashes)
+body: (halo)
+clothes: (valkyrie, blue jacket, hat)
+pose: (straight-on), standing, salute, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (earnest smile, clumsy), (blue eyes), (blonde hair, short hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (valkyrie police uniform, blue jacket, cap)
+creative pose: (from front), standing, salute, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 97 | Fubuki | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (fubuki \(blue archive\):1.1),
+face: (sleepy, bored), (blue eyes), (white hair, long hair), (eyelashes)
+body: (halo)
+clothes: (valkyrie, blue jacket), (shoes)
+pose: (straight-on), standing, holding doughnut, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (lazy expression, bored), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (valkyrie police uniform, blue jacket), (shoes)
+creative pose: (from front), standing, lazy pose, holding donut, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 98 | Saki | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (saki \(blue archive\):1.1),
+face: (serious, soldier), (red eyes), (black hair, short hair), (headgear), (eyelashes)
+body: (halo)
+clothes: (tactical clothes, vest, belt), (boots)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, soldier), (red eyes), (dark hair, short hair), (rabbit ear headgear), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (tactical outfit, vest, belts), (boots)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 99 | Moe | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (moe \(blue archive\):1.1),
+face: (crazy smile, explosive), (green eyes), (blonde hair, twintails), (headgear), (eyelashes)
+body: (halo)
+clothes: (tactical clothes, vest, belt), (boots)
+pose: (straight-on), standing, holding rocket launcher, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (manic grin, explosive), (green eyes), (blonde hair, twintails), (rabbit ear headgear), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (tactical outfit, vest, belts), (boots)
+creative pose: (from front), standing, holding rocket launcher, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 100 | Hiyori | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (hiyori \(blue archive\):1.1),
+face: (sad, tearing up), (purple eyes), (green hair, long hair), (eyelashes)
+body: (halo)
+clothes: (black coat, black shirt), (hood), (boots)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, colored extremities
+creative face: (gloomy expression, teary eyes), (purple eyes), (green hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (arius black outfit, hood), (boots)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, colored extremities
+
+# BA 101 | Plana | Red Winter, Valkyrie, SRT and Arius | female, safe, unsure
+tag: (plana \(blue archive\), blue archive:1.1),
+face: (expressionless), (red eyes), (black hair, long hair), (eyelashes)
+body: (halo)
+clothes: (black serafuku)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (expressionless, calm), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (black sailor uniform, dark outfit)
+creative pose: (from front), standing, still, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 102 | Rin |  | female, safe, unsure
+tag: (rin \(blue archive\), blue archive:1.1),
+face: (serious, half-closed eyes), (blue eyes), (black hair, long hair), (glasses), (eyelashes)
+body: (halo)
+clothes: (white shirt, black jacket, armband, pleated skirt)
+pose: (straight-on), standing, holding tablet pc, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (stern expression, tired), (blue eyes), (black hair, long hair), (glasses), (eyelashes, eyebrows)
+creative body: (halo)
+creative clothes: (white shirt, black jacket, armband, pleated skirt)
+creative pose: (from front), standing, holding tablet, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 103 | Misaka Mikoto |  | female, safe
+tag: (misaka mikoto, toaru kagaku no railgun, blue archive:1.1),
+face: (smile), (brown eyes), (brown hair, short hair, hairpin), (eyelashes)
+clothes: (tokiwadai school uniform, white shirt, grey sweater vest, pleated skirt), (loafers), (short sleeves, grey skirt)
+pose: (straight-on), standing, coin flip, (electricity), looking at viewer, (coin)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (confident smile), (brown eyes), (brown hair, short hair, hairpin), (eyelashes, eyebrows)
+creative clothes: (tokiwadai school uniform, white shirt, grey sweater vest, pleated skirt), (loafers), (short sleeves, grey skirt)
+creative pose: (from front), standing, flipping coin, (electricity), looking at viewer, (coin)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# BA 104 | Shokuhou Misaki |  | female, safe
+tag: (shokuhou misaki, toaru kagaku no railgun, blue archive:1.1),
+face: (smug), (yellow eyes, star-shaped pupils), (blonde hair, long hair), (eyelashes)
+clothes: (tokiwadai school uniform, white gloves, white thighhighs), (handbag), (sweater vest, short sleeves, grey skirt)
+pose: (straight-on), standing, holding remote control, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smug smile), (yellow eyes, star-shaped pupils), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (tokiwadai school uniform, white gloves, white thighhighs), (handbag), (sweater vest, short sleeves, grey skirt)
+creative pose: (from front), standing, holding remote control, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# BA 105 | Saten Ruiko |  | female, safe
+tag: (saten ruiko, toaru kagaku no railgun, blue archive:1.1),
+face: (smile), (blue eyes), (black hair, long hair, flower hairpin), (eyelashes), (hair flower)
+clothes: (sakugawa school uniform, sailor collar, skirt), (serafuku)
+pose: (straight-on), standing, waving, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile), (blue eyes), (black hair, long hair, flower hairpin), (eyelashes, eyebrows), (hair flower)
+creative clothes: (sakugawa school uniform, sailor collar, skirt), (serafuku)
+creative pose: (from front), standing, waving, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities

@@ -1,0 +1,882 @@
+HONKAI: STAR RAIL    /    73 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# SR 01 | Himeko | Astral Express and Herta Space Station | female
+tag: (himeko \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, mature female, closed mouth, tareme), (yellow eyes, long eyelashes), (red hair, very long hair, wavy hair, side braid, hair bun, swept bangs), (black choker, flower ornament, hair ornament, single earring), mole under eye, (eyelashes)
+clothes: (white dress, cleavage, gold trim, bare shoulders, bodice, gold buttons, asymmetrical clothes), (long coat, black coat, coat on shoulders, epaulettes, two-sided fabric), (layered skirt, red skirt, frills, skirt), (thigh strap, bridal garter, black garter, single glove, fingerless gloves, black gloves, gold bracelet), (high heels, black footwear, single thigh boot)
+pose: (straight-on), standing, contrapposto, arm up, holding briefcase, (suitcase), (disposable coffee cup, saw, sparks, rose petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (confident smile, calm, mature, closed mouth, warm eyes, composed), (yellow eyes, gold eyes, long eyelashes), (red hair, very long hair, wavy hair, side braid, hair bun, swept bangs, hair down back), (black choker, gold flower ornament, rose hair ornament, single earring), mole under eye, (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white dress, cleavage, gold trim, bare shoulders, fitted bodice, gold buttons, asymmetrical hem), (black long coat, coat on shoulders, gold lining, gold epaulette, red inner lining), (red layered skirt, ruffles, flame-like tiers, long back skirt), (thigh strap, black thigh garter, single glove, black fingerless glove, gold bracelet), (black high heels, gold trim, single thigh boot)
+creative pose: (from front), standing, hip cocked, arm raised, holding briefcase, (large red and gold case, mechanical suitcase), (coffee cup, floating drone saw, fire sparks, rose petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+outfit: Nova | (sleeveless dress, white dress, cleavage, high collar, bodice, rope, tassel, aiguillette), (red skirt, layered skirt, frills, side slit), (red cape, gold trim, star print, floating cape), (elbow gloves, white gloves, bracelet), (high heels, yellow footwear, thigh strap) | (straight-on), jumping, midair, holding polearm, polearm, (spear, fire), (sparks, meteor, embers)
+creative outfit: (white sleeveless dress, cleavage, high collar, fitted bodice, gold rope, gold tassels, aiguillette), (red skirt, layered skirt, flame-like ruffles, high slit), (red cape, gold embroidery, star pattern, cape billowing), (white elbow gloves, gold bracelets), (gold high heels, thigh strap) | (from front), leaping, mid-air, body twisted, holding polearm, polearm raised, (red and gold spear, flaming lance tip, trailing fire), (star sparks, burning meteors, embers)
+
+# SR 03 | Ruan Mei | Astral Express and Herta Space Station | female
+tag: (ruan mei \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, half-closed eyes, expressionless), (aqua eyes, long eyelashes), (black hair, brown hair, long hair, low ponytail, streaked hair, swept bangs, hair over shoulder), (hair ornament, hair stick, hairpin, tassel), (pearl necklace, earrings), (eyelashes)
+clothes: (china dress, aqua dress, yellow dress, sleeveless, high collar, side slit, gold trim, plum blossom print), (white shawl, puffy sleeves, over shoulder), (black gloves, half gloves, bangle), (thigh strap, gold chain), (high heels)
+pose: (straight-on), sitting, crossed legs, hand up, (plum blossoms, petals, blue butterfly, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm expression, gentle, serene, closed mouth, half-closed eyes, distant), (aqua eyes, green-blue eyes, long eyelashes), (black hair, dark brown hair, long hair, low ponytail, teal streaks, side-swept bangs, hair over shoulder), (gold hair ornament, hair stick, plum blossom hairpin, tassel), (pearl necklace, jade earrings), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (teal and gold chinese dress, qipao, sleeveless, high collar, high slit, gold embroidery, plum blossom pattern, fitted), (sheer white shawl, sheer puffy sleeves, translucent cape over shoulders), (black gloves, short gloves, jade bangle), (thigh strap, gold thigh chain), (dark blue high heels)
+creative pose: (from front), sitting, crossed legs, elegant posture, one hand raised, (plum blossoms, floating petals, guqin motif, glowing blue butterflies, frost sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, mature woman, colored extremities
+
+# SR 04 | The Herta | Astral Express and Herta Space Station | female
+tag: (the herta \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, finger to cheek, smug, half-closed eyes), (purple eyes, long eyelashes), (grey hair, brown hair, very long hair, straight hair, blunt bangs), (witch hat, black hat, purple hat, wide brim, ribbon), (black choker, pendant), (eyelashes)
+body: (pale skin)
+clothes: (black dress, purple dress, backless dress, frills, layered skirt, bodice, bare shoulders, lace trim, petticoat), (puffy sleeves, detached sleeves, purple bow, ribbon), (black pantyhose, patterned legwear), (black footwear, purple footwear, boots)
+pose: (straight-on), standing, holding staff, (staff, gold, key, glowing gem), (picture frame, portrait, ice crystal, puppet strings)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (playful smile, finger to cheek, smug, confident, half-closed eyes, genius attitude), (purple eyes, long eyelashes), (light grey hair, ash brown hair, very long hair, straight hair, blunt bangs), (black witch hat, purple flowers on hat, wide brim, ribbons, key ornaments), (black choker, key pendant), doll-like, (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black and purple dress, backless dress, frills, layered skirt, corset bodice, bare shoulders, lace trim, white petticoat), (puffy sleeves, detached sleeves, purple bows, ribbon ties), (black pantyhose, patterned legwear), (black and purple boots, bows on boots), (doll joints at wrists)
+creative pose: (from front), standing, one leg crossed, holding staff, (ornate key-shaped staff, giant gold and purple key, glowing gem), (gold picture frame, floating framed portraits, diamond-shaped ice crystals, puppet strings)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# SR 05 | Bronya | Jarilo-VI (Belobog) | female
+tag: (bronya rand, honkai: star rail:1.1),
+face: (serious, closed mouth), (grey eyes, long eyelashes), (grey hair, long hair, wavy hair, curly hair, parted bangs), (crystal earrings, floating earring), (eyelashes)
+clothes: (military coat, white coat, long coat, gold trim, high collar, gold buttons, coattails), (blue cape, capelet, blue bow, medal, epaulettes, aiguillette), (black bodysuit, leotard, black gloves, elbow gloves), (black thighhighs, garter straps, thigh strap), (black footwear, boots)
+pose: (straight-on), standing, outstretched arm, holding gun, gun, rifle, (bayonet), (ice crystal, snowflakes, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, calm, dignified, closed mouth, resolute, noble), (grey eyes, silver-grey eyes, long eyelashes), (silver hair, grey hair, long hair, wavy hair, drill curls, curled ends, parted bangs), (purple crystal earrings, drop earrings), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white military coat, long coat, gold trim, high collar, gold buttons, long coattails, fitted waist), (blue cape, short shoulder cape, blue bow, gold medals, epaulette, gold aiguillette), (black bodysuit, leotard, black gloves, elbow gloves), (black thighhighs, garter straps, thigh strap), (black boots, heeled boots, gold trim)
+creative pose: (from front), standing, commanding stance, one arm outstretched, holding rifle, (long rifle, ornate white and gold gun-lance, bayonet), (ice crystals, snowflakes, silvermane emblem, wind sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 06 | Seele | Jarilo-VI (Belobog) | female
+tag: (seele \(honkai: star rail\), honkai: star rail:1.1),
+face: (determined, serious, smirk, tsurime), (purple eyes, pink eyes, long eyelashes), (purple hair, long hair, ahoge, colored tips, gradient hair, low ponytail), (eyelashes)
+clothes: (sleeveless shirt, bare shoulders, midriff, butterfly print, frills, asymmetrical skirt), (red ribbon, tassel), (black shorts, belt, thigh strap), (fingerless gloves, black gloves, gloves, arm wrap), (black footwear, single thighhigh, asymmetrical legwear)
+pose: (straight-on), squatting, fighting stance, leaning forward, holding scythe, (scythe, sword, glowing), (purple butterfly, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (determined expression, fierce, confident smirk, sharp gaze, bold), (purple eyes, pink-purple gradient eyes, long eyelashes), (dark purple hair, long hair, ahoge, blue hair tips, gradient hair, twin low ponytails, messy bangs), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and purple outfit, sleeveless top, bare shoulders, midriff, butterfly motif, blue frills, asymmetrical skirt, purple gradient cloth), (red ribbons, red cords, tassels), (black shorts, belt, thigh strap), (black fingerless gloves, single long glove, arm wraps), (black boots, single thighhigh, asymmetrical legwear)
+creative pose: (from front), crouching, low combat stance, leaning forward, holding scythe, (large scythe, purple and black blade, curved edge glowing), (purple butterflies, glowing butterfly swarm, quantum sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, athletic, medium breasts, adult woman, colored extremities
+
+# SR 07 | Serval | Jarilo-VI (Belobog) | female
+tag: (serval landau, honkai: star rail:1.1),
+face: (smile, one eye closed, grin), (blue eyes, long eyelashes), (blonde hair, very long hair, streaked hair, wavy hair, swept bangs), (black choker, gold earrings, ear piercing), (eyelashes)
+clothes: (white shirt, puffy sleeves, bare shoulders, cleavage, frilled collar), (black corset, underbust, buckle, belt), (long skirt, white skirt, side slit), (black pantyhose, thigh strap), (high heels, blue footwear, ankle boots, black gloves, bracelet)
+pose: (straight-on), sitting, crossed legs, leaning back, head rest, (electric guitar, lap), (speaker, amplifier, sparks, musical note)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (smile, playful, wink, confident, grin, rock star attitude), (blue eyes, long eyelashes), (blonde hair, very long hair, blue streak, wavy hair, side-swept bangs, hair over one shoulder), (black choker, gold earrings, ear piercings), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white off-shoulder blouse, puffy sleeves, bare shoulders, cleavage, frilled collar), (black corset, underbust, buckles, belts), (white long skirt, high slit, blue accents, blue inner lining, asymmetrical), (black pantyhose, thigh strap), (blue high heels, ankle boots, single black glove, bracelets)
+creative pose: (from front), sitting, crossed legs, leaning back, head rest, chin on hand, (electric guitar, blue and white guitar across lap), (speakers, amplifier, lightning sparks, music notes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 08 | Natasha | Jarilo-VI (Belobog) | female
+tag: (natasha \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, tareme, closed mouth, motherly), (red eyes, long eyelashes), (mole under mouth), (dark blue hair, blue hair, long hair, low ponytail, swept bangs, hair over shoulder), (eyelashes)
+clothes: (white coat, short sleeves, lab coat, high collar), (red neckerchief), (black shirt, turtleneck, sleeveless), (brown belt, pouch, vial, tools, syringe), (long skirt, white skirt, side slit), (black pantyhose), (black footwear, black gloves, single glove)
+pose: (straight-on), standing, looking back, holding test tube, (vial, liquid, stuffed toy, bag, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (gentle smile, kind eyes, calm, closed mouth, motherly, tired warmth), (red eyes, long eyelashes), (mole under mouth), (dark blue hair, navy hair, long hair, low ponytail, side-swept bangs, hair over shoulder), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white doctor coat, short sleeves, cropped lab coat, high collar), (red neckerchief), (black top, turtleneck, sleeveless), (brown belt, pouches, vials, medical tools, syringes), (white long skirt, red and blue panels, side slit), (black pantyhose), (black boots, black gloves, single glove)
+creative pose: (from front), standing, looking back, over the shoulder, holding test tube, (glass vial with green liquid, teddy bear plush at hip, medical bag, soft healing glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 09 | Tingyun | The Xianzhou | female
+tag: (tingyun \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, open mouth), (green eyes, long eyelashes, red eyeliner), (brown hair, long hair, streaked hair, hair bun, low ponytail, swept bangs), (hair ornament, hair stick, tassel), (eyelashes)
+body: (fox tail, brown tail, fox ears, animal ear fluff)
+clothes: (china dress, black dress, yellow dress, sleeveless, high collar, cleavage, cleavage cutout, gold trim), (wide sleeves, white sleeves, detached sleeves, two-sided fabric), (red skirt, aqua skirt, layered skirt), (red sash, pendant), (tail ring), (sandals, toeless legwear, anklet)
+pose: (straight-on), standing, hand up, holding fan, folding fan, (hand fan), (fox, sparks, cloud)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smile, open mouth, cheerful, charming, bright eyes, friendly), (green eyes, long eyelashes, red eyeliner), (dark brown hair, long hair, red streak, hair bun, low ponytail, swept bangs), (gold hair ornament, hair stick, red tassels), (eyelashes, eyebrows)
+creative body: (fox tail, brown tail, fluffy tail, fox ears, brown ear fur, red inner ears, fair skin)
+creative clothes: (black and gold chinese dress, sleeveless, high collar, cleavage, cleavage cutout, gold embroidery), (white wide sleeves, detached sleeves, red lining), (red skirt, teal skirt, layered skirt, short front long back, gold trim), (red sash, bell charms, jade pendant), (gold tail ring), (sandals, toeless legwear, anklet)
+creative pose: (from front), standing, graceful, one hand raised, holding folding fan, (ornate gold fan, open fan near face), (white fox, small spirit fox, lightning sparks, auspicious clouds)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# SR 10 | Fugue | The Xianzhou | female
+tag: (fugue \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, closed mouth, half-closed eyes), (green eyes, long eyelashes, red eyeliner), (brown hair, very long hair, red streaks, swept bangs), (hair ornament, tassel, flower hairpin), (eyelashes)
+body: (fox tail, pink tail, white tail, fox ears, animal ear fluff)
+clothes: (china dress, black dress, yellow dress, embroidery, cleavage, side slit, sleeveless, high collar), (see-through sleeves, red shawl, wide sleeves), (red ribbon, tassel, belly chain), (high heels, black footwear, anklet)
+pose: (straight-on), floating, outstretched hand, (pink flower, water, ripples, red spider lily, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, serene, alluring, closed mouth, half-closed eyes, gentle), (green eyes, long eyelashes, red eyeliner), (dark brown hair, very long hair, red streaks, hair flowing, swept bangs), (gold hair ornament, red tassels, flower hairpins), (eyelashes, eyebrows)
+creative body: (large fox tail, pink and white tail, multiple fluffy tails, glowing tail tips, fox ears, brown ear fur, fair skin)
+creative clothes: (black and gold chinese dress, qipao, gold flower embroidery, cleavage, high slit, sleeveless, high collar), (sheer sleeves, translucent red shawl, long flowing sleeves), (red ribbons, tassels, gold waist chain), (black high heels, anklet)
+creative pose: (from front), floating, reclining in air, legs to the side, one hand extended, (pink lotus flowers, water, ripples, red spider lilies, foxfire, glowing embers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 11 | Yukong | The Xianzhou | female
+tag: (yukong \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, mature female, closed mouth, tsurime), (purple eyes, long eyelashes), (green hair, aqua hair, black hair, long hair, low ponytail, swept bangs), (hair ornament, hairpin), (eyelashes)
+body: (fox tail, grey tail, fox ears, animal ear fluff)
+clothes: (white shirt, grey shirt, high collar, breastplate, shoulder guard, gold trim), (wide sleeves, blue sleeves, cloud print, long sleeves), (blue skirt, side slit, waist cape), (thigh strap, standing on one leg), (high heels, black footwear, armored boots)
+pose: (straight-on), sitting, crossed legs, holding bow \(weapon\), bow \(weapon\), (chart, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, mature female, colored extremities
+creative face: (confident smile, composed, mature, closed mouth, sharp eyes, dignified), (purple eyes, long eyelashes), (dark green hair, teal-black hair, long hair, low ponytail, swept bangs), (gold hair ornament, hairpin), (eyelashes, eyebrows)
+creative body: (fox tail, grey tail, fox ears, grey-green ear fur, fair skin)
+creative clothes: (white and grey armored top, high collar, breastplate, shoulder guard, gold trim), (blue wide sleeves, cloud pattern, single long sleeve, asymmetrical), (blue skirt, high slit, long waist cape, gold embroidery), (thigh strap, black leggings on one leg), (black high heels, armored boots)
+creative pose: (from front), sitting, crossed legs, relaxed command pose, holding bow, (large ornate bow resting upright beside her, blue and gold), (starskiff silhouette, floating navigation chart, wind sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, mature woman, colored extremities
+
+# SR 12 | Jingliu | The Xianzhou | female
+tag: (jingliu \(honkai: star rail\), honkai: star rail:1.1),
+face: (expressionless, closed mouth, tsurime), (red eyes, long eyelashes), (white hair, grey hair, very long hair, colored tips, gradient hair, low-tied long hair, long sidelocks), (blue ribbon, hair ribbon), (eyelashes)
+body: (pale skin)
+clothes: (black dress, sleeveless, high collar, cleavage cutout, crescent print), (detached sleeves, white sleeves, blue sleeves, wide sleeves), (thigh boots, black footwear, silver trim, high heels), (pendant, tassel, black gloves)
+pose: (straight-on), standing, contrapposto, holding sword, (crystal sword, sword), (ice crystal, glowing, snowflakes, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, mature female, colored extremities
+creative face: (cold expression, calm, closed mouth, detached, sharp gaze, dangerous), (red eyes, long eyelashes), (white hair, pale silver hair, very long hair, blue hair tips, gradient hair, low-tied hair, long sidelocks), (blue ribbon, hair ribbon, black blindfold hanging loose at neck), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (dark blue and black dress, sleeveless, high collar, cleavage cutout, short front long back, silver armor accents, crescent motifs), (white and blue detached sleeves, wide sleeves, sheer gradient), (black thigh boots, silver trim, high heels), (moon pendant, tassels, black gloves)
+creative pose: (from front), standing, poised sword stance, holding sword, (ice sword, translucent blue blade, crescent guard, frost trailing from edge), (ice crystals, full moon glow, snowflakes, cold mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, mature woman, colored extremities
+
+# SR 13 | Guinaifen | The Xianzhou | female
+tag: (guinaifen \(honkai: star rail\), honkai: star rail:1.1),
+face: (happy, open mouth, smile, grin), (yellow eyes, orange eyes, long eyelashes), (orange hair, long hair, twintails, low twintails, swept bangs), (hair flower, white feathers, hair ribbon), (black choker), (eyelashes)
+clothes: (shirt, chinese clothes, gold trim, cleavage, sleeveless, high collar, pankou), (detached sleeves, aqua sleeves, single sleeve, arm wrap), (red skirt, white skirt, miniskirt, tassel, belt, pouch), (fingerless gloves), (black pantyhose), (black footwear, laces)
+pose: (straight-on), standing, standing on one leg, arm up, holding mallet, (mallet), (lion dance, sparks, firecrackers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (happy, open mouth, smile, energetic, bright eyes, showman grin), (yellow eyes, orange-yellow eyes, long eyelashes), (orange hair, long hair, twintails, low twintails, swept bangs), (red flower hair ornament, white feather, hair ribbons), (black choker), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red chinese top, gold trim, cleavage, sleeveless, high collar, frog buttons, cropped), (teal detached sleeves, single sleeve, arm wraps), (red and white skirt, short skirt, layered, gold tassels, belt with pouches), (fingerless gloves), (black pantyhose, single leg), (black boots, red laces)
+creative pose: (from front), standing, performer pose, one leg lifted, arm raised, holding mallet, holding gong, (bronze gong, red mallet), (lion dance costume, red and gold lion head prop, fire-breathing sparks, firecrackers)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# SR 14 | Hanya | The Xianzhou | female
+tag: (hanya \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, half-closed eyes, bags under eyes), (grey eyes, long eyelashes), (light blue hair, grey hair, blue hair, long hair, low ponytail, swept bangs), (horn ornament, horns), (gold choker, gem), (eyelashes)
+body: (pale skin)
+clothes: (gold chain, robe, long coat, high collar), (blue bodysuit, see-through clothes, cleavage cutout), (blue cape, waist cape, gold trim), (black gloves, bracelet), (black thighhighs, thigh strap, high heels, black footwear)
+pose: (straight-on), on floor, legs folded, holding brush, (calligraphy brush, ink), (book, scroll, blue fire, chain)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, tired eyes, weary, closed mouth, dark circles, quiet), (grey eyes, pale eyes, long eyelashes), (light blue hair, grey-blue hair, long hair, low ponytail, swept bangs, loose strands), (dark red horn ornaments, hair sticks shaped like horns), (gold choker, blue gem), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black and blue outfit, gold chains, judge robe, long coat, high collar), (dark blue bodysuit, sheer panels, cleavage cutout), (dark blue cape, long waist cape, gold trim), (black gloves, shackle bracelets), (black thighhighs, thigh strap, black heels)
+creative pose: (from front), sitting on floor, legs folded, leaning over work, holding brush, (large writing brush, ink), (books, scrolls, stacked ledgers, blue ghost fire, floating chains)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# SR 15 | Xueyi | The Xianzhou | female
+tag: (xueyi \(honkai: star rail\), honkai: star rail:1.1),
+face: (expressionless, cold, blank stare, closed mouth, serious), (red eyes, long eyelashes), (brown hair, purple hair, short hair, bob cut, blue hair, blunt bangs), (hair ornament, hairpin), (eyelashes)
+body: (pale skin)
+clothes: (white robe, robe, high collar, cropped jacket, wide sleeves), (bodice, corset, miniskirt, two-sided fabric), (doll joints, legs), (gauntlets, claws), (white pantyhose), (black footwear, shoes)
+pose: (straight-on), standing, hand up, (chain, puppet strings, shackles, talisman)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, cold, blank stare, closed mouth, doll-like, stern), (red eyes, long eyelashes), (dark brown hair, purple-brown hair, short hair, bob cut, blue inner hair, blunt bangs), (hair ornament, small hairpin), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and teal judge robe, high collar, cropped jacket, wide sleeves), (black and red bodice, corset, short skirt, red lining), (doll joints, ball-jointed arms and legs, puppet body), (clawed gauntlet, mechanical claws, large mechanical left arm), (white pantyhose), (black shoes, heeled shoes)
+creative pose: (from front), standing, rigid pose, hand up, claws spread, (chains, mechanical frame, puppet strings, floating shackles, red seal talismans)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 16 | Feixiao | The Xianzhou | female
+tag: (feixiao \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, grin, serious, fang), (aqua eyes, long eyelashes), (forehead mark), (white hair, very long hair, high ponytail, colored tips, gradient hair), (eyelashes)
+body: (fox ears, animal ear fluff, tan)
+clothes: (shirt, chinese clothes, wave print, high collar, sleeveless, midriff, gold trim), (long coat, white coat, coat on shoulders, fur trim, capelet), (black shorts, thigh strap, belt, gold buckle), (black footwear, greaves, fingerless gloves, arm guards)
+pose: (straight-on), standing, legs apart, holding polearm, polearm, (golden sword, sword), (lightning, storm cloud, axe)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident smile, bold grin, fierce, fearless, bright eyes, fang), (teal eyes, blue-green eyes, long eyelashes), (forehead mark, red mark), (white hair, very long hair, high ponytail, teal hair tips, gradient hair, wild bangs), (eyelashes, eyebrows)
+creative body: (fox ears, white ear fur, tan skin)
+creative clothes: (blue chinese top, wave pattern, high collar, sleeveless, cropped, midriff, gold trim), (white long coat, coat on shoulders, fur trim, gold embroidery, general's mantle), (black shorts, thigh straps, belt, gold buckle), (black boots, armored greaves, fingerless gloves, arm guards)
+creative pose: (from front), standing, heroic stance, one foot forward, holding polearm, (large axe-polearm, gold and blue blade), (golden lightning, wind gusts, storm clouds, flying axes of light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# SR 17 | Lingsha | The Xianzhou | female
+tag: (lingsha \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, light smile, half-closed eyes), (red eyes, long eyelashes), (brown hair, very long hair, blunt bangs, hime cut, ahoge, straight hair), (hair ornament, tassel, hairpin), (eyelashes)
+body: (pointy ears, dragon horns)
+clothes: (china dress, black dress, yellow dress, sleeveless, high collar, cleavage cutout, gold trim, side slit), (wide sleeves, shawl), (red gloves, single glove), (red sash, tassel, gourd), (white thighhighs, high heels, black footwear)
+pose: (straight-on), sitting, holding, censer, (gold chain, smoke, spirit, petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle smile, composed, closed mouth, half-closed eyes, graceful), (red eyes, long eyelashes), (dark brown hair, very long hair, blunt bangs, hime cut, ahoge, straight hair), (gold hair ornament, red tassel, hairpins), (eyelashes, eyebrows)
+creative body: (pointy ears, small dragon horns, fair skin)
+creative clothes: (black and gold chinese dress, sleeveless, high collar, cleavage cutout, gold embroidery, high slit), (white off-shoulder sleeves, wide sleeves, sheer shawl), (red glove, single glove), (red sash, tassels, small medicine gourds), (white thighhighs, black heels)
+creative pose: (from front), sitting, elegant posture, legs to the side, holding censer, (gold incense burner on chain, incense smoke, pink fluffy creatures, small rabbit-like smoke spirit, drifting petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 18 | Yao Guang | The Xianzhou | female
+tag: (yao guang \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, closed mouth), (blue eyes, long eyelashes), (white hair, long hair, blue hair, two-tone hair), (feather hair ornament), (eyelashes)
+clothes: (sleeveless shirt, white shirt, high collar, backless outfit, gold trim), (aqua skirt, skirt, train, side slit), (silver bracelet, chain, armlet, anklet), (high heels)
+pose: (straight-on), dancing, arm up, standing on one leg, (peacock feathers, sigil, feathers, sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (confident smile, graceful, bright eyes, closed mouth, playful, poised), (light blue eyes, long eyelashes), (white hair, long hair, dark blue curled hair, two-tone hair, curled ends), (peacock feather hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white sleeveless top, high collar, backless, fitted, gold trim), (teal skirt, peacock feather skirt, feather-eye pattern, layered train, high slit), (silver bracelets, chains, armlets, anklets), (strappy high heels)
+creative pose: (from front), dancing, arm raised, one leg lifted, skirt fanning out, (peacock feathers, glowing sigil, drifting teal feathers, light sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, adult woman, colored extremities
+
+# SR 19 | Kafka | Penacony and the factions | female
+tag: (kafka \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes, pink eyes, long eyelashes), (red hair, long hair, low ponytail, swept bangs, sidelocks), (sunglasses, eyewear on head), red lips, (eyelashes)
+clothes: (white shirt, high collar, collared shirt, harness, chest strap), (long coat, black coat, coat on shoulders, two-sided fabric, gold buttons), (black shorts, thigh strap, belt, holster), (purple pantyhose, spider web print), (purple gloves, leather gloves), (black footwear, purple footwear, thigh boots, high heels)
+pose: (straight-on), standing, looking back, hand up, (black umbrella, rain, katana, sheathed, submachine gun, thread, spider print)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, mysterious, half-closed eyes, alluring, closed mouth, composed), (purple eyes, magenta eyes, long eyelashes), (dark red hair, wine red hair, long hair, low ponytail, side-swept bangs, sidelocks), (round sunglasses, eyewear on head), red lips, (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white shirt, high collar, collared shirt, purple harness, chest straps), (black long coat, coat on shoulders, spiderweb pattern, purple lining, gold buttons), (black shorts, red thigh strap, belt, holster), (purple pantyhose, spider web pattern), (purple gloves, leather gloves), (black and purple boots, thigh boots, high heels)
+creative pose: (from front), standing, looking back, over the shoulder, one hand raised, (black umbrellas, rain, katana at hip, submachine guns, purple lightning threads, spider motif)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 20 | Black Swan | Penacony and the factions | female
+tag: (black swan \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, half-closed eyes, closed mouth), (yellow eyes, long eyelashes), (purple hair, very long hair, wavy hair, parted bangs), (purple hood, veil, star ornament, headpiece), (eyelashes)
+clothes: (purple dress, cleavage, gold trim, strapless, side slit), (black gloves, elbow gloves, bracelet), (black thighhighs, thigh strap), (high heels, black footwear), (gold chain, body chain, gem, shawl)
+pose: (straight-on), lying, reclining, holding card, card, tarot, (candle, purple fire, crystal ball, bubble)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, mysterious, alluring, half-closed eyes, closed mouth, knowing), (yellow eyes, gold eyes, long eyelashes), (lavender hair, very long hair, wavy hair, parted bangs), (purple hood, veil, sheer veil, gold star ornament, gold chain headpiece), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (purple dress, cleavage, gold trim, strapless, fitted, high slit, short front), (black gloves, elbow gloves, gold bracelets), (black thighhighs, sheer, thigh strap), (black high heels), (gold chains, body chain, purple gems, sheer shawl)
+creative pose: (from front), lying down, reclining on side, head propped on hand, holding tarot card, (tarot cards, cards fanned in air, candle, purple candle flame, crystal ball, floating memory bubbles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 21 | Acheron | Penacony and the factions | female
+tag: (acheron \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, expressionless, sad, half-closed eyes), (purple eyes, long eyelashes), (purple hair, very long hair, hair over one eye, straight hair, long bangs), (hair ornament, flower hairpin), (eyelashes)
+clothes: (white jacket, coat), (crop top, cleavage, midriff, navel, halterneck), (black shorts, belt, chain), (thigh boots, black footwear, single thigh boot, asymmetrical legwear), (black gloves, arm armor)
+pose: (straight-on), standing, holding sword, sword, holding umbrella, umbrella, (sheath, scabbard), (oil-paper umbrella, red umbrella, rain, red lightning, purple petals, red petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm expression, distant, melancholy, closed mouth, half-closed eyes, quiet), (purple eyes, long eyelashes), (dark purple hair, very long hair, hair over one eye, straight hair, long bangs), (purple hair ornament, flower hairpin), (eyelashes, eyebrows)
+creative body: (purple flame tattoo on thigh, fair skin)
+creative clothes: (white jacket, cropped coat, purple accents, coat off one shoulder, long coattail on one side), (black crop top, cleavage, midriff, navel, halter top), (black shorts, belt, chain), (black thigh boots, single thigh boot, asymmetrical legwear), (black gloves, single arm bandaged, arm armor)
+creative pose: (from front), standing, still, holding katana, holding umbrella, (long katana in sheath, chain on scabbard), (red oil-paper umbrella, rain, red lightning, purple-red petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 22 | Robin | Penacony and the factions | female
+tag: (robin \(honkai: star rail\), honkai: star rail:1.1),
+face: (open mouth, light smile), (green eyes, aqua eyes, long eyelashes), (mark under eye), (light blue hair, purple hair, blue hair, long hair, swept bangs), (flower, earrings), (eyelashes)
+body: (head wings, object behind ear, yellow halo)
+clothes: (white dress, purple dress, off shoulder, bare shoulders, layered skirt, gold trim), (purple bow, back bow), (stole, feather trim), (white gloves, half gloves, bracelet), (high heels, purple footwear, ankle strap)
+pose: (straight-on), singing, outstretched arm, (phonograph, birdcage, musical note, feathers, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (open mouth, gentle smile, bright eyes, joyful, serene), (green eyes, teal eyes, long eyelashes), (star mark under eye), (light blue hair, pale lavender-blue hair, long hair, swept bangs), (flower, ring above head, earrings), (eyelashes, eyebrows)
+creative body: (head wings, small white wings behind ears, gold halo, fair skin)
+creative clothes: (white and purple dress, off-shoulder, bare shoulders, short front long back, layered skirt, teal gradient lining, gold trim), (purple bow, large bow at back), (white fur stole, feather trim), (white gloves, short gloves, bracelets), (purple high heels, ankle straps)
+creative pose: (from front), singing, arm outstretched, other hand at chest, (gramophone, golden bird cage, floating music notes, staff lines of light, feathers, stage glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Summeretto | (white bikini, frilled shirt, navel, star necklace, choker), (blue sarong, sunflower), (bracelet, anklet), (sandals, leg ribbon) | (straight-on), sitting, holding microphone, microphone, (beach, sand, ocean, swim ring, musical note, seashell, sparkle)
+creative outfit: (white bikini, frilled top, navel, star necklace, choker), (blue sarong, sunflower, sheer wrap at hip), (bracelets, anklet), (sandals, leg ribbons) | (from front), sitting, legs to the side, holding microphone, (beach, sand, ocean, swim ring, music notes, seashells, sunlight sparkle)
+
+# SR 24 | The Dahlia | Penacony and the factions | female
+tag: (the dahlia \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes, long eyelashes), (black hair, very long hair, straight hair, parted bangs), (white hat, black hat, veil), (eyelashes)
+body: (black horns, pale skin)
+clothes: (lace dress, white dress, long sleeves, high collar, bodice, long skirt, lace gloves), (torn cape, black cape, blue cape, blue fire), (high heels, white footwear)
+pose: (straight-on), dancing, arm up, skirt, (crow, candle, graveyard, petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm smile, mysterious, half-closed eyes, closed mouth, elegant, eerie), (purple eyes, long eyelashes), (black hair, very long hair, straight hair, parted bangs), (white wide-brimmed hat, black flowers on hat, veil), (eyelashes, eyebrows)
+creative body: (black horns, pale skin)
+creative clothes: (white lace dress, long sleeves, high collar, fitted bodice, long skirt, lace gloves), (black and blue tattered cape, blue flames, burning hem), (white high heels)
+creative pose: (from front), dancing, arm raised, skirt swirling, (crows, candles, graveyard, blue fire wisps, black dahlia petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 25 | Topaz | Interastral Peace Corporation | female
+tag: (topaz \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, closed mouth), (purple eyes, blue eyes, long eyelashes), (white hair, medium hair, bob cut, streaked hair, swept bangs), (earpiece, earrings), (eyelashes)
+clothes: (white shirt, open collar, short sleeves), (red sash, red jacket, black jacket, gold trim), (black gloves, single glove, bracelet), (black shorts, thigh strap, belt, badge), (black footwear, red trim, knee boots)
+pose: (straight-on), sitting, crossed legs, leaning forward, holding coin, coin flip, (gold coin, coin, screen)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, bright, energetic, closed mouth, clever eyes, upbeat), (purple eyes, blue-purple eyes, long eyelashes), (white hair, medium hair, bob cut, red streak, swept bangs), (earpiece, small earrings), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white shirt, open collar, short sleeves, tucked in), (red sash, red and black jacket, jacket tied or draped at waist, gold trim), (black gloves, single glove, bracelet), (black shorts, thigh strap, belt, id badge), (black boots, red trim, knee boots)
+creative pose: (from front), sitting, legs crossed, leaning forward, holding coin, flipping coin, (gold coins, floating coins, holographic contract screens), (golden pig creature, numby, round warp trotter with coin-slot back)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# SR 26 | Jade | Interastral Peace Corporation | female
+tag: (jade \(honkai: star rail\), honkai: star rail:1.1),
+face: (smirk, half-closed eyes, closed mouth, serious), (blue eyes, purple eyes, long eyelashes), (pink hair, long hair, wavy hair, hair over shoulder), (witch hat, black hat, wide brim, blue butterfly, veil), (gold necklace, snake print), (eyelashes)
+body: (scales)
+clothes: (black dress, blue dress, diamond print, side slit, cleavage, bare shoulders, long skirt), (shawl), (bracelet, gold ring, armlet), (black nails), (high heels, thigh strap)
+pose: (straight-on), standing, hand up, holding gem, (tree, falling petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (sly smile, elegant, half-closed eyes, closed mouth, alluring, calculating), (blue eyes, purple-blue eyes, long eyelashes), (pink hair, long hair, wavy hair, side-swept, hair over shoulder), (black witch hat, wide brim, blue butterfly, veil), (gold necklace, snake motif), (eyelashes, eyebrows)
+creative body: (pawn-shop scales, fair skin)
+creative clothes: (black and blue dress, diamond pattern, high slit, cleavage, bare shoulders, fitted, long skirt), (sheer shawl, translucent sleeves), (jade bracelet, gold rings, gold snake armlet), (black nails), (high heels, thigh strap)
+creative pose: (from front), standing, poised, one hand raised, holding gem, (glowing green jade stone, purple serpent coiling behind, cherry blossom tree, falling petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 27 | Pearl | Interastral Peace Corporation | female
+tag: (pearl \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, serious, tareme), (purple eyes, long eyelashes), (blonde hair, very long hair, colored tips, gradient hair, straight hair), (gold tiara, gem), (eyelashes)
+clothes: (white dress, blue dress, backless outfit, bodice, layered skirt, gold trim), (detached sleeves, white sleeves, puffy sleeves), (blue cape, cape), (high heels, brown footwear)
+pose: (straight-on), jumping, midair, holding paintbrush, paintbrush, (ink, waves)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, focused, serene, closed mouth, gentle eyes, composed), (purple eyes, long eyelashes), (blonde hair, very long hair, teal hair tips, gradient hair, straight hair), (gold tiara, blue gem), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue dress, backless, fitted bodice, layered skirt, gold trim), (white detached sleeves, puffy sleeves), (blue cape, long flowing cape), (brown high heels)
+creative pose: (from front), leaping, mid-air, body arched, holding giant paintbrush, (huge ink brush swung in an arc, ink splashes, painted scroll unrolling, black ink waves)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 28 | Aglaea | Amphoreus | female
+tag: (aglaea \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, expressionless), (aqua eyes, green eyes, long eyelashes), (blonde hair, medium hair, wavy hair, curly hair), (laurel crown, yellow crown, circlet), (eyelashes)
+clothes: (dress, ancient greek clothes, chiton, gold trim, side slit, bare shoulders, train, gold belt), (gold armlet, gauntlets, gold ring), (sandals, yellow footwear, gladiator sandals)
+pose: (straight-on), floating, hand up, (thread, between fingers, fire, yellow butterfly)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, serene, regal, closed mouth, distant, composed), (aqua eyes, pale green eyes, long eyelashes), (blonde hair, golden hair, medium hair, wavy hair, short bob with curls), (gold laurel crown, leaf circlet), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white greek dress, chiton, gold trim, high slit, bare shoulders, draped cloth, long train, gold belt), (gold armlet, gold gauntlet, single armored arm, gold rings), (gold sandals, lace-up gladiator sandals)
+creative pose: (from front), floating, graceful, hand up, fingers extended, (golden thread, glowing threads between fingers, golden flame, weaving loom motif, gold butterflies)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, medium breasts, adult woman, colored extremities
+
+# SR 29 | Castorice | Amphoreus | female
+tag: (castorice \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, shy, tareme, closed mouth, sad), (purple eyes, long eyelashes), (purple hair, very long hair, low twintails, white bow, blunt bangs), (crown, pink flower), (eyelashes)
+body: (pointy ears, pale skin)
+clothes: (white dress, purple dress, cleavage, bare shoulders, layered skirt, see-through clothes, lace trim), (purple gloves, elbow gloves), (white thighhighs, lace), (high heels, white footwear)
+pose: (straight-on), standing, holding bouquet, bouquet, (blue butterfly, purple butterfly, white flower, petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, shy, soft eyes, closed mouth, melancholy, kind), (purple eyes, long eyelashes), (lavender hair, pale purple hair, very long hair, low twintails, white bows, blunt bangs), (dark thorn crown, pink flowers), (eyelashes, eyebrows)
+creative body: (pointy ears, pale skin)
+creative clothes: (white and purple dress, butterfly wing pattern, cleavage, bare shoulders, layered skirt, sheer panels, lace trim), (purple gloves, long gloves), (white thighhighs, lace), (white high heels)
+creative pose: (from front), standing, gentle pose, holding bouquet, flowers held at chest, (blue butterflies, glowing purple butterflies, white flowers, drifting petals, soft ghostly light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# SR 30 | Hysilens | Amphoreus | female
+tag: (hysilens \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, half-closed eyes), (purple eyes, long eyelashes), (black hair, very long hair, blunt bangs, hime cut, in water), (headpiece, hairclip), (eyelashes)
+body: (pale skin)
+clothes: (black bodysuit, see-through sleeves, high collar), (frills, frilled collar, cuffs), (red gloves, single glove), (black thighhighs, patterned legwear), (black footwear)
+pose: (straight-on), underwater, relaxing, (coral, bubble, fish, water, caustics)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serene, closed mouth, half-closed eyes, mysterious, cool), (purple eyes, long eyelashes), (black hair, very long hair, blunt bangs, hime cut, hair drifting in water), (white seashell headpiece, blue hairclip), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black lace bodysuit, sheer sleeves, fitted, high neck), (white frills, frilled collar and cuffs), (red glove, single glove), (black thighhighs, patterned legwear), (black boots)
+creative pose: (from front), floating underwater, body relaxed, hair spreading, (coral, bubbles, fish, light rays through water, water caustics)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 31 | Cerydra | Amphoreus | female
+tag: (cerydra \(honkai: star rail\), honkai: star rail:1.1),
+face: (open mouth, serious, smile), (aqua eyes, long eyelashes), (light blue hair, long hair, blunt bangs, straight hair), (blue crown, gem), (eyelashes)
+clothes: (black dress, bodice, gold trim), (blue cape, fur trim, white trim, capelet), (single thighhigh, black thighhighs, asymmetrical legwear), (blue footwear)
+pose: (straight-on), standing, holding sword, sword, outstretched arm, pointing forward, (chess piece, king, glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident, open mouth, commanding, proud, bright eyes, bold smile), (aqua eyes, long eyelashes), (light blue hair, long hair, blunt bangs, straight hair), (dark blue crown, gem), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark blue and black dress, chessboard pattern, fitted bodice, gold trim), (blue royal cape, white fur trim, long mantle), (single thighhigh, black thighhigh, asymmetrical legwear), (blue boots)
+creative pose: (from front), standing, commanding pose, holding sword, arm outstretched, pointing forward, (giant chess pieces, king and knight pieces looming behind, checkered floor glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 32 | Hyacine | Amphoreus | female, safe
+tag: (hyacine \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, one eye closed), (aqua eyes, long eyelashes), (pink hair, long hair, twin drills, twintails, swept bangs), (beret, white bow), (eyelashes)
+body: (feathered wings, white wings)
+clothes: (coat dress, red dress, frills, white collar, double-breasted, gold buttons, skirt), (blue ribbon, bowtie), (long sleeves, white sleeves, frilled cuffs), (white pantyhose), (black footwear, mary janes)
+pose: (straight-on), standing, waving, holding staff, (staff, sunflower), (pony \(animal\), sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smile, one eye closed, wink, cheerful, bright, sweet), (aqua eyes, long eyelashes), (pink hair, long hair, twin drills, curled twintails, swept bangs), (red beret, white bow), (eyelashes, eyebrows)
+creative body: (white feathered wings, fair skin)
+creative clothes: (red coat dress, white frills, white collar, double-breasted, gold buttons, flared skirt), (blue ribbon, neck bow), (white long sleeves, frilled cuffs), (white pantyhose), (black shoes, mary janes)
+creative pose: (from front), standing, friendly pose, waving, holding staff, (sunflower staff, long staff topped with a golden sunflower), (small winged pegasus, tiny pink flying pony, rainbow sparkles)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), adult woman, colored extremities
+
+# SR 33 | Cipher | Amphoreus | female
+tag: (cipher \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, open mouth, smirk, fang, grin), (blue eyes, slit pupils, long eyelashes), (grey hair, medium hair, messy hair), (black hood, hood), (eyelashes)
+body: (cat tail, grey tail)
+clothes: (crop top, cleavage, midriff, navel), (blue cape, gold trim, hooded cape), (fingerless gloves, bracer), (black shorts, belt, pouch), (greaves, sandals)
+pose: (straight-on), jumping, midair, holding, spyglass, (gold coin, coin, speed lines, paw print)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smile, open mouth, mischievous, fang, playful, cheeky grin), (blue eyes, slit pupils, long eyelashes), (grey hair, silver-grey hair, medium hair, messy hair), (black hood, cat ear hood, gold ornament), (eyelashes, eyebrows)
+creative body: (cat tail, grey tail, fair skin)
+creative clothes: (black crop top, cleavage, midriff, navel), (blue cape, gold trim, short hooded cape), (fingerless gloves, bracers), (black shorts, belts, pouches), (gold greaves, sandals)
+creative pose: (from front), leaping, mid-air, legs tucked, holding spyglass, (brass telescope held to eye), (gold coin, spinning coin, speed lines, cat paw prints)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 34 | Evernight | Amphoreus | female, safe
+tag: (evernight \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, closed mouth, tareme), (red eyes, long eyelashes), (purple hair, pink hair, very long hair, straight hair), (hair flower), (eyelashes)
+body: (pale skin)
+clothes: (coat dress, black dress, buttons, high collar, chain, skirt), (frills, frilled cuffs), (black gloves), (frilled socks, white socks), (ankle boots, black footwear, high heels, red footwear)
+pose: (straight-on), standing, leaning on table, (candle, red petals, mirror, candlelight, curtains)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smile, calm, mysterious, closed mouth, gentle eyes, quiet), (red eyes, long eyelashes), (lavender hair, pink hair, pale pink-lilac hair, very long hair, straight hair), (black flower hair ornament), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black coat dress, buttons, high collar, silver chain, fitted waist, flared skirt), (white frills, frilled cuffs and hem), (black gloves), (white frilled socks), (black ankle boots, red heels)
+creative pose: (from front), standing, leaning on table, one hand resting on tabletop, (candles, red petals, ornate mirror, dim candlelight, dark red curtains)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# SR 35 | Cyrene | Amphoreus | female
+tag: (cyrene \(honkai: star rail\), honkai: star rail:1.1),
+face: (happy, open mouth, smile), (purple eyes, pink eyes, long eyelashes), (pink hair, very long hair, wavy hair, floating hair), (hair ornament, feathers), (eyelashes)
+body: (pointy ears)
+clothes: (white dress, frills, cleavage cutout, layered skirt, overskirt, ribbon), (detached sleeves), (high heels, white footwear)
+pose: (straight-on), standing, outstretched arms, (pink petals, ripples, crystal)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (happy, open mouth, smile, bright eyes, radiant, joyful), (purple eyes, pink-purple eyes, long eyelashes), (pink hair, very long hair, wavy hair, flowing hair), (blue rose hair ornament, crystal feather), (eyelashes, eyebrows)
+creative body: (pointy ears, fair skin)
+creative clothes: (white dress, frills, cleavage cutout, purple and pink accents, layered skirt, sheer overskirt, ribbon ties), (detached sleeves, wide cuffs), (white high heels)
+creative pose: (from front), standing, welcoming pose, arms outstretched, (pink petals, water ripples, soft pink light, floating crystals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# SR 36 | Saber |  | female, safe
+tag: (artoria pendragon \(fate\), saber \(fate\), honkai: star rail:1.1),
+face: (serious, determined, closed mouth), (green eyes, long eyelashes), (blonde hair, braided bun, braid, ahoge, sidelocks, short bangs), (hair ribbon, blue ribbon), (eyelashes)
+clothes: (coat dress, blue dress, double-breasted, gold buttons, high collar, gold trim, breastplate, pauldrons, gauntlets), (frilled skirt, white skirt), (black scarf, scarf), (black pantyhose), (lace-up boots, black footwear, high heels, greaves)
+pose: (straight-on), standing, legs apart, sword, (planted, hilt), (light particles, swirl)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (serious expression, determined, dignified, closed mouth, calm gaze, noble), (green eyes, long eyelashes), (blonde hair, braided bun, french braid, ahoge, sidelocks, short bangs), (blue hair ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue coat dress, double-breasted, gold buttons, high collar, gold trim, silver armor plates, breastplate, pauldrons, gauntlets), (white frilled skirt, layered underskirt), (black scarf, long scarf tails), (black pantyhose), (black lace-up boots, high heels, silver greaves)
+creative pose: (from front), standing, knightly pose, feet apart, both hands on sword, (sword planted, excalibur point-down before her, gold and blue hilt), (golden light, rising light particles, wind swirl)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# SR 37 | Cocolia |  | female
+tag: (cocolia rand, honkai: star rail:1.1),
+face: (closed mouth, cold, serious, expressionless), (purple eyes, long eyelashes), (blonde hair, long hair, low ponytail, swept bangs, sidelocks), (crystal earrings, floating earring), (eyelashes)
+body: (pale skin)
+clothes: (white dress, blue dress, high collar, long dress, bodice, side slit), (green cape, medal, epaulettes, gold trim), (brooch), (black sleeves, black gloves, white footwear)
+pose: (straight-on), standing, arms at sides, (snowflakes, ice shard, glowing, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, mature female, colored extremities
+creative face: (calm expression, cold, stern, closed mouth, regal, distant), (purple eyes, long eyelashes), (blonde hair, pale gold hair, long hair, low ponytail, swept bangs, sidelocks), (purple crystal earrings, drop earrings), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (white and blue dress, high collar, ice crystal pattern, long dress, fitted bodice, side slit), (green military cape, long cape over one shoulder, gold medals, epaulette, gold trim), (ice crystal brooch), (black sleeves, black gloves, white boots)
+creative pose: (from front), standing, upright, arms at sides, (snowflakes, ice shards, cold blue glow, frost mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, mature woman, colored extremities
+
+# SR 38 | Dan Heng | Astral Express | male
+tag: (dan heng \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth), (aqua eyes), (black hair, short hair, long sidelocks), (blue eyes, red eyeliner)
+clothes: (black coat, white coat, high collar, long tail, black pants), (boots), (chinese clothes, long coat)
+pose: (straight-on), standing, holding polearm, polearm, (spear, swirl), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, aloof, closed mouth), (teal eyes), (black hair, short hair, long sidelocks), (blue eyes, red eyeliner)
+creative clothes: (black and white coat, high collar, teal accents, long tail of coat, black pants), (boots), (chinese clothes, long coat, teal trim)
+creative pose: (from front), standing, holding polearm, (spear, water swirl), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+outfit: Imbibitor Lunae | (black robe, robe, wide sleeves, gold trim, dragon horns, long hair, dragon tail) | (straight-on), standing, contrapposto, (dragon, cloud)
+creative outfit: (black and teal robes, wide sleeves, gold trim, dragon horns, long dark hair, dragon tail) | (from front), standing, regal pose, (water dragon, clouds)
+
+# SR 39 | Welt Yang | Astral Express | male
+tag: (welt yang, honkai: star rail:1.1),
+face: (light smile, mature male), (yellow eyes), (black hair, short hair, streaked hair), (brown hair)
+clothes: (white shirt, black vest, black coat, black necktie, cane), (gloves, shoes), (long coat, necktie)
+pose: (straight-on), standing, holding cane, (field, glowing), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm smile, gentle, mature), (yellow eyes), (black hair, short hair, grey streaks), (brown hair)
+creative clothes: (white shirt, black vest, black coat, black necktie, brown cane), (gloves, shoes), (long coat, necktie)
+creative pose: (from front), standing, holding cane, (gravity field, purple glow), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 40 | Caelus | Astral Express | male
+tag: (caelus \(honkai: star rail\):1.1),
+face: (closed mouth, deadpan), (yellow eyes), (grey hair, short hair, messy hair)
+clothes: (black jacket, open jacket, white shirt, belt, black pants), (gloves, boots), (black gloves)
+pose: (straight-on), standing, holding baseball bat, (sparks), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, deadpan, closed mouth), (yellow eyes), (grey hair, short hair, messy hair)
+creative clothes: (black jacket, open jacket, white shirt, belts, black pants), (gloves, boots), (black gloves)
+creative pose: (from front), standing, holding baseball bat, (star sparks), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 41 | Stelle | Astral Express | female
+tag: (stelle \(honkai: star rail\):1.1),
+face: (closed mouth, deadpan), (yellow eyes), (grey hair, long hair), (eyelashes)
+clothes: (black jacket, open jacket, white shirt, black shorts, belt), (gloves, boots), (black skirt, black gloves)
+pose: (straight-on), standing, holding baseball bat, (sparks), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, deadpan, closed mouth), (yellow eyes), (grey hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black jacket, open jacket, white shirt, black shorts, belts), (gloves, boots), (black skirt, black gloves)
+creative pose: (from front), standing, holding baseball bat, (star sparks), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# SR 42 | March 7th | Astral Express | female, safe
+tag: (march 7th \(honkai: star rail\):1.1),
+face: (smile, one eye closed), (blue eyes, pink eyes, gradient eyes), (pink hair, short hair, bob cut), (eyelashes), (single braid)
+clothes: (white jacket, blue skirt, black choker, camera, belt), (boots), (white shirt, blue jacket)
+pose: (straight-on), standing, v, holding camera, (ice crystal), looking at viewer, (holding bow \(weapon\), bow \(weapon\), ice)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, wink, bright eyes), (blue and pink eyes, gradient eyes), (pink hair, short hair, bob cut), (eyelashes, eyebrows), (single braid, blue eyes, pink eyes)
+creative clothes: (white jacket, blue skirt, black choker, camera, belts), (boots), (white shirt, blue jacket)
+creative pose: (from front), standing, peace sign, holding camera, (ice crystals), looking at viewer, (holding bow \(weapon\), ice)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 43 | Pom-Pom | Astral Express | other, safe
+tag: (pom-pom \(honkai: star rail\):1.1),
+face: (smile), (conductor)
+body: (large ears)
+clothes: (hat, uniform vest, blue vest, bowtie)
+pose: (straight-on), standing, waving, (ticket), looking at viewer
+scene: (white background, simple background), (solo, no humans, cowboy shot), colored extremities
+creative face: (cheerful expression, round eyes), (white and grey rabbit-like conductor)
+creative body: (big ears)
+creative clothes: (conductor hat, blue uniform vest, bow tie)
+creative pose: (from front), standing, waving, (train ticket), looking at viewer
+creative scene: (white background, no background), (solo, no humans, cowboy shot), colored extremities
+
+# SR 44 | Asta | Herta Space Station | female, safe
+tag: (asta \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile), (blue eyes), (pink hair, long hair, braid, hair ribbon), (eyelashes)
+clothes: (jacket, skirt, ribbon), (thighhighs, shoes)
+pose: (straight-on), standing, holding, chart, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, bright eyes), (blue eyes), (pink hair, long hair, braid, hair ribbon), (eyelashes, eyebrows)
+creative clothes: (white and black outfit, short jacket, skirt, ribbon), (thighhighs, shoes)
+creative pose: (from front), standing, holding star chart, (floating stars), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 45 | Arlan | Herta Space Station | male, safe
+tag: (arlan \(honkai: star rail\), honkai: star rail:1.1),
+face: (serious, frown), (red eyes), (white hair, short hair)
+clothes: (jacket, bandages), (boots)
+pose: (straight-on), standing, holding polearm, polearm, (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (serious expression, frown), (red eyes), (white hair, short hair), (bandaged face)
+creative clothes: (black security uniform, jacket, bandages), (boots)
+creative pose: (from front), standing, holding polearm, (purple lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# SR 46 | Gepard | Jarilo-VI (Belobog) | male
+tag: (gepard landau, honkai: star rail:1.1),
+face: (serious, closed mouth), (blue eyes), (blonde hair, short hair)
+clothes: (white armor, blue armor, cape, gold trim), (gauntlets, boots), (armor, fur trim)
+pose: (straight-on), standing, holding shield, (shield), looking at viewer, (ice)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (serious expression, dutiful, closed mouth), (blue eyes), (blonde hair, short hair)
+creative clothes: (silvermane guard uniform, white and blue armor, cape, gold trim), (gauntlets, boots), (armor, blue and white uniform, fur trim)
+creative pose: (from front), standing, holding shield, (ice shield), looking at viewer, (ice)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 47 | Sampo | Jarilo-VI (Belobog) | male
+tag: (sampo koski, honkai: star rail:1.1),
+face: (grin), (blue eyes), (dark blue hair, short hair, messy hair)
+clothes: (coat, scarf, belt, gloves), (boots), (long sleeves)
+pose: (straight-on), standing, head tilt, holding dagger, dagger, (bubble), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (sly grin, playful), (blue eyes), (dark blue hair, short hair, messy hair)
+creative clothes: (colorful patchwork coat, scarf, belts, gloves), (boots), (long sleeves)
+creative pose: (from front), standing, playful pose, holding dagger, (poison bubbles), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 48 | Pela | Jarilo-VI (Belobog) | female, safe
+tag: (pela \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, serious), (purple eyes), (white hair, short hair), (glasses), (military hat), (eyelashes)
+clothes: (white coat, blue coat, gold trim, skirt), (boots), (long sleeves)
+pose: (straight-on), standing, holding tablet pc, (ice crystal), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (calm expression, serious), (purple eyes), (white hair, short hair), (glasses), (military cap), (eyelashes, eyebrows)
+creative clothes: (silvermane uniform, white and blue coat, gold trim, skirt), (boots), (long sleeves)
+creative pose: (from front), standing, holding tablet, (ice crystals), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# SR 49 | Lynx | Jarilo-VI (Belobog) | female, safe
+tag: (lynx landau, honkai: star rail:1.1),
+face: (sleepy, half-closed eyes), (blue eyes), (pink hair, braid), (hood), (eyelashes)
+clothes: (orange jacket, white shirt), (outdoors, backpack, scarf), (boots)
+pose: (straight-on), standing, holding cup, cup, (snowflakes), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (sleepy expression, half-closed eyes), (blue eyes), (pink hair, braid), (bear-ear hood), (eyelashes, eyebrows)
+creative clothes: (orange and white outdoor outfit, large backpack, scarf), (boots)
+creative pose: (from front), standing, drowsy pose, holding mug, (snowflakes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# SR 50 | Jing Yuan | Xianzhou Luofu | male
+tag: (jing yuan, honkai: star rail:1.1),
+face: (light smile, half-closed eyes), (yellow eyes), (white hair, long hair, ponytail)
+clothes: (black armor, gold armor, red cape, high collar, robe), (gloves, boots), (armor, chinese clothes, cape, gold trim)
+pose: (straight-on), standing, holding sword, sword, (spirit, lightning), looking at viewer, (holding polearm, polearm, electricity, lion)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm smile, relaxed, half-closed eyes), (yellow eyes), (white hair, long hair, ponytail)
+creative clothes: (black and gold general's armor, red cape, high collar, long robe), (gloves, boots), (armor, black and gold armor, chinese clothes, cape, gold trim)
+creative pose: (from front), standing, holding sword, (golden lion spirit, lightning), looking at viewer, (holding polearm, electricity, lion)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 51 | Blade | Xianzhou Luofu | male
+tag: (blade \(honkai: star rail\):1.1),
+face: (expressionless, serious, closed mouth), (red eyes), (black hair, long hair, messy hair)
+clothes: (black coat, high collar), (gloves, boots), (long coat, red trim, bandaged hand)
+pose: (straight-on), standing, holding sword, (sword, red lightning), looking at viewer, (broken sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (cold expression, menacing, closed mouth), (red eyes), (black hair, long hair, messy hair)
+creative clothes: (dark blue and black coat, bandages on arms, red accents, high collar), (gloves, boots), (black coat, long coat, red trim, bandaged hands)
+creative pose: (from front), standing, holding sword, (broken red sword, red lightning), looking at viewer, (broken sword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 52 | Luocha | Xianzhou Luofu | male
+tag: (luocha \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, closed mouth), (green eyes), (blonde hair, very long hair)
+clothes: (white robe, yellow robe, long coat, gold trim), (coffin, gloves, boots), (white coat, black gloves)
+pose: (straight-on), standing, looking at viewer, (coffin)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (gentle smile, calm, closed mouth), (green eyes), (blonde hair, very long hair)
+creative clothes: (white and gold robes, long coat, gold trim), (coffin on back, gloves, boots), (white coat, black gloves)
+creative pose: (from front), standing, composed, (golden healing light), looking at viewer, (coffin)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 53 | Yanqing | Xianzhou Luofu | male, safe
+tag: (yanqing \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile), (yellow eyes), (blonde hair, short hair, high ponytail)
+clothes: (white robe, blue robe, cape, gold trim), (boots), (chinese clothes)
+pose: (straight-on), standing, holding sword, sword, (floating sword, frost), looking at viewer, (ice)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (confident smile, bright eyes), (yellow eyes), (blonde hair, short hair, high ponytail)
+creative clothes: (white and blue robes, short cape, gold trim), (boots), (chinese clothes, white and blue outfit)
+creative pose: (from front), standing, holding sword, (flying swords, frost), looking at viewer, (floating sword, ice)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# SR 54 | Qingque | Xianzhou Luofu | female, safe
+tag: (qingque \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, half-closed eyes), (green eyes), (brown hair, short hair, twintails), (eyelashes), (double bun)
+clothes: (chinese clothes, wide sleeves, gold trim), (shoes)
+pose: (straight-on), standing, head tilt, holding mahjong tile, (green light), looking at viewer, (mahjong tile)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (lazy smile, half-closed eyes), (green eyes), (brown hair, short hair, twintails), (eyelashes, eyebrows), (double bun)
+creative clothes: (green and white chinese outfit, wide sleeves, gold trim), (shoes), (chinese clothes, green and white outfit)
+creative pose: (from front), standing, playful pose, holding mahjong tiles, (green light), looking at viewer, (mahjong tile)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# SR 55 | Sushang | Xianzhou Luofu | female, safe
+tag: (sushang \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile), (yellow eyes), (black hair, long hair, ponytail), (eyelashes)
+clothes: (red armor, white armor, belt, miniskirt), (boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (determined smile, energetic), (yellow eyes), (black hair, long hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (red and white armor, sword belt, short skirt), (boots)
+creative pose: (from front), standing, holding sword, (red sword energy), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 56 | Huohuo | Xianzhou Luofu | female, safe
+tag: (huohuo \(honkai: star rail\), honkai: star rail:1.1),
+face: (nervous, tearing up), (green eyes), (green hair, twintails), (eyelashes), (long hair)
+body: (fox tail, fox ears)
+clothes: (white robe, green robe, ofuda), (talisman), (shoes)
+pose: (straight-on), standing, holding staff, staff, (spirit, talisman), looking at viewer, (ofuda)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (nervous expression, teary eyes), (green eyes), (green hair, twintails), (eyelashes, eyebrows), (long hair)
+creative body: (fox tail, fox ears)
+creative clothes: (white and green robes, paper talismans), (ghost tail talisman), (shoes), (white and green outfit)
+creative pose: (from front), standing, timid pose, holding staff, (ghostly fox spirit, talismans), looking at viewer, (ofuda, talisman)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# SR 57 | Yunli | Xianzhou Luofu | female, safe
+tag: (yunli \(honkai: star rail\), honkai: star rail:1.1),
+face: (grin), (yellow eyes), (orange hair, long hair, ponytail), (eyelashes)
+clothes: (armor, sash), (boots)
+pose: (straight-on), standing, holding sword, sword, greatsword, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident grin, bold), (yellow eyes), (orange hair, long hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (red and gold outfit, armor pieces, sash), (boots)
+creative pose: (from front), standing, holding greatsword, (flames), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 58 | Jiaoqiu | Xianzhou Luofu | male
+tag: (jiaoqiu \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, smirk), (yellow eyes), (pink hair, long hair)
+body: (fox tail, fox ears)
+clothes: (white robe, red robe, apron, wide sleeves), (shoes)
+pose: (straight-on), standing, holding ladle, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (gentle smile, sly), (yellow eyes), (pink hair, long hair)
+creative body: (fox tail, fox ears)
+creative clothes: (white and red chef robes, apron, wide sleeves), (shoes)
+creative pose: (from front), standing, holding ladle, (flames, hot pot), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 59 | Aventurine | Penacony and the factions | male
+tag: (aventurine \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile, half-closed eyes), (multicolored eyes), (blonde hair, short hair, messy hair), (sunglasses)
+clothes: (white suit, black suit, fur-trimmed coat, jewelry, peacock feathers), (gloves, shoes), (fur coat, black shirt, chain)
+pose: (straight-on), standing, holding dice, (chips \(food\), shield), looking at viewer, (holding coin, poker chip)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (confident smile, gambler, half-closed eyes), (multicolored eyes, purple and teal), (blonde hair, short hair, messy hair), (sunglasses)
+creative clothes: (white and black suit, fur-trimmed coat, gold jewelry, peacock feathers), (gloves, shoes), (fur coat, black shirt, chain)
+creative pose: (from front), standing, holding dice, (gold chips, shield), looking at viewer, (holding coin, poker chip)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 60 | Dr. Ratio | Penacony and the factions | male
+tag: (dr. ratio \(honkai: star rail\):1.1),
+face: (smug), (red eyes), (purple hair, short hair), (mask on head), (dark blue hair)
+clothes: (ancient greek clothes, bare arms, gold trim), (sandals), (white robe, toga, laurel crown)
+pose: (straight-on), standing, holding chalk, (floating book), looking at viewer, (holding book, book)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (smug expression, intellectual), (red eyes), (dark purple hair, short hair), (plaster bust mask on head), (dark blue hair)
+creative clothes: (white and gold greek-style outfit, toga drape, bare arms, gold trim), (sandals), (white robe, toga, laurel crown)
+creative pose: (from front), standing, holding chalk, (floating books), looking at viewer, (holding book)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 61 | Sunday | Penacony and the factions | male
+tag: (sunday \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile), (yellow eyes), (dark blue hair, short hair), (blue hair)
+body: (head wings, halo)
+clothes: (white suit, black suit, gold trim, cape), (gloves, shoes), (white coat, blue trim)
+pose: (straight-on), standing, holding staff, staff, (birdcage), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm smile, composed), (yellow eyes), (dark blue hair, short hair), (blue hair)
+creative body: (head wings, halo)
+creative clothes: (white and black formal suit, gold trim, cape), (gloves, shoes), (white coat, blue trim)
+creative pose: (from front), standing, holding staff, (bird cage, light), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 62 | Boothill | Penacony and the factions | male
+tag: (boothill \(honkai: star rail\), honkai: star rail:1.1),
+face: (grin, cowboy), (red eyes), (black hair, long hair), (cowboy hat)
+body: (cyborg, mechanical arms)
+clothes: (black coat, belt), (boots), (cowboy western)
+pose: (straight-on), standing, holding gun, gun, revolver, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (wild grin, cowboy), (red eyes), (black hair, long hair), (cowboy hat)
+creative body: (cyborg, mechanical arms)
+creative clothes: (black coat, red accents, belts, cybernetic arm, cybernetic legs), (boots), (cowboy western, black and pink outfit, belt)
+creative pose: (from front), standing, gunslinger pose, holding revolver, looking at viewer, (holding gun, revolver)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 63 | Gallagher | Penacony and the factions | male
+tag: (gallagher \(honkai: star rail\), honkai: star rail:1.1),
+face: (sad smile), (red eyes), (black hair, short hair, messy hair)
+clothes: (black suit, loose necktie, coat on shoulders), (shoes)
+pose: (straight-on), standing, holding, cocktail shaker, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (tired smile, cool), (red eyes), (dark hair, short hair, messy hair)
+creative clothes: (black suit, loose necktie, coat on shoulders), (shoes)
+creative pose: (from front), standing, relaxed, holding cocktail shaker, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 64 | Argenti | Penacony and the factions | male
+tag: (argenti \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile), (green eyes), (red hair, long hair)
+clothes: (white armor, gold armor, red cape, rose print), (gauntlets, boots), (armor, white cape, gold trim)
+pose: (straight-on), standing, holding polearm, polearm, (rose petals, red petals), looking at viewer, (rose)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (gentle smile, noble), (green eyes), (red hair, long hair)
+creative clothes: (white and gold knight armor, red cape, rose motif), (gauntlets, boots), (silver armor, white cape, gold trim)
+creative pose: (from front), standing, holding spear, (red rose petals), looking at viewer, (holding polearm, rose, rose petals)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 65 | Silver Wolf | Penacony and the factions | female, safe
+tag: (silver wolf \(honkai: star rail\), honkai: star rail:1.1),
+face: (smug, chewing gum), (grey eyes), (grey hair, long hair, ponytail), (eyelashes), (high ponytail)
+clothes: (black jacket, white jacket, cropped jacket, shorts, headphones), (boots), (jacket, open jacket, black shorts)
+pose: (straight-on), standing, head tilt, holding, game console, (holographic monitor), looking at viewer, (bubble)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (smug smile, gamer, bubble gum), (grey eyes), (grey hair, long hair, ponytail), (eyelashes, eyebrows), (high ponytail, chewing gum)
+creative clothes: (black and white jacket, cropped jacket, shorts, headphones), (boots), (jacket, open jacket, black shorts)
+creative pose: (from front), standing, playful pose, holding game console, (holographic screens), looking at viewer, (bubble)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 66 | Firefly | Penacony and the factions | female, safe
+tag: (firefly \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile, shy, closed mouth), (purple eyes), (grey hair, long hair, black hairband), (eyelashes), (white hair, gradient eyes)
+clothes: (white dress, green dress, short dress, long sleeves), (shoes), (black bow)
+pose: (straight-on), standing, holding cookie, (fireflies), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, shy, closed mouth), (purple eyes, teal gradient), (grey hair, long hair, black hairband), (eyelashes, eyebrows), (white hair, gradient eyes)
+creative clothes: (white and green dress, short dress, long sleeves), (shoes), (white dress, black bow)
+creative pose: (from front), standing, gentle pose, holding cookie, (fireflies), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+outfit: SAM armor | (armor, power suit, green suit, black suit, flame print) | (straight-on), standing, (fire)
+creative outfit: (huge mechanical armor, green and black power suit, flame motifs, visor) | (from front), standing, mecha pose, (flames)
+
+# SR 67 | Sparkle | Penacony and the factions | female, safe
+tag: (sparkle \(honkai: star rail\), honkai: star rail:1.1),
+face: (grin, mask), (red eyes), (black hair, twintails, colored tips), (fox mask), (eyelashes), (mask on head)
+clothes: (red kimono, black kimono, bell, ribbon), (sandals), (red dress, black dress, frills)
+pose: (straight-on), standing, head tilt, (mask, fireworks), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (mischievous grin, mask on side of head), (red eyes), (black hair, twintails, red hair tips), (fox mask), (eyelashes, eyebrows), (mask on head)
+creative clothes: (red and black kimono-style outfit, bells, ribbons), (sandals), (red and black dress, bell, frills)
+creative pose: (from front), standing, playful pose, (masks, fireworks), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 68 | Rappa | Penacony and the factions | female, safe
+tag: (rappa \(honkai: star rail\), honkai: star rail:1.1),
+face: (expressionless), (yellow eyes), (pink hair, long hair, ponytail), (eyelashes)
+clothes: (ninja, scarf, jacket), (boots)
+pose: (straight-on), standing, holding baseball bat, (sparks), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cool expression, playful), (yellow eyes), (pink hair, long hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (ninja outfit, black and pink, scarf, short jacket), (boots)
+creative pose: (from front), standing, ninja pose, holding baseball bat, (graffiti sparks), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# SR 69 | Mydei | Amphoreus | male
+tag: (mydei \(honkai: star rail\), honkai: star rail:1.1),
+face: (serious), (yellow eyes), (red hair, long hair), (scar)
+clothes: (ancient greek clothes, red cape, gold armor, pectorals), (sandals)
+pose: (straight-on), standing, holding polearm, polearm, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, fierce), (yellow eyes), (red hair, long hair), (scars)
+creative clothes: (greek warrior outfit, red cape, gold armor pieces, bare chest), (sandals)
+creative pose: (from front), standing, holding spear, (flames), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# SR 70 | Phainon | Amphoreus | male
+tag: (phainon \(honkai: star rail\), honkai: star rail:1.1),
+face: (smile), (blue eyes), (white hair, short hair)
+clothes: (armor, ancient greek clothes, cape, gold trim), (boots)
+pose: (straight-on), standing, holding sword, sword, (light particles), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (cheerful smile, heroic), (blue eyes), (white hair, short hair)
+creative clothes: (white and gold greek armor, cape, gold trim), (boots)
+creative pose: (from front), standing, holding sword, (golden light), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# SR 71 | Anaxa | Amphoreus | male
+tag: (anaxa \(honkai: star rail\), honkai: star rail:1.1),
+face: (closed mouth, eyepatch), (green eyes), (green hair, long hair)
+clothes: (hanfu, white robe, green robe, gold trim, book), (sandals), (long sleeves)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, eccentric, eyepatch), (green eyes), (light green hair, long hair)
+creative clothes: (white and green scholar robes, gold trim, books), (sandals), (long sleeves)
+creative pose: (from front), standing, holding book, (floating geometric shapes), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# SR 72 | Archer |  | male, unsure
+tag: (archer \(fate\), honkai: star rail:1.1),
+face: (serious), (grey eyes), (white hair, short hair, hair slicked back)
+body: (dark skin)
+clothes: (black bodysuit, red coat, red sash), (black armor, red sleeves)
+pose: (straight-on), standing, dual wielding, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, cynical), (grey eyes), (white hair, short hair, slicked back), (hair slicked back)
+creative body: (dark skin)
+creative clothes: (black bodysuit, red coat, red sash), (black armor, red sleeves)
+creative pose: (from front), standing, holding twin swords, looking at viewer, (dual wielding, holding sword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# SR 73 | Luka |  | male, unsure
+tag: (luka \(honkai: star rail\), honkai: star rail:1.1),
+face: (grin, boxer), (yellow eyes), (orange hair, spiked hair)
+body: (single mechanical arm)
+clothes: (boxing, hoodie)
+pose: (straight-on), fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (cheerful grin, boxer), (yellow eyes), (orange hair, spiky hair)
+creative body: (mechanical arm)
+creative clothes: (boxing gear, hoodie)
+creative pose: (from front), fighting stance, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# SR 74 | Fu Xuan |  | female, safe, unsure
+tag: (fu xuan \(honkai: star rail\), honkai: star rail:1.1),
+face: (serious), (pink eyes), (pink hair, long hair), (forehead), (eyelashes), (very long hair)
+clothes: (chinese clothes), (long sleeves, gold trim)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (serious expression, proud), (pink eyes), (pink hair, long hair), (third eye on forehead), (eyelashes, eyebrows), (very long hair)
+creative clothes: (white and purple diviner outfit, chinese style), (long sleeves, gold trim)
+creative pose: (from front), standing, holding matrix, (floating plates), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# SR 75 | Huaiyan |  | male, unsure
+tag: (huaiyan \(honkai: star rail\), honkai: star rail:1.1),
+face: (light smile), (yellow eyes), (white hair, beard)
+clothes: (blue robe, white robe), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), old man, colored extremities
+creative face: (calm smile, veteran), (yellow eyes), (white hair, beard)
+creative clothes: (blue and white general robes), (long sleeves)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), old man, colored extremities

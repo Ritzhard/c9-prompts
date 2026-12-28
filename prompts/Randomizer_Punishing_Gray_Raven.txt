@@ -1,0 +1,258 @@
+PUNISHING: GRAY RAVEN    /    21 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# PGR 01 | Lucia | Gray Raven | female, safe, unsure
+tag: (lucia \(pgr\), punishing: gray raven:1.1),
+face: (closed mouth, determined), (red eyes), (white hair, long hair, ponytail), (eyelashes)
+clothes: (black bodysuit, red bodysuit, scarf), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, determined, closed mouth), (red eyes), (white hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and red combat suit, mechanical armor pieces, scarf), (gloves, boots)
+creative pose: (from front), standing, swordswoman stance, holding katana, (red energy), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# PGR 02 | Liv | Gray Raven | female, safe, unsure
+tag: (liv \(pgr\), punishing: gray raven:1.1),
+face: (light smile, tareme, closed mouth), (blue eyes), (white hair, grey hair, long hair, braid), (eyelashes)
+body: (mechabare)
+clothes: (white bodysuit, blue bodysuit), (gloves, boots)
+pose: (straight-on), standing, own hands together, (drone), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, kind eyes, closed mouth), (blue eyes), (white hair, silver hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (mechanical parts, fair skin)
+creative clothes: (white and blue combat suit), (gloves, boots)
+creative pose: (from front), standing, gentle pose, (floating drone, healing light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# PGR 03 | Lee | Gray Raven | male, unsure
+tag: (lee \(pgr\), punishing: gray raven:1.1),
+face: (serious, closed mouth), (blue eyes), (black hair, short hair), (glasses)
+body: (mechabare)
+clothes: (black bodysuit, coat), (gloves, boots)
+pose: (straight-on), standing, fighting stance, dual wielding, (handgun), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (serious expression, calm, closed mouth), (blue eyes), (dark hair, short hair), (glasses), handsome
+creative body: (mechanical parts, fair skin)
+creative clothes: (black combat suit, coat), (gloves, boots)
+creative pose: (from front, straight on), standing, ready stance, dual wielding, (pistols), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# PGR 04 | Nanami | Ascendant | female, safe, unsure
+tag: (nanami \(pgr\), punishing: gray raven:1.1),
+face: (grin, open mouth), (pink eyes), (pink hair, long hair, twintails), (eyelashes)
+clothes: (armor, bodysuit), (gloves, boots)
+pose: (straight-on), standing, holding weapon, weapon, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, open mouth, energetic), (pink eyes), (pink hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (mechanical armor, combat suit, colourful), (gloves, boots)
+creative pose: (from front), standing, energetic pose, holding giant weapon, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, adult woman, colored extremities
+
+# PGR 05 | Bianca | Strike Hawk | female, unsure
+tag: (bianca \(pgr\), punishing: gray raven:1.1),
+face: (closed mouth, serious), (blue eyes), (white hair, long hair), (veil), (eyelashes)
+body: (mechabare)
+clothes: (white bodysuit, nun), (gloves, boots), (veil)
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serious, closed mouth), (blue eyes), (white hair, long hair), (nun veil), (eyelashes, eyebrows)
+creative body: (mechanical parts, fair skin)
+creative clothes: (white combat suit, nun-like outfit), (gloves, boots), (veil)
+creative pose: (from front), standing, archer stance, holding bow, (light arrow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 06 | Karenina | Cerberus | female, safe, unsure
+tag: (karenina \(pgr\), punishing: gray raven:1.1),
+face: (grin, fang), (yellow eyes), (orange hair, short hair, messy hair), (eyelashes)
+clothes: (armor, engineer, belt), (gloves, boots)
+pose: (straight-on), standing, holding cannon, (cannon), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (smug grin, confident, fang), (yellow eyes), (orange hair, short hair, messy hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (mechanical armor, engineer outfit, belts), (gloves, boots)
+creative pose: (from front), standing, confident pose, holding cannon, (large cannon), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, adult woman, colored extremities
+
+# PGR 07 | Kamui | Gray Raven | male, unsure
+tag: (kamui \(pgr\), punishing: gray raven:1.1),
+face: (grin, open mouth), (red eyes), (black hair, short hair, spiked hair)
+body: (mechabare)
+clothes: (black bodysuit), (gloves, boots)
+pose: (straight-on), standing, legs apart, holding sword, sword, greatsword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), toned, colored extremities
+creative face: (cheerful grin, confident, open mouth), (red eyes), (dark hair, short hair, spiky hair), handsome
+creative body: (mechanical parts, fair skin)
+creative clothes: (black combat suit, red accents), (gloves, boots)
+creative pose: (from front, straight on), standing, bold stance, holding greatsword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), athletic, adult man, colored extremities
+
+# PGR 08 | Vera | Cerberus | female, unsure
+tag: (vera \(pgr\), punishing: gray raven:1.1),
+face: (evil smile, half-closed eyes, smirk), (red eyes), (black hair, long hair), (eyelashes)
+body: (mechabare)
+clothes: (black bodysuit, cleavage), (gloves, boots)
+pose: (straight-on), standing, holding scythe, scythe, (sword), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (sadistic smile, half-closed eyes, sly), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts, fair skin)
+creative clothes: (black combat suit, cleavage), (gloves, boots)
+creative pose: (from front), standing, confident pose, holding scythe, (chain blade), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# PGR 09 | Luna | Ascendant | female, safe, unsure
+tag: (luna \(pgr\), punishing: gray raven:1.1),
+face: (expressionless, closed mouth), (red eyes), (white hair, long hair), (eyelashes)
+body: (mechabare, pale skin)
+clothes: (white dress, black dress), (gloves, high heels)
+pose: (straight-on), standing, holding sword, sword, (glowing), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cold expression, distant, closed mouth), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts, pale skin)
+creative clothes: (white and black dress), (gloves, heels)
+creative pose: (from front), standing, still, holding sword, (red corruption glow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# PGR 10 | Alpha | Ascendant | female, safe, unsure
+tag: (alpha \(pgr\), punishing: gray raven:1.1),
+face: (expressionless, serious, closed mouth), (red eyes), (white hair, long hair, ponytail), (eyelashes)
+clothes: (black bodysuit, red bodysuit, scarf), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cold expression, fierce, closed mouth), (red eyes), (white hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and red combat suit, scarf), (gloves, boots)
+creative pose: (from front), standing, swordswoman stance, holding katana, (red energy), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# PGR 11 | Qu |  | female, unsure
+tag: (qu \(pgr\), punishing: gray raven:1.1),
+face: (light smile), (yellow eyes), (black hair, long hair), (eyelashes)
+body: (mechabare)
+clothes: (china dress, gold trim)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, elegant), (yellow eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts)
+creative clothes: (chinese-style dress, gold trim)
+creative pose: (from front), standing, holding sword, (puppet beast), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 12 | Selena |  | female, unsure
+tag: (selena \(pgr\), punishing: gray raven:1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+body: (mechabare)
+clothes: (white dress, blue dress)
+pose: (straight-on), standing, singing, (musical note), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, singer), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts)
+creative clothes: (white and blue dress)
+creative pose: (from front), standing, singing pose, (music notes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 13 | Ayla |  | female, unsure
+tag: (ayla \(pgr\), punishing: gray raven:1.1),
+face: (smile), (green eyes), (blonde hair, long hair), (eyelashes)
+body: (mechabare)
+clothes: (beret)
+pose: (straight-on), standing, holding brush, (splashing), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, artist), (green eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts)
+creative clothes: (white and green outfit, beret)
+creative pose: (from front), standing, holding brush, (paint splashes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 14 | Sophia |  | female, unsure
+tag: (sophia \(pgr\), punishing: gray raven:1.1),
+face: (closed mouth, serious), (blue eyes), (grey hair, long hair), (eyelashes)
+clothes: (white bodysuit, black bodysuit)
+pose: (straight-on), standing, holding sword, sword, greatsword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serious), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and black combat suit)
+creative pose: (from front), standing, holding greatsword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 15 | Wanshi |  | male, unsure
+tag: (wanshi \(pgr\), punishing: gray raven:1.1),
+face: (closed mouth), (yellow eyes), (black hair, ponytail)
+clothes: (black bodysuit, yellow bodysuit, chinese clothes)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, cool), (yellow eyes), (black hair, ponytail)
+creative clothes: (black and gold combat suit, chinese style)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# PGR 16 | Roland |  | male, unsure
+tag: (roland \(punishing: gray raven\), punishing: gray raven:1.1),
+face: (smile, smirk), (blue eyes), (blonde hair, short hair)
+clothes: (white coat, gold trim), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, (petals), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (charming smile, sly), (blue eyes), (blonde hair, short hair)
+creative clothes: (white coat, gold trim), (long sleeves)
+creative pose: (from front), standing, holding sword, (flower petals), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# PGR 17 | Chrome |  | male, unsure
+tag: (chrome \(pgr\), punishing: gray raven:1.1),
+face: (serious), (blue eyes), (grey hair, short hair)
+clothes: (black bodysuit, white bodysuit, coat), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, greatsword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (stern expression, serious), (blue eyes), (silver hair, short hair)
+creative clothes: (black and white combat suit, coat), (long sleeves)
+creative pose: (from front), standing, holding greatsword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# PGR 18 | Camu |  | male, unsure
+tag: (camu \(punishing: gray raven\), punishing: gray raven:1.1),
+face: (grin, serious), (red eyes), (black hair, messy hair)
+clothes: (black bodysuit, chain)
+pose: (straight-on), standing, holding scythe, scythe, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (wild grin, menacing), (red eyes), (black hair, messy hair)
+creative clothes: (black combat suit, chains)
+creative pose: (from front), standing, holding scythe, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# PGR 19 | Hanying |  | female, unsure
+tag: (hanying \(pgr\), punishing: gray raven:1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (chinese clothes)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, gentle), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue chinese-style outfit)
+creative pose: (from front), standing, holding spear, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# PGR 20 | Lamia |  | female, safe, unsure
+tag: (lamia \(pgr\), punishing: gray raven:1.1),
+face: (light smile, sleepy), (blue eyes), (light blue hair, long hair), (eyelashes)
+body: (fins)
+clothes: (suit)
+pose: (straight-on), standing, holding scythe, scythe, (water), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, sleepy), (blue eyes), (light blue hair, long hair), (eyelashes, eyebrows)
+creative body: (fins)
+creative clothes: (mermaid-like combat suit)
+creative pose: (from front), standing, holding scythe, (water), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# PGR 21 | Watanabe |  | male, unsure
+tag: (watanabe \(pgr\), punishing: gray raven:1.1),
+face: (expressionless), (red eyes), (black hair, short hair)
+clothes: (black coat, scarf), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cool expression, aloof), (red eyes), (black hair, short hair)
+creative clothes: (black coat, scarf), (long sleeves)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities

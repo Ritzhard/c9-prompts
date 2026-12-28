@@ -2,10 +2,12 @@
 #
 # [Name]                           starts a section
 # file | list | colour | version   adds a prompt file to a list in that section
-# SR = Event outfit | colour       names a rarity that stands in the headings of the files
+# SPR = Signature | colour         names a rarity, mood or gender that stands in the headings of the files
 #
 # Files with the same list name share one list. If they have a version, or a rarity in
 # their headings, each person gets one card with a copy button for every version.
+# If a file has several people, such as the covers, a list takes only the prompts with its own name.
+# A file with - instead of a list name isn't shown. True random takes body features from it.
 
 [C9]
 C9_Polished_57_Player_Prompts.txt | Player cards | #2f8f5b
@@ -25,3 +27,42 @@ TCG_1_Players_001-029.txt | Players | #2f8f5b
 TCG_2_Players_030-058.txt | Players | #2f8f5b
 TCG_3_NPCs_101-137.txt | Featured NPCs | #5b8fb0
 TCG_5_Special_SPR_201-212.txt | Hidden forms | #c2942f
+
+[Glenn]
+Tasteful = Tasteful | #5b8fb0
+Flirty = Flirty | #3f9e78
+Sexy = Sexy | #c98a1f
+Spicy = Spicy | #d9682b
+Lewd = Lewd | #c8372d
+Suggestive = Suggestive | #9a86d8
+Skimpy = Skimpy | #d4488e
+Formal after hours = Formal after hours | #6b7684
+Glenn_Cover_Collection_54.txt | Beatrice | #3f5fa8
+Glenn_Cover_Collection_54.txt | Delphine | #a8324a
+Glenn_Cover_Collection_54.txt | Poppy | #d98a5a
+
+[Randomizer]
+female = Female | #d4588a
+male = Male | #3d7fc4
+other = Creatures and pairs | #7a8a3f
+outfit = Other outfits | #c98a1f
+Randomizer_Fantasy_originals.txt | Fantasy originals | #6f8f3a
+Randomizer_Fate_Grand_Order.txt | Fate/Grand Order | #3d6fb8
+Randomizer_Genshin_Impact.txt | Genshin Impact | #2f9e8f
+Randomizer_Honkai_Star_Rail.txt | Honkai: Star Rail | #7a5cc4
+Randomizer_Epic_Seven.txt | Epic Seven | #c98a1f
+Randomizer_Unicorn_Overlord.txt | Unicorn Overlord | #a5583a
+Randomizer_Honkai_Impact_3rd.txt | Honkai Impact 3rd | #4aa3d8
+Randomizer_Fire_Emblem_Heroes.txt | Fire Emblem Heroes | #c8453c
+Randomizer_Arknights.txt | Arknights | #5f6f82
+Randomizer_Azur_Lane.txt | Azur Lane | #2f7fb5
+Randomizer_Zenless_Zone_Zero.txt | Zenless Zone Zero | #d9772b
+Randomizer_Blue_Archive.txt | Blue Archive | #3fa7e0
+Randomizer_Uma_Musume.txt | Uma Musume | #e07fa6
+Randomizer_Granblue_Fantasy.txt | Granblue Fantasy | #4f6fc6
+Randomizer_Nikke.txt | Nikke | #b8344f
+Randomizer_Wuthering_Waves.txt | Wuthering Waves | #4b8f83
+Randomizer_Punishing_Gray_Raven.txt | Punishing: Gray Raven | #8a8f98
+Randomizer_Reverse_1999.txt | Reverse: 1999 | #a07a4f
+Randomizer_Wulin.txt | Wulin | #8f3f5f
+Randomizer_Body_Features.txt | -

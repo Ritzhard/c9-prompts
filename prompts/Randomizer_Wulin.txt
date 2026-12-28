@@ -1,0 +1,1026 @@
+WULIN    /    91 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# WL 01 | Hyeonjeong | Shaolin Temple | male, safe
+note: Orthodox. Abbot, Late-stage Grandmaster. Age 93, looks about 70.
+face: (closed eyes, serious), (bald:1.3), (thick beard, beard:1.3), (thick eyebrows)
+clothes: (chinese clothes, hanfu, kesa), (bead bracelet, bead necklace, beads, bracelet, prayer beads, necklace), (monk)
+pose: (straight-on), standing, hand up, holding polearm, polearm, holding, prayer beads
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, thick neck, old man, colored extremities
+creative face: (closed eyes, serious face), (no hair, bald:1.3), (thick beard, white beard, messy beard:1.3), (very thick eyebrows)
+creative clothes: (chinese clothes, hanfu, kesa), (bead bracelet, bead necklace, beads, bracelet, prayer beads, necklace), (monk)
+creative pose: (from front), standing, hand up, holding polearm, holding prayer beads
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thick neck, old man, colored extremities
+
+# WL 02 | Ilhaeng | Shaolin Temple | male
+note: Orthodox. Arhat, Early-stage Peak. Age 67, looks about 45.
+face: (closed mouth, tsurime), (brown eyes, narrowed eyes), (bald:1.3), (beard), (thick eyebrows)
+clothes: (chinese clothes, kesa, single bare shoulder), (prayer beads, bead necklace), (bandaged arm), (monk)
+pose: (straight-on), standing, hand up, open hand, holding, shakujou, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (calm expression, stern eyes), (brown eyes, narrowed eyes), (no hair, bald:1.3), (short black beard, neat beard), (thick eyebrows)
+creative clothes: (chinese clothes, orange kesa, single bare shoulder), (large prayer beads, bead necklace), (bandaged arms), (warrior monk)
+creative pose: (from front), standing, hand up, open hand, holding khakkhara, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 03 | Hyean | Shaolin Temple | male
+note: Orthodox. Elder (First-Class Inner Disciple), Mid-stage Master. Age 46, looks about 33.
+face: (light smile, tsurime), (brown eyes, half-closed eyes), (bald:1.3)
+clothes: (chinese clothes, grey robe, kesa), (prayer beads, bead bracelet), (monk)
+pose: (straight-on), standing, outstretched arm, open hand, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, tall, colored extremities
+creative face: (polite smile, sharp eyes), (dark brown eyes, half-closed eyes), (no hair, bald:1.3), (clean-shaven), (thin eyebrows)
+creative clothes: (chinese clothes, gray monk robe, brown kesa), (wooden prayer beads, bead bracelet), (monk)
+creative pose: (from front), standing, outstretched arm, open hand, holding wooden staff, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, tall, colored extremities
+
+# WL 04 | Seungheo | Shaolin Temple | male
+note: Orthodox. Third-Class Inner Disciple, Late-stage Master. Age 21, looks about 21.
+face: (determined), (yellow eyes), (bald:1.3), (thick eyebrows)
+clothes: (chinese clothes, sleeveless, robe, clothes around waist), (prayer beads, bracelet), (bandaged hand), (monk)
+pose: (straight-on), standing, fighting stance, open hand, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, toned, thick neck, colored extremities
+creative face: (determined expression, bright eyes), (amber eyes), (no hair, bald:1.3), (thick eyebrows)
+creative clothes: (chinese clothes, sleeveless monk training clothes, ochre robe tied at waist), (prayer bead bracelet), (bandaged hands), (monk)
+creative pose: (from front), standing, fighting stance, fist forward, open palm, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, toned, thick neck, young man, colored extremities
+
+# WL 05 | Do Heo-jin | Wudang Sect | male
+note: Orthodox. Sect Leader, Late-stage Grandmaster. Age 93, looks about 55.
+face: (closed mouth), (grey eyes), (black hair, streaked hair, long hair, topknot), (goatee, mustache), (thick eyebrows)
+clothes: (chinese clothes, hanfu, white robe, blue robe, wide sleeves, yin yang), (hair ornament, hairpin), (sheathed, sword)
+pose: (straight-on), standing, arms behind back, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, broad shoulders, mature male, colored extremities
+creative face: (calm expression, steady gaze), (dark gray eyes), (black hair, gray streaks, long hair, topknot), (long goatee, mustache), (thick eyebrows)
+creative clothes: (chinese clothes, white and blue taoist robe, wide sleeves, yin yang symbol), (hair crown, jade hairpin), (sheathed sword at hip), (taoist)
+creative pose: (from front), standing, hands behind back, composed posture, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, broad shoulders, mature male, colored extremities
+
+# WL 06 | Mo Yun | Wudang Sect | male
+note: Orthodox. Warden, Mid-stage Peak. Age 121, looks about 50.
+face: (serious, half-closed eyes), (black eyes), (grey hair, short hair, topknot), (beard, stubble), (thick eyebrows, scar on cheek)
+clothes: (chinese clothes, robe, sleeves rolled up), (bracer, forearms), (warrior)
+pose: (straight-on), standing, legs apart, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (stoic expression, heavy-lidded eyes), (black eyes), (gray hair, short hair, topknot), (short gray beard, thick stubble), (very thick eyebrows, scar on cheek)
+creative clothes: (chinese clothes, dark blue taoist robe, sleeves rolled up), (iron bracers, bare forearms), (warrior)
+creative pose: (from front), standing, wide stance, palm strike, open hand thrust forward, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, burly, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 07 | Dojeong | Wudang Sect | male
+note: Orthodox. Elder, Late-stage Master. Age 65, looks about 41.
+face: (closed mouth, tareme), (brown eyes), (black hair, long hair, single hair bun, hair stick), (mustache, goatee)
+clothes: (chinese clothes, robe, white robe, wide sleeves), (pendant), (wooden sword)
+pose: (straight-on), standing, holding sword, sword, arm behind back, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, mature male, colored extremities
+creative face: (patient expression, gentle eyes), (brown eyes), (black hair, long hair, top bun, hair stick), (thin mustache, long thin goatee), (thin eyebrows)
+creative clothes: (chinese clothes, light blue taoist robe, white inner robe, wide sleeves), (yin yang pendant), (wooden sword), (taoist)
+creative pose: (from front), standing, holding wooden sword, sword pointed down, one hand behind back, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, tall, mature male, colored extremities
+
+# WL 08 | Mo Ran | Wudang Sect | female
+note: Orthodox. First-Class Inner Disciple, Late-stage First-Rate. Age 19, looks about 19.
+face: (serious), (blue eyes), (eyelashes), (black hair, long hair, high ponytail, hair ribbon), (blunt bangs), (sidelocks)
+clothes: (chinese clothes, hanfu, white robe, blue robe, long sleeves, blue sash), (hairpin, tassel), (sheathed, sword)
+pose: (straight-on), standing, hand on hilt, planted, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, calm eyes), (dark blue eyes), (eyelashes, eyebrows), (black hair, long hair, high ponytail, hair ribbon), (straight bangs), (short sidelocks)
+creative clothes: (chinese clothes, white and blue taoist robe, fitted sleeves, blue sash), (simple hairpin, tassel), (sheathed sword at hip)
+creative pose: (from front, straight on), standing, hand on hilt, feet planted, steady stance, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 09 | Kang Baekho | Mount Hua Sect | male
+note: Orthodox. Sect Leader, Late-stage Peak. Age 154, looks about 40.
+face: (grin, tsurime), (yellow eyes), (white hair, streaked hair, long hair, messy hair, half updo), (stubble), (nose)
+clothes: (chinese clothes, black hanfu, plum blossom print, open collar), (fur trim, white capelet, tiger print), (sword, sheathed, tassel)
+pose: (straight-on), standing, hand on hilt, unsheathing, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, tall, broad shoulders, mature male, colored extremities
+creative face: (confident grin, fierce eyes), (golden eyes, sharp eyes), (white hair, black streaks, long hair, wild hair, half updo), (short stubble), (sharp eyebrows, scar across nose)
+creative clothes: (chinese clothes, black hanfu, plum blossom print, crimson trim, open collar), (white fur mantle, tiger print), (sword at hip, plum blossom tassel), (swordsman)
+creative pose: (from front), standing, hand on hilt, unsheathing, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, tall, broad shoulders, mature male, colored extremities
+
+# WL 10 | Jin Mu-seong | Mount Hua Sect | male
+note: Orthodox. Elder, Early-stage Peak. Age 87, looks about 50.
+face: (serious), (brown eyes), (black hair, streaked hair, short hair, hair slicked back), (beard, stubble), (thick eyebrows, scar across eye, scar on face)
+body: (scar)
+clothes: (chinese clothes, black hanfu, embroidery, plum blossom print), (bracer, shoulder guard), (sheathed, sword)
+pose: (straight-on), standing, holding sword, sword, pointing at viewer, glowing sword
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, mature male, colored extremities
+creative face: (grim expression, battle-hardened eyes), (dark brown eyes), (black hair, gray streaks, short hair, swept back), (short beard, stubble), (thick eyebrows, scar over eye, scars on face)
+creative body: (scarred)
+creative clothes: (chinese clothes, black hanfu, plum blossom embroidery, worn and patched), (bracers, shoulder guard), (two swords at hip), (swordsman)
+creative pose: (from front), standing, holding sword, sword pointing at viewer, glowing blade, sword qi
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, mature male, colored extremities
+
+# WL 11 | Hwa Ryeong | Mount Hua Sect | female
+note: Orthodox. Elder, Mid-stage Grandmaster. Age 53, looks about 38.
+face: (serious, tsurime), (pink eyes, narrowed eyes, red eyeliner), (eyelashes), (black hair, long hair, single hair bun, hair ornament), (parted bangs), (long sidelocks)
+clothes: (chinese clothes, black hanfu, red sash), (hairpin, tassel earrings), (sheathed, sword)
+pose: (straight-on), standing, crossed arms, holding sword, sword
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (stern expression, cold eyes), (pink eyes, narrowed eyes, red eyeliner), (eyelashes, eyebrows), (black hair, long hair, tight high bun, plum blossom hair ornament), (parted bangs), (long sidelocks)
+creative clothes: (chinese clothes, black hanfu, pink plum blossom print, red sash), (plum blossom hairpin, tassel earrings), (sheathed sword at hip)
+creative pose: (from front, straight on), standing, arms crossed, holding sheathed sword, looking down at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 12 | Baek Rin | Mount Hua Sect | female
+note: Orthodox. Second-Class Inner Disciple, Late-stage Master. Age 18, looks about 18.
+face: (closed mouth), (purple eyes, glowing eyes), (eyelashes), (white hair, streaked hair, long hair, low ponytail), (blunt bangs), (long sidelocks)
+clothes: (chinese clothes, black hanfu, purple trim), (hair ornament), (sheathed, sword, tassel)
+pose: (straight-on), standing, hand up, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, knowing eyes), (purple eyes, glowing eyes), (eyelashes, eyebrows), (white hair, purple streaks, long hair, low ponytail), (blunt bangs), (long sidelocks), (static sparks in hair)
+creative clothes: (chinese clothes, black hanfu, white plum blossom print, purple trim), (plum blossom hair ornament), (sheathed sword at hip, plum blossom tassel)
+creative pose: (from front, straight on), standing, hand up, purple lightning crackling around hand, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 13 | Jeongsu | Emei Sect | female
+note: Orthodox. Abbess, Late-stage Grandmaster. Age 96, looks about 55.
+face: (closed mouth, closed eyes, light smile), (grey eyes), (eyelashes), (grey hair, long hair, single hair bun, hairpin), (forehead), wrinkled skin
+clothes: (chinese clothes, hanfu, white robe, wide sleeves), (prayer beads, bead bracelet), (whisk)
+pose: (straight-on), standing, holding whisk
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (serene expression, closed eyes, gentle smile), (gray eyes), (eyelashes, eyebrows), (gray hair, long hair, simple bun, wooden hairpin), (no bangs, forehead), light wrinkles, (eyes closed)
+creative clothes: (chinese clothes, white taoist robe, teal trim, wide sleeves), (prayer beads, bead bracelet), (horsetail fly whisk)
+creative pose: (from front, straight on), standing, holding fly whisk, other hand raised in blessing
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 14 | Yeonsim | Emei Sect | female
+note: Orthodox. Elder, Mid-stage Grandmaster. Age 68, looks about 45.
+face: (closed mouth, half-closed eyes, light smile), (aqua eyes), (eyelashes), (black hair, long hair, single hair bun, hairpin), (swept bangs), (long sidelocks)
+clothes: (chinese clothes, hanfu, white robe, lotus print), (bracelet), (sword, sheathed)
+pose: (straight-on), standing, hand up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (serene expression, half-closed eyes, soft smile), (teal eyes), (eyelashes, eyebrows), (black hair, long hair, low bun, lotus hairpin), (side-swept bangs), (long sidelocks)
+creative clothes: (chinese clothes, teal hanfu, white outer robe, lotus pattern), (jade bracelet), (thin sword at hip)
+creative pose: (from front, straight on), standing, hand up, two fingers extended, glowing fingertips, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 15 | So Mun | Emei Sect | female
+note: Orthodox. Elder, Late-stage Master. Age 41, looks about 31.
+face: (expressionless), (black eyes, tsurime), (eyelashes), (black hair, long hair, low ponytail, hair pulled back), (parted bangs), (sidelocks)
+clothes: (chinese clothes, white hanfu, long sleeves, aqua sash), (hairpin), (sword)
+pose: (straight-on), standing, holding sword, sword, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cold expression, precise eyes), (dark eyes, tsurime), (eyelashes, eyebrows), (black hair, long hair, low ponytail, hair pulled back), (center-parted bangs), (short sidelocks)
+creative clothes: (chinese clothes, white hanfu, light fabric, fitted sleeves, teal sash), (thin silver hairpin), (thin sword)
+creative pose: (from front, straight on), standing, holding sword, blade angled low, graceful stance, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 16 | Mae Gyo | Emei Sect | female
+note: Orthodox. First-Class Inner Disciple, Late-stage First-Rate. Age 19, looks about 19.
+face: (closed mouth), (brown eyes), (eyelashes), (black hair, long hair, single braid, hair over shoulder, hair ribbon), (blunt bangs)
+clothes: (chinese clothes, white hanfu, aqua sash), (hair ornament), (sword, sheathed)
+pose: (straight-on), standing, folded, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (composed expression, clear eyes), (brown eyes), (eyelashes, eyebrows), (black hair, long hair, single braid, hair over shoulder, hair ribbon), (blunt bangs)
+creative clothes: (chinese clothes, white training hanfu, teal sash), (small plum blossom hair ornament), (light sword at hip)
+creative pose: (from front, straight on), standing, hands folded, poised posture, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 17 | Bong Hyeon-u | Qingcheng Sect | male
+note: Orthodox. Sect Leader, Mid-stage Grandmaster. Age 82, looks about 48.
+face: (smile), (green eyes), (black hair, streaked hair, long hair, low ponytail), (mustache, goatee)
+clothes: (chinese clothes, green hanfu, feather print, wide sleeves), (feather hair ornament), (leg wrap)
+pose: (straight-on), standing, tiptoes, wide sleeves, wind, falling feathers, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, tall, mature male, colored extremities
+creative face: (confident smile, quick eyes), (green eyes), (black hair, gray streaks, long hair, low ponytail), (thin mustache, neat goatee), (sharp eyebrows)
+creative clothes: (chinese clothes, green hanfu, light fabric, feather print, flowing sleeves), (feather hair ornament), (leg wraps), (martial artist)
+creative pose: (from front), standing, on tiptoes, billowing sleeves, wind, falling feathers, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, slim, tall, mature male, colored extremities
+
+# WL 18 | Un Hak | Qingcheng Sect | male
+note: Orthodox. Hall Master, Late-stage Master. Age 57, looks about 38.
+face: (closed mouth), (brown eyes), (black hair, streaked hair, medium hair, hair pulled back), (stubble)
+clothes: (chinese clothes, hanfu, embroidery, robe), (sash), (sword, sheathed)
+pose: (straight-on), standing on one leg, spread arms, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (calm expression, measured eyes), (brown eyes), (dark hair, white streak, medium hair, tied back), (stubble), (thin eyebrows)
+creative clothes: (chinese clothes, teal hanfu, white crane embroidery, layered robes), (sash), (thin sword at hip), (martial artist)
+creative pose: (from front), standing on one leg, crane stance, arms spread, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, slender, colored extremities
+
+# WL 19 | Na Yeon | Qingcheng Sect | male
+note: Orthodox. Elder, Mid-stage Master. Age 34, looks about 29.
+face: (serious), (green eyes), (black hair, short ponytail, swept bangs)
+clothes: (chinese clothes, embroidery, long sleeves, leg wrap), (tube)
+pose: (straight-on), standing, leaning forward, holding letter, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (focused expression, alert eyes), (dark green eyes), (black hair, short ponytail, swept bangs), (clean-shaven), (sharp eyebrows)
+creative clothes: (chinese clothes, dark green courier clothes, swallow embroidery, fitted sleeves, leg wraps), (message tube on back), (courier)
+creative pose: (from front), standing, mid-step, leaning forward, holding sealed letter, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, athletic, colored extremities
+
+# WL 20 | Shim Ye | Qingcheng Sect | male
+note: Orthodox. First-Class Inner Disciple, Mid-stage First-Rate. Age 19, looks about 19.
+face: (grin), (brown eyes), (black hair, short hair, messy hair)
+clothes: (chinese clothes, green hanfu, short sleeves, leg wrap), (short sword, sheathed), (bandaged hand)
+pose: (straight-on), standing, leaning forward, running, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (eager grin, bright eyes), (light brown eyes), (black hair, short hair, messy hair, windswept), (thin eyebrows)
+creative clothes: (chinese clothes, light green hanfu, short sleeves, leg wraps), (short sword at hip), (bandaged hands), (martial artist)
+creative pose: (from front), standing, knees bent, leaning forward, ready to run, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, athletic, young man, colored extremities
+
+# WL 21 | Na Cheon-won | Kunlun Sect | male
+note: Orthodox. Sect Leader, Late-stage Grandmaster. Age 112, looks about 58.
+face: (serious, closed mouth, tsurime), (blue eyes), (grey hair, long hair, topknot), (beard, mustache), (thick eyebrows)
+clothes: (chinese clothes, white hanfu, blue trim, cloak, fur trim, fur collar), (hair ornament), (sword, sheathed)
+pose: (straight-on), standing, hands in opposite sleeves, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, broad shoulders, mature male, colored extremities
+creative face: (stern expression, closed mouth, cold eyes), (pale blue eyes), (gray hair, long hair, topknot), (long gray beard, mustache), (thick eyebrows)
+creative clothes: (chinese clothes, white hanfu, pale blue trim, fur-lined cloak, fur collar), (hair crown), (sword at hip), (taoist)
+creative pose: (from front), standing, hands in opposite sleeves, motionless, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, broad shoulders, mature male, colored extremities
+
+# WL 22 | Baek Sang | Kunlun Sect | male
+note: Orthodox. Grand Elder, Early-stage Peak. Age 139, looks about 60.
+face: (downcast eyes), (blue eyes), (white hair, very long hair, messy hair), (beard)
+clothes: (chinese clothes, white hanfu, fur trim, capelet), (sword)
+pose: (straight-on), standing, hand on hilt
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, broad shoulders, thick neck, mature male, colored extremities
+creative face: (brooding expression, downcast eyes), (ice blue eyes), (white hair, very long hair, unkempt hair), (long white beard, messy beard), (frost on eyebrows)
+creative clothes: (chinese clothes, faded white hanfu, frayed edges, fur mantle), (frost-covered sheathed sword), (hermit)
+creative pose: (from front), standing, head bowed, sword tip down, hands resting on pommel
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 23 | Hyeonya | Kunlun Sect | male
+note: Orthodox. Elder, Mid-stage Grandmaster. Age 76, looks about 45.
+face: (grin, tsurime), (blue eyes), (black hair, short hair, spiked hair), (beard), (thick eyebrows, scar on chin)
+clothes: (chinese clothes, blue hanfu, fur collar, sleeves rolled up), (bandaged arm), (sword on back), (warrior)
+pose: (straight-on), standing, cracking knuckles, fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (fearless grin, sharp eyes), (dark blue eyes), (black hair, short hair, spiked hair), (short beard), (thick eyebrows, scar on chin)
+creative clothes: (chinese clothes, dark blue hanfu, white fur collar, sleeves rolled up), (bandaged arms), (sword on back), (warrior)
+creative pose: (from front), standing, cracking knuckles, ready stance, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 24 | Han Ok | Kunlun Sect | female
+note: Orthodox. First-Class Inner Disciple, Early-stage Master. Age 21, looks about 21.
+face: (closed mouth), (blue eyes, half-closed eyes), (white eyelashes), (white hair, blue hair, long hair, straight hair), (blunt bangs), (long sidelocks)
+clothes: (chinese clothes, white hanfu, blue trim, fur collar, fur-trimmed sleeves), (snowflake hair ornament), (sheathed, sword)
+pose: (straight-on), standing, hand up, in palm, breath, snowflakes, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, cool eyes), (light blue eyes, half-opened eyes), (white eyelashes, eyebrows), (white hair, blue inner hair, long hair, straight hair), (blunt bangs), (long sidelocks), (frost in hair)
+creative clothes: (chinese clothes, white hanfu, pale blue trim, fur collar, fur-trimmed sleeves), (snowflake hair ornament), (sheathed sword at hip)
+creative pose: (from front, straight on), standing, hand up, frost forming in palm, cold breath, snowflakes, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 25 | Pung Yo-jin | Diancang Sect | male
+note: Orthodox. Sect Leader, Late-stage Grandmaster. Age 88, looks about 42.
+face: (smile, tsurime), (blue eyes), (black hair, blue streaks, long hair, high ponytail)
+clothes: (chinese clothes, blue hanfu, white sash, wide sleeves), (sword)
+pose: (straight-on), standing, holding sword, sword, motion blur, motion lines, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, mature male, colored extremities
+creative face: (sharp smile, keen eyes), (light blue eyes), (black hair, blue streaks, long hair, high ponytail), (clean-shaven), (sharp eyebrows)
+creative clothes: (chinese clothes, light blue hanfu, wind pattern, white sash, flowing sleeves), (slender straight sword), (swordsman)
+creative pose: (from front), standing, holding sword, rapid thrusts, motion blur, motion lines, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, slim, mature male, colored extremities
+
+# WL 26 | Chu Sang | Diancang Sect | female
+note: Orthodox. Elder, Early-stage Grandmaster. Age 71, looks about 40.
+face: (smirk), (yellow eyes), (eyelashes), (brown hair, short hair, bob cut), (swept bangs), (sidelocks), freckles
+clothes: (chinese clothes, blue hanfu, short sleeves, leg wrap), (fingerless gloves), (short sword, sheathed)
+pose: (straight-on), standing, toes, hand on own hip, short sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, mature female, colored extremities
+creative face: (playful smirk, quick eyes), (amber eyes), (eyelashes, eyebrows), (light brown hair, short hair, bob cut), (swept bangs), (short sidelocks), freckles
+creative clothes: (chinese clothes, blue hanfu, short sleeves, wind pattern, leg wraps), (fingerless gloves), (twin short swords at hip)
+creative pose: (from front, straight on), standing, light on toes, hand on own hip, twirling short sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), small breasts, mature woman, colored extremities
+
+# WL 27 | Yeomha | Diancang Sect | male
+note: Orthodox. Elder, Late-stage Master. Age 54, looks about 37.
+face: (expressionless), (red eyes), (black hair, low ponytail), (beard), (thick eyebrows)
+clothes: (chinese clothes, blue hanfu, white sash), (sword, sheathed)
+pose: (straight-on), standing, holding staff, staff, pointing, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (neutral expression, patient eyes), (dark red eyes), (black hair, low ponytail), (short trimmed beard), (thick eyebrows)
+creative clothes: (chinese clothes, plain blue hanfu, white sash), (thin sword at hip), (bamboo instructor rod), (instructor)
+creative pose: (from front), standing, holding bamboo rod, pointing, instructing, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, colored extremities
+
+# WL 28 | Yuk Seong | Diancang Sect | male
+note: Orthodox. First-Class Inner Disciple, Late-stage First-Rate. Age 19, looks about 19.
+face: (grin), (blue eyes), (black hair, streaked hair, short hair, messy hair)
+clothes: (chinese clothes, hanfu), (arm wrap), (sword)
+pose: (straight-on), standing, holding sword, sword, afterimage, wind, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (confident grin, lively eyes), (sky blue eyes), (black hair, blue streak, short hair, messy hair, windswept), (sharp eyebrows)
+creative clothes: (chinese clothes, light blue sleeveless hanfu, wind pattern, lightweight), (arm wraps), (needle-like thin sword), (swordsman)
+creative pose: (from front), standing, holding sword, sword pointed forward, afterimage, swirling wind, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, lean, young man, colored extremities
+
+# WL 29 | Hong Sun-il | Beggar Sect | male, safe
+note: Orthodox. Chief Beggar, Late-stage Grandmaster. Age 91, looks about 68.
+face: (smile, laughing), (brown eyes), (white hair, messy hair, topknot), (stubble, beard)
+clothes: (chinese clothes, brown robe, torn clothes), (gourd), (staff)
+pose: (straight-on), standing, staff, holding gourd, drinking, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, skinny, old man, colored extremities
+creative face: (jolly expression, squinting smile, laughing), (brown eyes), (white hair, messy hair, thinning hair, topknot), (white stubble, patchy beard), (bushy white eyebrows)
+creative clothes: (chinese clothes, brown patched robes, torn clothes, ragged), (gourd at hip), (green bamboo staff), (beggar)
+creative pose: (from front), standing, leaning on staff, holding gourd, drinking, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thin, short, old man, colored extremities
+
+# WL 30 | Cheolgu | Beggar Sect | male
+note: Orthodox. Elder, Mid-stage Grandmaster. Age 76, looks about 50.
+face: (serious), (black eyes), (grey hair, undercut, topknot), (stubble), (thick eyebrows)
+clothes: (chinese clothes, grey robe, rags), (object behind ear)
+pose: (straight-on), standing, holding scroll, scroll, reading, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, mature male, colored extremities
+creative face: (serious expression, watchful eyes), (dark eyes), (gray hair, undercut, short topknot), (stubble), (heavy eyebrows, thick eyebrows)
+creative clothes: (chinese clothes, gray patched robes, layered rags), (scrolls under arm), (calligraphy brush behind ear, ink-stained fingers), (beggar)
+creative pose: (from front), standing, holding scroll, reading, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, stocky, mature male, colored extremities
+
+# WL 31 | Na Sam | Beggar Sect | male
+note: Orthodox. Elder, Late-stage Master. Age 58, looks about 38.
+face: (grin), (black eyes), (black hair, short hair, messy hair), (stubble), (thick eyebrows, nose, scar on cheek)
+body: (scar)
+clothes: (chinese clothes, grey robe, sleeveless, torn clothes), (rope belt, bowl), (wooden staff)
+pose: (straight-on), standing, clenched hand, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, colored extremities
+creative face: (rough grin, scarred face), (dark eyes), (black hair, short hair, unkempt hair), (stubble), (thick eyebrows, crooked nose, scar on cheek)
+creative body: (scarred)
+creative clothes: (chinese clothes, gray patched robes, sleeveless, torn clothes), (rope belt, chipped bowl at belt), (short wooden staff), (beggar, brawler)
+creative pose: (from front), standing, staff resting on shoulder, fist raised, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, colored extremities
+
+# WL 32 | So Chil | Beggar Sect | male
+note: Orthodox. Disciple, Late-stage First-Rate. Age 18, looks about 18.
+face: (tsurime), (brown eyes), (black hair, short hair, messy hair, ahoge), (dirty face)
+clothes: (chinese clothes, brown robe, torn sleeves), (staff)
+pose: (straight-on), standing, holding staff, staff, temple, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (curious expression, observant sharp eyes), (dark brown eyes), (black hair, short hair, messy hair, ahoge), (thin eyebrows, dirt on face)
+creative clothes: (chinese clothes, brown patched robes, torn sleeves), (bamboo staff), (beggar)
+creative pose: (from front), standing, holding bamboo staff, finger to temple, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, young man, colored extremities
+
+# WL 33 | Namgung Seong-jin | Namgung Family | male
+note: Orthodox. Family Head, Early-stage Grandmaster. Age 62, looks about 42.
+face: (serious, tsurime), (blue eyes), (black hair, streaked hair, long hair, topknot), (beard)
+clothes: (chinese clothes, blue hanfu, gold trim, family crest), (hair ornament), (sword, sheathed)
+pose: (straight-on), standing, hand on hilt, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, broad shoulders, mature male, colored extremities
+creative face: (stern expression, cold controlled eyes), (dark blue eyes), (black hair, gray streaks, long hair, strict topknot), (short trimmed beard), (sharp eyebrows, sharp jaw)
+creative clothes: (chinese clothes, dark navy blue hanfu, gold trim, family crest on chest), (gold hair crown), (ornate sword at hip), (nobleman, swordsman)
+creative pose: (from front), standing, hand on sword hilt, rigid posture, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, broad shoulders, mature male, colored extremities
+
+# WL 34 | Namgung Tae-yoon | Namgung Family | male, safe
+note: Orthodox. Supreme Elder, Mid-stage Peak. Age 198, looks about 60.
+face: (serious), (blue eyes, narrowed eyes), (white hair, long hair, hair pulled back), (beard, mustache)
+clothes: (chinese clothes, blue hanfu, gold trim, robe, family crest), (sword, scabbard)
+pose: (straight-on), standing, hand on hilt, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, thick neck, old man, colored extremities
+creative face: (grim expression, haunted eyes), (dark blue eyes, narrowed eyes), (white hair, long hair, tied back), (long white beard, mustache), (thick white eyebrows)
+creative clothes: (chinese clothes, dark navy blue hanfu, gold trim, heavy outer robe, family crest), (old sword, worn scabbard), (elder, swordsman)
+creative pose: (from front), standing, hands resting on sword pommel, sword tip down, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, thick neck, old man, colored extremities
+
+# WL 35 | Namgung Hyeon-do | Namgung Family | male
+note: Orthodox. Hall Elder, Late-stage Grandmaster. Age 79, looks about 48.
+face: (serious, scowl), (blue eyes), (black hair, temple, short hair, hair slicked back), (mustache), (thick eyebrows, furrowed brow)
+clothes: (chinese clothes, blue hanfu, gold trim, tasuki, family crest), (sword)
+pose: (straight-on), standing, crossed arms, holding sword, sword
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, mature male, colored extremities
+creative face: (harsh expression, scowl, judging eyes), (dark blue eyes), (black hair, gray temples, short hair, swept back), (thin mustache), (thick eyebrows, furrowed brow)
+creative clothes: (chinese clothes, navy blue hanfu, gold trim, sleeves tied back, family crest), (training sword), (swordsman, instructor)
+creative pose: (from front), standing, arms crossed, holding sword, looking down at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, mature male, colored extremities
+
+# WL 36 | Namgung So-hye | Namgung Family | female
+note: Orthodox. Direct Heir, Early-stage Master. Age 24, looks about 24.
+face: (determined), (blue eyes), (eyelashes), (black hair, long hair, high ponytail, hair ornament), (parted bangs), (long sidelocks)
+clothes: (chinese clothes, blue hanfu, gold trim, family crest, long sleeves), (hairpin, tassel earrings), (sword, sheathed)
+pose: (straight-on), standing, holding sword, sword, salute, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (determined expression, proud eyes), (dark blue eyes), (eyelashes, eyebrows), (black hair, long hair, high ponytail, gold hair ornament), (parted bangs), (long sidelocks)
+creative clothes: (chinese clothes, navy blue hanfu, gold trim, family crest, fitted sleeves), (gold hairpin, tassel earrings), (ornate sword at hip)
+creative pose: (from front, straight on), standing, holding sword, sword raised in salute, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 37 | Jegal Mun-seong | Jegal Family | male
+note: Orthodox. Family Head, Late-stage Grandmaster. Age 94, looks about 55.
+face: (light smile, half-closed eyes), (grey eyes), (black hair, streaked hair, long hair, topknot, hat), (beard)
+clothes: (chinese clothes, hanfu, white robe, wide sleeves), (pendant), (feather fan)
+pose: (straight-on), standing, holding fan, hand fan, covering own mouth, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, mature male, colored extremities
+creative face: (gentle smile, half-closed eyes, knowing look), (gray eyes), (black hair, gray streaks, long hair, topknot, scholar cap), (long thin beard), (thin eyebrows)
+creative clothes: (chinese clothes, white scholar robes, wide sleeves, gray trim), (jade pendant), (feather fan), (strategist, scholar)
+creative pose: (from front), standing, holding feather fan, fan covering mouth, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, tall, mature male, colored extremities
+
+# WL 38 | Jegal Hwan | Jegal Family | male
+note: Orthodox. Supreme Strategist, Mid-stage Grandmaster. Age 89, looks about 52.
+face: (closed mouth, tsurime), (grey eyes), (grey hair, long hair, low ponytail), (beard), (thick eyebrows, wrinkled skin)
+clothes: (chinese clothes, hanfu, grey robe, embroidery, wide sleeves), (belt)
+pose: (straight-on), standing, holding scroll, scroll, map, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, mature male, colored extremities
+creative face: (thoughtful expression, intense eyes), (dark gray eyes), (gray hair, long hair, low ponytail), (short beard), (thick eyebrows, wrinkles)
+creative clothes: (chinese clothes, gray scholar robes, diagram embroidery, wide sleeves), (scroll case on back), (formation flags tucked in belt), (strategist, scholar)
+creative pose: (from front), standing, holding unrolled scroll, pointing at map, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, mature male, colored extremities
+
+# WL 39 | Jegal Seorin | Jegal Family | female
+note: Orthodox. Formation Elder, Late-stage Master. Age 52, looks about 36.
+face: (light smile, half-closed eyes), (purple eyes, eyeshadow), (eyelashes), (black hair, long hair, half updo, hair stick), (blunt bangs), (long sidelocks), mole under eye
+clothes: (chinese clothes, white hanfu, purple robe, wide sleeves, embroidery), (earrings), (folding fan)
+pose: (straight-on), standing, hand up, holding fan, hand fan, folding fan, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (mysterious smile, half-opened eyes), (violet eyes, eyeshadow), (eyelashes, eyebrows), (black hair, long hair, half updo, hair sticks), (blunt bangs), (long sidelocks), mole under eye
+creative clothes: (chinese clothes, white hanfu, lavender outer robe, wide sleeves, trigram embroidery), (jade earrings), (folding fan)
+creative pose: (from front, straight on), standing, hand up, floating glowing symbols, illusion, holding folding fan, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 40 | Jegal Minjae | Jegal Family | male
+note: Orthodox. Direct Heir, Mid-stage Master. Age 26, looks about 25.
+face: (smile, tsurime), (grey eyes), (black hair, medium hair, half updo, hair ribbon)
+clothes: (chinese clothes, white hanfu, sleeves rolled up, black sash), (sash), (sword, sheathed)
+pose: (straight-on), standing, holding sword, sword, holding fan, hand fan, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, broad shoulders, colored extremities
+creative face: (confident smile, sharp eyes), (gray eyes), (black hair, medium hair, half updo, hair ribbon), (clean-shaven), (sharp eyebrows)
+creative clothes: (chinese clothes, white hanfu, rolled sleeves, black sash), (feather fan tucked in sash), (sword at hip), (scholar, swordsman)
+creative pose: (from front), standing, holding sword, holding feather fan, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, athletic, broad shoulders, colored extremities
+
+# WL 41 | Peng Jae-hwan | Peng Family | male
+note: Orthodox. Family Head, Late-stage Grandmaster. Age 71, looks about 45.
+face: (grin), (brown eyes), (black hair, short hair, spiked hair), (full beard, thick beard), (thick eyebrows), (laughing)
+clothes: (chinese clothes, red hanfu, open collar, fur trim, shoulder armor), (bracer), (warrior)
+pose: (straight-on), standing, over shoulder, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (hearty grin, honest eyes), (brown eyes), (black hair, short hair, spiked hair), (full beard, thick beard), (very thick eyebrows), (laughing)
+creative clothes: (chinese clothes, dark red hanfu, open collar, fur trim, shoulder armor), (bracers), (large chinese saber), (warrior)
+creative pose: (from front), standing, saber over shoulder, hand on own hip, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, burly, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 42 | Peng Cheol-mun | Peng Family | male
+note: Orthodox. Supreme Elder, Mid-stage Grandmaster. Age 93, looks about 58.
+face: (serious), (brown eyes), (grey hair, short hair, topknot), (beard, mustache), (thick eyebrows, scar on face)
+body: (scar)
+clothes: (chinese clothes, red hanfu, fur trim, capelet), (bracer), (warrior)
+pose: (straight-on), standing, on ground, hand on hilt, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, thick neck, mature male, colored extremities
+creative face: (stern expression, battle-worn eyes), (brown eyes), (gray hair, short hair, topknot), (thick gray beard, mustache), (very thick eyebrows, scars on face)
+creative body: (scarred)
+creative clothes: (chinese clothes, brown and dark red hanfu, armor plates, fur mantle), (bracers), (huge chinese saber), (veteran warrior)
+creative pose: (from front), standing, saber tip planted on ground, hands on pommel, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, burly, thick neck, mature male, colored extremities
+
+# WL 43 | Peng Mi-yeon | Peng Family | female
+note: Orthodox. Hall Elder, Late-stage Master. Age 45, looks about 33.
+face: (grin), (brown eyes), (eyelashes, thick eyebrows), (red hair, short hair, undercut), (swept bangs), scar on cheek
+clothes: (chinese clothes, hanfu, bandaged arm, leather belt)
+pose: (straight-on), standing, hands on own hips, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, muscular female, colored extremities
+creative face: (fierce grin, intimidating eyes), (brown eyes), (eyelashes, thick eyebrows), (dark red hair, short hair, undercut), (swept bangs), scar on cheek
+creative clothes: (chinese clothes, dark red sleeveless hanfu, bandaged arms, leather belt), (training saber)
+creative pose: (from front, straight on), standing, hands on own hips, saber leaning on shoulder, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, muscular female, adult woman, colored extremities
+
+# WL 44 | Peng Seongjin | Peng Family | male
+note: Orthodox. Direct Heir, Mid-stage Master. Age 24, looks about 24.
+face: (grin), (brown eyes), (black hair, short hair, spiked hair), (stubble), (thick eyebrows)
+clothes: (chinese clothes, red hanfu, open clothes, bandaged torso, fur collar), (warrior)
+pose: (straight-on), standing, over shoulder, thumbs up, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, colored extremities
+creative face: (wide grin, cheerful eyes), (brown eyes), (black hair, short hair, spiked hair), (stubble), (thick eyebrows, bandage on cheek)
+creative clothes: (chinese clothes, dark red hanfu, open chest, bandaged torso, fur collar), (chinese saber), (warrior)
+creative pose: (from front), standing, saber over shoulder, thumbs up, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, young man, colored extremities
+
+# WL 45 | Tang Seokjin | Tang Family | male
+note: Orthodox. Family Head, Early-stage Peak. Age 96, looks about 45.
+face: (expressionless), (purple eyes), (black hair, long hair, hair slicked back), (mustache)
+clothes: (chinese clothes, black hanfu, purple trim, high collar), (leather gloves, black gloves)
+pose: (straight-on), standing, hand up, holding needle, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, mature male, colored extremities
+creative face: (cold expression, emotionless eyes), (purple eyes), (black hair, long hair, slicked back), (thin mustache), (sharp eyebrows)
+creative clothes: (chinese clothes, black hanfu, dark purple trim, high collar), (black leather gloves), (nobleman)
+creative pose: (from front), standing, hand raised, holding throwing needles, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, tall, slim, mature male, colored extremities
+
+# WL 46 | Tang Myeong-do | Tang Family | male, safe
+note: Orthodox. Poison Hall Elder, Mid-stage Peak. Age 221, looks about 70.
+face: (evil smile, half-closed eyes, smelling), (green eyes), (white hair, long hair), (beard), (sunken cheeks)
+body: (wrinkled skin)
+clothes: (chinese clothes, purple robe), (vial), (leather gloves)
+pose: (straight-on), standing, holding vial, vial, looking at viewer, hunched over
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, skinny, old man, colored extremities
+creative face: (creepy smile, half-closed eyes, sniffing), (pale green eyes), (white hair, long hair, thin hair), (long thin white beard), (sunken cheeks)
+creative body: (wrinkled skin)
+creative clothes: (chinese clothes, dark green and purple robes, stained sleeves), (poison vials on belt), (leather gloves), (elder, poisoner)
+creative pose: (from front), standing, holding vial, sniffing vial, looking at viewer, hunched over
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thin, old man, colored extremities
+
+# WL 47 | Tang Yerin | Tang Family | female
+note: Orthodox. Hidden Weapon Hall Elder, Early-stage Grandmaster. Age 87, looks about 50.
+face: (smirk, narrowed eyes), (purple eyes, eyeshadow), (eyelashes), (black hair, long hair, single hair bun, hair stick), (parted bangs), (sidelocks)
+clothes: (chinese clothes, hanfu, black robe, wide sleeves), (leather gloves)
+pose: (straight-on), standing, hand up, between fingers, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (sly smile, narrowed eyes), (purple eyes, eyeshadow), (eyelashes, eyebrows), (black hair, long hair, tight bun, needle-like hair sticks), (parted bangs), (short sidelocks)
+creative clothes: (chinese clothes, dark purple hanfu, black outer robe, wide sleeves), (leather gloves)
+creative pose: (from front, straight on), standing, hand up, throwing knives fanned between fingers, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 48 | Tang Hyejin | Tang Family | female
+note: Orthodox. Medical Hall Elder, Late-stage Master. Age 49, looks about 35.
+face: (closed mouth, half-closed eyes), (purple eyes), (eyelashes), (black hair, long hair, low ponytail, hair over shoulder), (swept bangs), (long sidelocks)
+clothes: (chinese clothes, white robe, purple trim, tasuki), (pouch), (needle)
+pose: (straight-on), standing, holding needle, holding bottle, bottle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (gentle expression, tired eyes), (light purple eyes), (eyelashes, eyebrows), (black hair, long hair, low ponytail, hair over shoulder), (side-swept bangs), (long sidelocks)
+creative clothes: (chinese clothes, white physician robes, purple trim, sleeves tied back), (medicine pouch), (acupuncture needles)
+creative pose: (from front, straight on), standing, holding acupuncture needle, holding medicine bottle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 49 | Tang Minseo | Tang Family | female
+note: Orthodox. Direct Heir, Mid-stage Master. Age 22, looks about 22.
+face: (smirk, sparkling eyes), (purple eyes, tareme), (eyelashes), (black hair, streaked hair, long hair, side ponytail), (blunt bangs), (long sidelocks), mole under eye
+clothes: (chinese clothes, hanfu, short sleeves, black gloves), (vial, needle), (hair ornament)
+pose: (straight-on), standing, holding vial, vial, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (mischievous smile, sparkling eyes), (purple eyes, tareme), (eyelashes, eyebrows), (black hair, purple streaks, long hair, side ponytail), (blunt bangs), (long sidelocks), mole under eye
+creative clothes: (chinese clothes, dark purple hanfu, short sleeves, black gloves), (poison vials on belt, needles), (hair ornament)
+creative pose: (from front, straight on), standing, holding poison vial, swirling vial, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 50 | Dan Heuk | Green Forest | male
+note: Unorthodox. Forest King, Late-stage Grandmaster. Age 87, looks about 50.
+face: (evil grin, tsurime), (black eyes), (black hair, long hair, messy hair), (beard), (thick eyebrows)
+clothes: (chinese clothes, fur cloak, black cloak, leather armor, open clothes, bandages), (gold ring, tooth necklace)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (cruel grin, predatory eyes), (black eyes), (black hair, long hair, wild hair, messy hair), (thick black beard, messy beard), (very thick eyebrows, scar across face)
+creative clothes: (chinese clothes, black fur cloak, leather armor, open chest, bandages), (gold rings, tooth necklace), (large broadsword), (bandit king)
+creative pose: (from front), standing, broadsword resting on shoulder, arm spread, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, burly, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 51 | Oh San-gun | Green Forest | male
+note: Unorthodox. Hall Chief, Mid-stage Grandmaster. Age 81, looks about 48.
+face: (grin, tooth), (yellow eyes), (brown hair, short hair), (goatee, mustache), (thick eyebrows)
+clothes: (chinese clothes, cape, leather armor, gold coin), (gold ring, gold earrings), (sword)
+pose: (straight-on), standing, gold coin, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, mature male, colored extremities
+creative face: (greedy grin, gold tooth, shifty eyes), (amber eyes), (brown hair, short hair, shaved sides), (goatee, mustache), (thick eyebrows)
+creative clothes: (chinese clothes, tiger pelt cape, leather armor, gold coins on belt), (gold rings, gold earring), (twin hook swords), (bandit)
+creative pose: (from front), standing, flipping gold coin, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, stocky, mature male, colored extremities
+
+# WL 52 | Kyo Bong | Green Forest | female
+note: Unorthodox. Stronghold Leader, Late-stage Master. Age 52, looks about 36.
+face: (smirk, tsurime), (yellow eyes, red eyeliner), (eyelashes, thick eyebrows), (brown hair, long hair, braided ponytail, feather hair ornament), (swept bangs)
+clothes: (chinese clothes, leather armor, red sash, fur-trimmed coat), (spear)
+pose: (straight-on), standing, holding polearm, polearm, planted, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, mature female, colored extremities
+creative face: (confident smirk, sharp eyes), (amber eyes, red eyeliner), (eyelashes, thick eyebrows), (brown hair, long hair, braided ponytail, feather hair ornament), (swept bangs), scar on lip
+creative clothes: (chinese clothes, leather armor, red sash, fur-trimmed coat), (spear)
+creative pose: (from front, straight on), standing, holding spear, spear planted, hand on own hip, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, mature woman, colored extremities
+
+# WL 53 | Lim Gyu | Green Forest | male
+note: Unorthodox. Elite Raider, Mid-stage First-Rate. Age 29, looks about 27.
+face: (smirk, tsurime), (black eyes, sanpaku), (black hair, short hair, messy hair, red headband), (stubble)
+clothes: (chinese clothes, leather vest, arm guards), (dagger)
+pose: (straight-on), standing, holding dagger, dagger, reverse grip, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, muscular, colored extremities
+creative face: (cold smirk, sharp eyes), (black eyes, sanpaku), (black hair, short hair, messy hair, red headband), (stubble), (thin eyebrows, scar over eyebrow)
+creative clothes: (chinese clothes, dark green bandit clothes, leather vest, arm guards), (twin daggers), (bandit)
+creative pose: (from front), standing, holding dagger, reverse grip, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, muscular, colored extremities
+
+# WL 54 | Heuk Ryeon | Evil Pavilion | female
+note: Unorthodox. Pavilion Master, Late-stage Grandmaster. Age 79, looks about 42.
+face: (expressionless, tsurime), (black eyes, half-closed eyes), (eyelashes), (black hair, very long hair, straight hair, hime cut), (blunt bangs), (blunt sidelocks), black lips
+clothes: (chinese clothes, black hanfu, high collar, long sleeves, robe), (mouth veil, black veil), (sword)
+pose: (straight-on), standing, hands in opposite sleeves, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (expressionless, cold eyes), (black eyes, half-opened eyes), (eyelashes, eyebrows), (black hair, very long hair, straight hair, hime cut), (blunt bangs), (blunt sidelocks), black lips
+creative clothes: (chinese clothes, black hanfu, high collar, long sleeves, dark red inner robe), (black mouth veil), (sheathed sword)
+creative pose: (from front, straight on), standing, hands in opposite sleeves, still posture, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 55 | Seo Yeon | Evil Pavilion | female
+note: Unorthodox. Contract Elder, Mid-stage Grandmaster. Age 61, looks about 40.
+face: (light smile), (red eyes), (eyelashes), (brown hair, long hair, single hair bun, hair stick), (parted bangs), (long sidelocks)
+clothes: (chinese clothes, black hanfu, red trim, wide sleeves), (scroll, seal \(animal\)), (calligraphy brush)
+pose: (straight-on), standing, holding scroll, scroll, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (calm smile, calculating eyes), (dark red eyes), (eyelashes, eyebrows), (dark brown hair, long hair, low bun, hair sticks), (parted bangs), (long sidelocks)
+creative clothes: (chinese clothes, black hanfu, red trim, wide sleeves), (contract scroll, red seal), (calligraphy brush)
+creative pose: (from front, straight on), standing, holding unrolled contract scroll, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 56 | Yeom Ma | Evil Pavilion | male
+note: Unorthodox. Executor, Late-stage Master. Age 44, looks about 33.
+face: (serious, tsurime), (red eyes), (black hair, short hair, hair slicked back), (stubble), (thick eyebrows)
+body: (scar on neck)
+clothes: (chinese clothes, assassin, hooded cloak, hood down), (mask), (sword, sheathed)
+pose: (straight-on), standing, holding map, pointing, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, tall, colored extremities
+creative face: (grim expression, piercing eyes), (red eyes), (black hair, short hair, slicked back), (stubble), (thick eyebrows)
+creative body: (scar on neck)
+creative clothes: (chinese clothes, black assassin clothes, hooded cloak, hood down), (demon mask hanging at hip), (blades on belt), (assassin)
+creative pose: (from front), standing, holding map, pointing, giving orders, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, tall, colored extremities
+
+# WL 57 | Jin Su | Evil Pavilion | male
+note: Unorthodox. Operative, Mid-stage First-Rate. Age 23, looks about 23.
+face: (expressionless, empty eyes), (grey eyes), (black hair, short hair, messy hair)
+clothes: (chinese clothes, assassin, mouth mask, arm wrap), (short sword)
+pose: (straight-on), standing, holding sword, sword, reverse grip, fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, colored extremities
+creative face: (blank expression, dead eyes), (gray eyes), (black hair, short hair, messy hair), (clean-shaven), (thin eyebrows)
+creative clothes: (chinese clothes, black assassin clothes, mouth mask, arm wraps), (short sword), (assassin)
+creative pose: (from front), standing, holding short sword, reverse grip, low stance, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, slim, young man, colored extremities
+
+# WL 58 | Yo Suk-geum | Hao Sect | female
+note: Unorthodox. Chief Broker, Late-stage Master. Age 49, looks about 35.
+face: (smile), (brown eyes, half-closed eyes, red lips), (eyelashes), (black hair, updo, hairpin), (parted bangs), (long sidelocks)
+clothes: (chinese clothes, hanfu, gold, cream, wide sleeves), (bracelet, pearl earrings), (folding fan)
+pose: (straight-on), standing, hands in opposite sleeves, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (poised smile, unreadable eyes), (dark brown eyes, half-closed eyes, red lips), (eyelashes, eyebrows), (black hair, elaborate updo, jade hairpins), (center-parted bangs), (long sidelocks)
+creative clothes: (chinese clothes, elegant silk hanfu, pale gold and cream, layered sleeves), (jade bracelet, pearl earrings), (folding fan)
+creative pose: (from front, straight on), standing, hands in opposite sleeves, refined posture, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 59 | Kwak Mun | Hao Sect | male
+note: Unorthodox. Handler, Mid-stage Master. Age 57, looks about 38.
+face: (smile), (brown eyes), (black hair, short hair)
+clothes: (chinese clothes, robe), (pouch)
+pose: (straight-on), standing, between fingers, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (forgettable expression, mild smile), (brown eyes), (black hair, short hair, plain hair), (clean-shaven), (thin eyebrows)
+creative clothes: (chinese clothes, plain gray civilian robes, worker clothes), (acupuncture needle case at chest), (medicine pouch), (civilian)
+creative pose: (from front), standing, acupuncture needles between fingers, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, colored extremities
+
+# WL 60 | Nam Seol | Hao Sect | female
+note: Unorthodox. Cell Leader, Late-stage First-Rate. Age 31, looks about 28.
+face: (smirk, tsurime), (blue eyes, half-closed eyes), (eyelashes), (dark blue hair, medium hair, messy hair, low ponytail), dirty face
+clothes: (chinese clothes, sketch, sleeves rolled up, rope belt), (boots), (hook)
+pose: (straight-on), standing, slouching, hand on own hip, over shoulder, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (lazy smirk, sharp eyes), (blue eyes, half-opened eyes), (eyelashes, eyebrows), (dark blue hair, medium hair, messy hair, low ponytail), (messy bangs), dirt on face
+creative clothes: (chinese clothes, rough dock worker clothes, rolled sleeves, rope belt), (knife at boot), (cargo hook)
+creative pose: (from front, straight on), standing, slouching, hand on own hip, cargo hook over shoulder, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 61 | Heukja | Hao Sect | female
+note: Unorthodox. Field Agent, Mid-stage First-Rate. Age 22, looks about 22.
+face: (expressionless, tsurime), (black eyes), (eyelashes), (black hair, very short hair, pixie cut), mole on cheek
+clothes: (chinese clothes, plain, layered clothes, apron), (mirror)
+pose: (straight-on), standing, holding mask, mask, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (neutral expression, sharp eyes), (black eyes), (eyelashes, eyebrows), (black hair, very short hair, pixie cut), (choppy bangs), mole on cheek
+creative clothes: (chinese clothes, plain servant clothes, dark layered clothing, apron), (cosmetics case at belt, small mirror)
+creative pose: (from front, straight on), standing, holding half mask, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 62 | Lu Hang | Lu Family | male
+note: Unorthodox. Family Head, Mid-stage Grandmaster. Age 61, looks about 40.
+face: (serious), (black eyes), (black hair, short hair), (beard), (thick eyebrows)
+clothes: (chinese clothes, armor, black sash, family crest), (sword, sheathed)
+pose: (straight-on), standing, arms behind back, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, mature male, colored extremities
+creative face: (professional expression, steady eyes), (dark eyes), (black hair, short hair, neat hair), (short trimmed beard), (thick eyebrows)
+creative clothes: (chinese clothes, dark gray mercenary armor, black sash, family crest), (sword at hip), (ledger at belt), (mercenary)
+creative pose: (from front), standing, hands behind back, professional bearing, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, mature male, colored extremities
+
+# WL 63 | Lu Ok-seon | Lu Family | female
+note: Unorthodox. Contract Elder, Late-stage Master. Age 73, looks about 44.
+face: (smile), (green eyes), (eyelashes), (black hair, streaked hair, updo, hairpin), (swept bangs), (sidelocks), wrinkled skin
+clothes: (chinese clothes, green hanfu, grey robe, family crest), (earrings)
+pose: (straight-on), standing, holding, abacus, holding scroll, scroll, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (shrewd smile, discerning eyes), (green eyes), (eyelashes, eyebrows), (black hair, gray streaks, elegant updo, jade hairpin), (side-swept bangs), (short sidelocks), crow's feet
+creative clothes: (chinese clothes, dark green hanfu, gray outer robe, family crest), (jade earrings)
+creative pose: (from front, straight on), standing, holding abacus, holding scroll, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 64 | Shin Hwal | Lu Family | male
+note: Unorthodox. Captain, Mid-stage Master. Age 44, looks about 33.
+face: (brown eyes), (brown hair, short hair, hair pulled back), (beard), (thick eyebrows)
+clothes: (chinese clothes, black armor, lamellar armor, black cape), (banner), (shield), (spear)
+pose: (straight-on), standing, holding polearm, polearm, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, colored extremities
+creative face: (reliable expression, calm steady eyes), (brown eyes), (brown hair, short hair, tied back), (short beard), (thick eyebrows)
+creative clothes: (chinese clothes, black armor, lamellar armor, black cape), (black banner on back), (round shield), (spear), (escort captain)
+creative pose: (from front), standing, holding spear, shield raised, protective stance, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, colored extremities
+
+# WL 65 | Yak Myeong | Lu Family | female
+note: Unorthodox. Specialist, Late-stage First-Rate. Age 27, looks about 25.
+face: (smile), (yellow eyes, eyeshadow), (eyelashes), (brown hair, long hair, half updo, hair ribbon), (swept bangs), (long sidelocks), mole on neck
+clothes: (chinese clothes, hanfu, pouch), (dagger)
+pose: (straight-on), standing, hand on own hip, holding dagger, dagger, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (charming smile, attentive eyes), (hazel eyes, eyeshadow), (eyelashes, eyebrows), (brown hair, long hair, half updo, hair ribbon), (swept bangs), (long sidelocks), mole on neck
+creative clothes: (chinese clothes, dark fitted hanfu, multiple pouches), (hairpin dagger), (traveling pack)
+creative pose: (from front, straight on), standing, hand on own hip, holding hairpin dagger, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 66 | Sima Cheon-yeo | Sima Family | male
+note: Unorthodox. Family Head, Late-stage Master. Age 61, looks about 39.
+face: (light smile, narrowed eyes), (grey eyes), (black hair, long hair, hair pulled back, hair ornament), (mustache, goatee)
+clothes: (chinese clothes, blue robe, wide sleeves, embroidery), (pendant), (folding fan)
+pose: (straight-on), standing, holding fan, hand fan, folding fan, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (polite smile, narrowed eyes), (gray eyes), (black hair, long hair, tied back, hair crown), (thin mustache, neat goatee), (thin eyebrows)
+creative clothes: (chinese clothes, indigo scholar-official robes, wide sleeves, silver embroidery), (jade pendant), (closed folding fan), (nobleman)
+creative pose: (from front), standing, holding folding fan, other hand in sleeve, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, colored extremities
+
+# WL 67 | Sima Mun | Sima Family | male
+note: Unorthodox. Chief Strategist, Mid-stage Master. Age 74, looks about 45.
+face: (half-closed eyes, bags under eyes), (grey eyes), (black hair, streaked hair, long hair, topknot), (beard)
+body: (pale skin)
+clothes: (chinese clothes, robe, ink stain), (book)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, skinny, mature male, colored extremities
+creative face: (tired expression, calculating eyes, bags under eyes), (dark gray eyes), (black hair, gray streaks, long hair, messy topknot), (long thin beard), (thin eyebrows)
+creative body: (pale skin)
+creative clothes: (chinese clothes, rumpled indigo scholar robes, ink stains), (book), (scholar)
+creative pose: (from front), standing, holding go stone, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thin, mature male, colored extremities
+
+# WL 68 | Sima Wol | Sima Family | female
+note: Unorthodox. Executor, Early-stage Master. Age 38, looks about 30.
+face: (smirk, half-closed eyes), (grey eyes, eyeshadow), (eyelashes), (purple hair, long hair, low ponytail), (parted bangs), (long sidelocks), mole under eye
+clothes: (chinese clothes, hanfu, high collar, gloves), (dagger)
+pose: (straight-on), standing, writing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cold smile, half-opened eyes), (pale gray eyes, eyeshadow), (eyelashes, eyebrows), (dark purple hair, long hair, low ponytail), (parted bangs), (long sidelocks), mole under eye
+creative clothes: (chinese clothes, dark indigo hanfu, high collar, gloves), (debt contracts, ledger), (thin dagger)
+creative pose: (from front, straight on), standing, holding ledger, writing with brush, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 69 | Sima Ryeon | Sima Family | female
+note: Unorthodox. Operative, Late-stage First-Rate. Age 23, looks about 23.
+face: (smile, tsurime), (purple eyes, tareme), (eyelashes), (black hair, long hair, side braid), (blunt bangs), (sidelocks)
+clothes: (chinese clothes, hanfu, apron), (flower hairpin)
+pose: (straight-on), standing, holding behind back, head tilt, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (innocent smile, cold eyes), (light purple eyes, tareme), (eyelashes, eyebrows), (black hair, long hair, side braid), (blunt bangs), (short sidelocks)
+creative clothes: (chinese clothes, servant hanfu, pastel pink, apron), (flower hairpin), (hidden needle in sleeve)
+creative pose: (from front, straight on), standing, hands clasped behind back, head tilt, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, young woman, colored extremities
+
+# WL 70 | Hyeol Muk-yeon | Blood Shadow Hall | male
+note: Demonic. Hall Lord, Mid-stage Peak. Age 173, looks about 50.
+face: (red eyes), (black hair, streaked hair, long hair, hair down), (beard, stubble), (thick eyebrows, scar on face)
+body: (scar)
+clothes: (chinese clothes, robe, open clothes, bandages, blood stain), (sword, weapon on back)
+pose: (straight-on), standing, arms at sides, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (silent expression, heavy gaze), (crimson eyes), (black hair, gray streaks, long hair, loose hair), (short beard, stubble), (thick eyebrows, scar on face)
+creative body: (scarred)
+creative clothes: (chinese clothes, dark red tattered robes, open chest, bandages, blood stains), (massive cleaver-like blade on back), (warlord)
+creative pose: (from front), standing, arms at sides, overwhelming presence, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 71 | Eun Gwang | Blood Shadow Hall | male
+note: Demonic. Blood Sovereign, Early-stage Peak. Age 141, looks about 45.
+face: (grin, crazy eyes), (red eyes), (red hair, long hair, messy hair, hair pulled back), (stubble), (scar on face)
+clothes: (chinese clothes, black armor, red armor, blood stain), (forearms), (sword)
+pose: (straight-on), standing, legs apart, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, muscular, broad shoulders, thick neck, mature male, colored extremities
+creative face: (bloodthirsty grin, wild eyes), (red eyes, veins around eyes), (dark red hair, long hair, messy hair, tied back), (stubble), (thin eyebrows, scars on face)
+creative clothes: (chinese clothes, black and red armor, blood stains), (bare forearms, blood dripping from hands), (massive cleaving blade), (executioner)
+creative pose: (from front), standing, wide stance, holding blade, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, muscular, broad shoulders, thick neck, mature male, colored extremities
+
+# WL 72 | Kyo Ryeo-hwa | Blood Shadow Hall | female
+note: Demonic. Blood Sovereign, Late-stage Grandmaster. Age 112, looks about 45.
+face: (expressionless), (red eyes), (eyelashes), (grey hair, very long hair, single braid, over shoulder), (parted bangs), (long sidelocks), (facial mark)
+clothes: (chinese clothes, red hanfu, black robe, wide sleeves), (ring), (sword, sheathed)
+pose: (straight-on), standing, holding letter, reading, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (impassive expression, calculating eyes), (dark crimson eyes), (eyelashes, eyebrows), (silver hair, very long hair, single braid, braid over shoulder), (center-parted bangs), (long sidelocks), (red facial markings)
+creative clothes: (chinese clothes, dark red hanfu, black outer robe, wide sleeves), (scroll case, seal ring), (thin blade at hip)
+creative pose: (from front, straight on), standing, holding sealed letter, reading, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 73 | Shim Rak | Blood Shadow Hall | male
+note: Demonic. Blood Reaper, Late-stage Master. Age 39, looks about 31.
+face: (expressionless, tsurime), (red eyes), (black hair, short hair, hair pulled back)
+body: (scar), (scar on arm, scar on neck)
+clothes: (chinese clothes, robe, forearms)
+pose: (straight-on), standing, dual wielding, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, muscular, colored extremities
+creative face: (cold expression, sharp focused eyes), (red eyes), (black hair, short hair, tied back), (clean-shaven), (thin eyebrows)
+creative body: (scarred), (scar on arm, scar on neck)
+creative clothes: (chinese clothes, dark red sleeveless robes, bandaged forearms), (twin short blades), (reaper)
+creative pose: (from front), standing, holding twin blades, crossed blades, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, muscular, colored extremities
+
+# WL 74 | Eum Hyeon-eum | Nine Yin Cult | female
+note: Demonic. Cult Master, Mid-stage Peak. Age 188, looks about 35.
+face: (expressionless, empty eyes), (grey eyes, half-closed eyes), (white eyelashes), (white hair, absurdly long hair, straight hair), (hime cut, blunt bangs), (long sidelocks)
+body: (pale skin)
+clothes: (chinese clothes, white hanfu, robe, wide sleeves), (frost)
+pose: (straight-on), standing, hand up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (blank expression, empty eyes), (pale silver eyes, half-opened eyes), (white eyelashes, white eyebrows), (white hair, absurdly long hair, straight hair), (hime cut, blunt bangs), (long sidelocks)
+creative body: (pale skin, porcelain skin)
+creative clothes: (chinese clothes, white hanfu, translucent outer robe, layered sleeves, yin symbol), (frost)
+creative pose: (from front, straight on), standing, motionless, hand up, cold mist from fingertips, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 75 | Mak Han-seol | Nine Yin Cult | female
+note: Demonic. Yin Saint, Early-stage Peak. Age 146, looks about 30.
+face: (expressionless, tsurime), (grey eyes), (eyelashes), (grey hair, long hair, single hair bun), (forehead), (sidelocks)
+clothes: (chinese clothes, white hanfu, high collar, collar), (hairpin)
+pose: (straight-on), standing, own hands clasped, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, piercing eyes), (gray eyes), (eyelashes, eyebrows), (silver hair, long hair, high bun, tight hair), (no bangs, forehead), (short sidelocks)
+creative clothes: (chinese clothes, white hanfu, austere, high collar, yin symbol at collar), (silver hairpin)
+creative pose: (from front, straight on), standing, hands clasped in front, rigid posture, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 76 | Baek Cheong-sang | Nine Yin Cult | female
+note: Demonic. Elder, Mid-stage Grandmaster. Age 94, looks about 45.
+face: (tsurime), (blue eyes), (white eyelashes), (white hair, updo, crystal hair ornament), (swept bangs), (long sidelocks)
+clothes: (chinese clothes, white hanfu, embroidery, wide sleeves), (ice crystal)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (frosty expression, cold eyes), (ice blue eyes), (white eyelashes, eyebrows), (white hair, elaborate updo, ice crystal hair ornaments), (swept bangs), (long sidelocks), (frost patterns on skin)
+creative clothes: (chinese clothes, white hanfu, frost pattern embroidery, flowing sleeves), (staff topped with ice crystal)
+creative pose: (from front, straight on), standing, holding staff, frost spreading at feet, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 77 | Lim Wol | Nine Yin Cult | female
+note: Demonic. Senior Disciple, Late-stage Master. Age 31, looks about 27.
+face: (expressionless), (blue eyes, half-closed eyes), (eyelashes), (white hair, medium hair, hair down), (wispy bangs), (long sidelocks)
+body: (pale skin)
+clothes: (chinese clothes, white hanfu, embroidery), (hair ornament), (sword, sheathed)
+pose: (straight-on), standing, arms at sides
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (distant expression, detached eyes), (pale blue eyes, half-opened eyes), (eyelashes, eyebrows), (white hair, medium hair, loose hair), (wispy bangs), (long sidelocks)
+creative body: (pale skin)
+creative clothes: (chinese clothes, pale white hanfu, crescent moon embroidery), (crescent moon hair ornament), (thin blade at hip)
+creative pose: (from front, straight on), standing, arms at sides, indifferent posture, looking away
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), small breasts, adult woman, colored extremities
+
+# WL 78 | Yeon Heuk-ok | Black Lotus Gate | female
+note: Demonic. Gate Master, Early-stage Peak. Age 162, looks about 30.
+face: (seductive smile), (yellow eyes, half-closed eyes, eyeshadow), (eyelashes), (black hair, very long hair, wavy hair, hair down), (swept bangs), (long sidelocks), (lipstick, mole under mouth)
+clothes: (chinese clothes, black hanfu, purple sash, off shoulder), (hairpin, gold earrings), (claw ring)
+pose: (straight-on), standing, contrapposto, hand up, beckoning, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (seductive smile, alluring eyes), (gold eyes, half-opened eyes, dark eyeshadow), (eyelashes, eyebrows), (black hair, dark purple streaks, very long hair, wavy hair, loose hair), (side-swept bangs), (long sidelocks), (dark lipstick, mole under mouth)
+creative clothes: (chinese clothes, black hanfu, black lotus print, purple sash, off shoulder), (black lotus hairpin, gold earrings), (zhijatao, claw rings)
+creative pose: (from front, straight on), standing, contrapposto, hand up, beckoning, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, adult woman, colored extremities
+
+# WL 79 | Bang Ji-yak | Black Lotus Gate | female
+note: Demonic. Lotus Sovereign, Late-stage Grandmaster. Age 121, looks about 38.
+face: (smile, half-closed eyes), (purple eyes, eyeshadow), (eyelashes), (purple hair, long hair, wavy hair, hair ornament), (long sidelocks)
+clothes: (chinese clothes, hanfu, robe, lotus print), (pearl necklace, bracelet)
+pose: (straight-on), standing, holding, incense burner, smoke, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, mature female, colored extremities
+creative face: (dreamy smile, heavy-lidded eyes), (purple eyes, eyeshadow), (eyelashes, eyebrows), (dark purple hair, long hair, wavy hair, lotus hair ornaments), (curtained bangs), (long sidelocks)
+creative clothes: (chinese clothes, dark purple layered hanfu, sheer outer robe, lotus motifs), (pearl necklace, bracelets)
+creative pose: (from front, straight on), standing, holding incense burner, purple smoke, hand trailing, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), large breasts, mature woman, colored extremities
+
+# WL 80 | Hyun Sa | Black Lotus Gate | male
+note: Demonic. Elder, Mid-stage Grandmaster. Age 88, looks about 52.
+face: (smile, tsurime), (purple eyes), (grey hair, hair slicked back, long hair, low ponytail), (mustache)
+clothes: (chinese clothes, robe, gold trim, wide sleeves), (jewelry, multiple rings), (cup)
+pose: (straight-on), standing, holding cup, cup, gesture, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, tall, mature male, colored extremities
+creative face: (charming smile, predatory eyes), (dark violet eyes), (gray hair, slicked back hair, long hair, low ponytail), (thin mustache), (thin eyebrows)
+creative clothes: (chinese clothes, dark purple silk robes, gold embroidery, wide sleeves), (gold jewelry, multiple rings), (wine cup), (elder)
+creative pose: (from front), standing, holding wine cup, open arms, welcoming gesture, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, tall, mature male, colored extremities
+
+# WL 81 | Na Eum | Black Lotus Gate | female
+note: Demonic. Warden, Late-stage Master. Age 42, looks about 32.
+face: (expressionless), (purple eyes, narrowed eyes), (eyelashes), (black hair, single hair bun), (parted bangs), (sidelocks), black lips
+clothes: (chinese clothes, black hanfu, arm guards), (short sword), (scroll)
+pose: (straight-on), standing, dual wielding, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cold expression, efficient eyes), (dark purple eyes, narrowed eyes), (eyelashes, eyebrows), (black hair, high bun, tight hair), (parted bangs), (short sidelocks), black lips
+creative clothes: (chinese clothes, black uniform hanfu, purple lotus insignia, arm guards), (twin short swords), (execution order scroll at hip)
+creative pose: (from front, straight on), standing, holding twin short swords, blades down, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 82 | Fang Cheon-heo | Fang Family | male
+note: Demonic. Family Head, Late-stage Peak. Age 188, looks about 50.
+face: (closed mouth), (black eyes), (black hair, streaked hair, long hair, topknot), (beard), (thick eyebrows)
+clothes: (chinese clothes, black hanfu, rope belt), (sword)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, toned, muscular, mature male, colored extremities
+creative face: (serene expression, focused eyes), (black eyes), (black hair, gray streaks, long hair, simple topknot), (short beard), (thick eyebrows)
+creative clothes: (chinese clothes, plain black hanfu, rope belt, no ornaments), (single plain sword), (swordsman)
+creative pose: (from front), standing, holding sword, sword raised overhead, single strike stance, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, lean, muscular, mature male, colored extremities
+
+# WL 83 | Fang Chu | Fang Family | male, safe
+note: Demonic. Sword Ancestor, Mid-stage Peak. Age 241, looks about 75.
+face: (light smile), (grey eyes), (white hair, long hair, topknot), (beard)
+clothes: (chinese clothes, hanfu), (wooden sword, scabbard)
+pose: (straight-on), standing, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, skinny, old man, colored extremities
+creative face: (kind smile, wise eyes, wrinkled eyes), (gray eyes), (white hair, long hair, thin hair, topknot), (very long white beard), (long white eyebrows)
+creative clothes: (chinese clothes, faded gray hanfu, simple), (wooden sword, worn scabbard), (elder, swordsman)
+creative pose: (from front), standing, leaning on sheathed sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thin, old man, colored extremities
+
+# WL 84 | Fang Mi-rim | Fang Family | female
+note: Demonic. Direct Heir, Early-stage Grandmaster. Age 40, looks about 30.
+face: (light smile), (grey eyes), (eyelashes), (black hair, long hair, high ponytail, ribbon), (blunt bangs), (long sidelocks)
+clothes: (chinese clothes, black hanfu, white sash, long sleeves), (sword)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, bright eyes), (dark gray eyes), (eyelashes, eyebrows), (black hair, long hair, high ponytail, plain ribbon), (straight bangs), (long sidelocks)
+creative clothes: (chinese clothes, plain black hanfu, white sash, fitted sleeves), (single plain sword)
+creative pose: (from front, straight on), standing, holding sword, sword pointed forward, perfect form, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 85 | Gu Sun-sim | Gu Clan | male
+note: Demonic. Clan Head, Mid-stage Grandmaster. Age 96, looks about 55.
+face: (green eyes), (black hair, streaked hair, long hair, hair pulled back), (long mustache, beard)
+clothes: (chinese clothes, green robe, embroidery), (pouch)
+pose: (straight-on), standing, holding jar, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, mature male, colored extremities
+creative face: (cautious expression, watchful eyes), (green eyes), (black hair, gray streaks, long hair, tied back, headwrap), (long mustache, thin beard), (thin eyebrows)
+creative clothes: (chinese clothes, dark green robes, tribal embroidery, silver ornaments), (medicine pouches), (insect on shoulder), (elder, healer)
+creative pose: (from front), standing, holding small jar, other hand in sleeve, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, mature male, colored extremities
+
+# WL 86 | Maeng Cheol | Gu Clan | male, safe
+note: Demonic. Gu Elder, Late-stage Master. Age 143, looks about 72.
+face: (grin, wide-eyed), (yellow eyes), (white hair, messy hair), (beard), (thick eyebrows)
+body: (wrinkled skin)
+clothes: (chinese clothes, green robe, embroidery), (jar)
+pose: (straight-on), standing, holding jar, jar, hunched over
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, skinny, old man, colored extremities
+creative face: (obsessive grin, wide eyes), (yellow eyes), (white hair, messy hair, thinning hair), (scraggly white beard), (bushy eyebrows)
+creative body: (wrinkled skin)
+creative clothes: (chinese clothes, stained green robes, tribal embroidery), (glass jars of insects on belt), (centipedes on arms), (elder)
+creative pose: (from front), standing, holding insect jar, peering into jar, hunched over
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, thin, old man, colored extremities
+
+# WL 87 | Gu Ran-eum | Gu Clan | female
+note: Demonic. Poison Elder, Mid-stage Master. Age 58, looks about 38.
+face: (light smile, tareme), (green eyes), (eyelashes), (black hair, green streaks, long hair, crown braid, hair ornament), (swept bangs), (long sidelocks)
+clothes: (chinese clothes, green hanfu, embroidery, silver necklace), (bag, vial), (gloves)
+pose: (straight-on), standing, holding vial, vial, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, mature female, colored extremities
+creative face: (gentle smile, kind eyes), (green eyes), (eyelashes, eyebrows), (black hair, green streaks, long hair, crown braid, silver hair ornaments), (side-swept bangs), (long sidelocks)
+creative clothes: (chinese clothes, green hanfu, tribal embroidery, silver necklace), (medical bag, antidote vials at belt), (gloves)
+creative pose: (from front, straight on), standing, holding antidote vial, offering vial, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, mature woman, colored extremities
+
+# WL 88 | Wi Cho | Gu Clan | male
+note: Demonic. Insect Keeper, Late-stage First-Rate. Age 27, looks about 25.
+face: (serious), (green eyes), (black hair, short hair, messy hair, headband)
+clothes: (chinese clothes, green robe, arm wrap, gloves), (container)
+pose: (straight-on), standing, looking at hands
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (focused expression, careful eyes), (dark green eyes), (black hair, short hair, messy hair, headband), (clean-shaven), (thin eyebrows)
+creative clothes: (chinese clothes, green robes, protective arm wraps, gloves), (sealed insect containers at belt), (beetles crawling on gloves), (insect keeper)
+creative pose: (from front), standing, hands extended, insects on hands, looking at hands
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), masculine, slim, colored extremities
+
+# WL 89 | Seol Yeonhwa | Seol Family | female
+note: Demonic. Family Head, Half-Step Transcendent. Age undisclosed, looks late 20s.
+face: (smug), (covered eyes), (blindfold, silk), (eyelashes), (black hair, red streaks, multicolored hair), (absurdly long hair), (scar on forehead), (burn scar, scar on face), facial tattoo
+clothes: (dragon print, black dress, chinese clothes, side slit), head rest, (clawed gauntlets, claws, palms), (stirrup legwear, toeless legwear)
+pose: (straight-on), standing, contrapposto, (sword over shoulder)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smug face), (covered eyes), (thick blindfold, red silk), (eyelashes, eyebrows), (black hair, red streaks, multi-colored hair), (absurdly long hair, silky smooth hair), (scar on forehead), (burn scar, scar on face), facial tattoo
+creative clothes: (dragon prints, black dress, chinese clothes, hanfu side slit), head rest, (clawed gauntlets, clawed fingers, two fingers only, visible palms, visible fingers), (stirrup legwear, toeless legwear)
+creative pose: (from front), standing, contrapposto, (sword over shoulder)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), medium breasts, adult woman, colored extremities
+
+# WL 90 | Seol Hae-un | Seol Family | female
+note: Demonic. Successor (Adopted Daughter), Late-stage Master. Age 27, looks about 26.
+face: (determined), (red eyes), (eyelashes), (brown hair, long hair, half updo), (blunt bangs), (long sidelocks), scar on cheek
+clothes: (chinese clothes, black hanfu, red trim, embroidery), (hair ribbon, red ribbon), (sword, sheathed)
+pose: (straight-on), standing, hand on hilt, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (earnest expression, determined eyes), (dark red eyes), (eyelashes, eyebrows), (dark brown hair, long hair, half updo), (straight bangs), (long sidelocks), scar on cheek
+creative clothes: (chinese clothes, black hanfu, red trim, small dragon embroidery), (red hair ribbon), (sword at hip)
+creative pose: (from front, straight on), standing, hand on hilt, upright posture, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), small breasts, adult woman, colored extremities
+
+# WL 91 | Seol Yae-in | Seol Family | female
+note: Demonic. Inner Disciple, Late-stage First-Rate. Age 31, looks about 28.
+face: (closed mouth, head tilt), (heterochromia, red eyes), (eyelashes), (black hair, medium hair, hair down), (swept bangs), (sidelocks)
+clothes: (chinese clothes, black hanfu, red trim), (sword, sheathed)
+pose: (straight-on), standing, listening, hand on hilt
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (serene expression, head tilt), (heterochromia, red eye, pale clouded eye), (eyelashes, eyebrows), (black hair, medium hair, loose hair), (swept bangs), (short sidelocks)
+creative clothes: (chinese clothes, black hanfu, red trim), (sword at hip)
+creative pose: (from front, straight on), standing, very still, listening, hand on hilt
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), small breasts, adult woman, colored extremities

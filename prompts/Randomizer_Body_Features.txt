@@ -1,0 +1,114 @@
+BODY FEATURES    /    28 FOR TRUE RANDOM
+True random puts one of these, or the body of one of its characters, into about half of the mixes.
+
+# 1 | Scars
+body: (scar, scar on chest, scar on arm, scar on face)
+creative body: (scars, scar across chest, scar on arm, old battle scars, healed wounds)
+
+# 2 | Tribal tattoos
+body: (tattoo, tribal, arm tattoo, shoulder tattoo)
+creative body: (tribal tattoo, arm tattoo, shoulder tattoo, black ink markings, linework tattoo)
+
+# 3 | Glowing runes
+body: (glowing tattoo, runes, glowing)
+creative body: (glowing runes on skin, glowing tattoo, magic circuit lines, blue glowing markings)
+
+# 4 | Dragon scales
+body: (scales, claws)
+creative body: (scales on cheek, scaled forearms, scaled shoulders, iridescent scales, sharp claws)
+
+# 5 | Dragon tail
+body: (dragon tail, scales)
+creative body: (thick dragon tail, scaled tail, tail spikes, tail curled behind)
+
+# 6 | Bat wings
+body: (bat wings, demon wings, black wings)
+creative body: (black bat wings, demon wings, leathery wings, wing claws, wings half spread)
+
+# 7 | Feathered wings
+body: (white wings, angel wings, feathered wings, large wings, falling feathers)
+creative body: (white feathered wings, angel wings, large wings, drifting feathers)
+
+# 8 | Black feathered wings
+body: (black wings, feathered wings, black feathers)
+creative body: (black feathered wings, fallen angel wings, ragged feathers, wings folded)
+
+# 9 | Demon tail
+body: (demon tail)
+creative body: (demon tail, spade tail, slender black tail, tail curled upward)
+
+# 10 | Fox tails
+body: (fox tail, multiple tails)
+creative body: (fox tail, large fluffy tail, multiple tails, white tail tips)
+
+# 11 | Cat tail
+body: (cat tail, tail raised)
+creative body: (cat tail, long slender tail, tail swaying, fluffy tail tip)
+
+# 12 | Wolf tail
+body: (wolf tail)
+creative body: (wolf tail, bushy grey tail, thick fur)
+
+# 13 | Stitches
+body: (stitches, patchwork skin, two-tone skin)
+creative body: (stitches, stitched skin, stitched arm, black thread, patchwork skin, two-tone skin)
+
+# 14 | Extra eyes
+body: (extra eyes, third eye, body horror)
+creative body: (extra eyes, additional eyes:1.2), (eye on forehead, eye on cheek, eye on hand), uneven eyes, body horror
+
+# 15 | Prosthetic arm
+body: (prosthetic arm, mechanical arms, mechanical hands)
+creative body: (mechanical arm, prosthetic arm, metal fingers, exposed gears, brass plating)
+
+# 16 | Doll joints
+body: (doll joints, joints)
+creative body: (doll joints, ball-jointed arms, seam lines on skin, porcelain skin)
+
+# 17 | Crystal growths
+body: (crystal, glowing)
+creative body: (crystal growths on skin, crystals on shoulders, glowing crystal shards embedded in arms)
+
+# 18 | Burn scars
+body: (burn scar, cracked skin, embers)
+creative body: (burn scars, burnt skin on arm, cracked skin, embers glowing in cracks)
+
+# 19 | Cursed arm
+body: (cracked skin, veins, glowing, dark aura)
+creative body: (cursed arm, black arm, blackened fingers, dark veins spreading, red glowing cracks)
+
+# 20 | Bandages
+body: (bandages, bandaged arm, bandaged hand)
+creative body: (bandages, bandaged arm, bandaged torso, wrapped hands, blood stains on bandages)
+
+# 21 | Freckles
+body: (freckles, tan, tanlines)
+creative body: (freckles, freckles on shoulders, sun-kissed skin, tan lines)
+
+# 22 | Body chains
+body: (chain, shackles, cuffs)
+creative body: (chains in skin, broken shackles on wrists, chain marks, rusted iron links)
+
+# 23 | Plant growth
+body: (vines, leaf, flower)
+creative body: (vines growing on body, leaves on skin, flowers sprouting from shoulders, bark-like skin patches)
+
+# 24 | Fins
+body: (head fins, fins, webbed hands, scales)
+creative body: (fin ears, head fins, small arm fins, scales on hips, webbed fingers)
+
+# 25 | Ghostly
+body: (see-through body, transparent, glowing)
+creative body: (translucent body, ghostly fade at fingertips, wispy edges, faint blue glow)
+
+# 26 | Insect wings
+body: (insect wings, butterfly wings)
+creative body: (insect wings, translucent butterfly wings, iridescent wing pattern)
+
+# 27 | Third eye
+body: (third eye, forehead mark)
+creative body: (third eye, eye on forehead, glowing third eye, forehead mark)
+
+# 28 | Muscles
+body: (muscular, abs, veins, broad shoulders)
+creative body: (muscular, toned abs, defined arms, veins, broad shoulders)

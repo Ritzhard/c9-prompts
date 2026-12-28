@@ -1,0 +1,1119 @@
+AZUR LANE    /    93 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# AL 01 | Enterprise | Eagle Union | female
+tag: (enterprise \(azur lane\), azur lane:1.1),
+face: (serious, determined, closed mouth), (purple eyes), (white hair, grey hair, very long hair, straight hair, swept bangs), (peaked cap, military hat), (eyelashes)
+clothes: (black coat, long coat, coat on shoulders, white shirt, red necktie), (black skirt, pleated skirt, black footwear), (rigging, flight deck)
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), bow \(weapon\), (large bow, glowing arrow), (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (serious expression, calm, determined, closed mouth, cool gaze), (purple eyes), (white hair, silver hair, very long hair, straight hair, swept bangs), (black peaked cap, military hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black coat, long coat, coat on shoulders, white shirt, red necktie, fitted), (black skirt, pleated skirt, black boots), (rigging, flight deck)
+creative pose: (from front), standing, archer stance, holding bow, (large bow, glowing arrow, aircraft-shaped arrow), (sea wind, coat billowing)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+outfit: Wedding (Oath) | (wedding dress, white dress, veil, gloves, flower) | (straight-on), standing, holding bouquet, bouquet
+creative outfit: (white wedding dress, veil, gloves, flowers) | (from front), standing, holding bouquet
+outfit: Swimsuit | (white bikini, blue bikini, open shirt, hat) | (straight-on), standing, crossed arms
+creative outfit: (white and blue bikini, open shirt, cap) | (from front), standing, cool pose
+
+# AL 02 | Belfast | Royal Navy | female
+tag: (belfast \(azur lane\), azur lane:1.1),
+face: (light smile, closed mouth, half-closed eyes), (grey hair, white hair, very long hair, straight hair, braid), (maid headdress), (eyelashes)
+clothes: (maid, white apron, cleavage, frills, long sleeves), (shackles), (white gloves, white thighhighs, high heels, black footwear)
+pose: (straight-on), standing, own hands together, (teacup, teapot)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, elegant, composed, closed mouth, half-closed eyes), (silver hair, white hair, very long hair, straight hair, braid), (maid headdress), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (maid, white and blue maid dress, white apron, cleavage, frills, long sleeves), (broken chains on wrists, shackles), (white gloves, white thighhighs, black heels)
+creative pose: (from front), standing, polite pose, hands together, (teacup, teapot)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Cheongsam | (china dress, white dress, side slit, embroidery, gloves) | (straight-on), standing, contrapposto
+creative outfit: (white cheongsam, high slit, blue embroidery, gloves) | (from front), standing, elegant pose
+outfit: Swimsuit | (white bikini, maid headdress, sarong) | (straight-on), standing, holding tray
+creative outfit: (white bikini, maid headdress, sarong) | (from front), standing, holding tray
+outfit: Wedding (Oath) | (wedding dress, white dress, veil, gloves) | (straight-on), standing, holding bouquet, bouquet
+creative outfit: (white wedding dress, veil, gloves) | (from front), standing, holding bouquet
+
+# AL 03 | Atago | Sakura Empire | female
+tag: (atago \(azur lane\), azur lane:1.1),
+face: (light smile, half-closed eyes, closed mouth), (brown eyes), (black hair, very long hair, straight hair, swept bangs), (white ribbon, hair ribbon), (eyelashes)
+body: (dog ears, animal ears)
+clothes: (military uniform, cleavage, gold trim, jacket, black skirt), (white gloves, black thighhighs, high heels, black footwear)
+pose: (straight-on), standing, hand on own chest, holding sword, sword, (katana), (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, mature female, colored extremities
+creative face: (gentle smile, alluring, half-closed eyes, closed mouth, playful), (brown eyes), (black hair, very long hair, straight hair, swept bangs), (white ribbon, hair ribbon), (eyelashes, eyebrows)
+creative body: (dog ears, animal ears, fair skin)
+creative clothes: (white military uniform, cleavage, gold trim, fitted jacket, black skirt), (white gloves, black thighhighs, black heels)
+creative pose: (from front), standing, poised, hand at chest, holding katana, (sheathed katana), (cherry blossom petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, mature woman, colored extremities
+outfit: Swimsuit | (blue bikini, white bikini, sailor collar, sarong, sun hat) | (straight-on), standing, head tilt, (beachball)
+creative outfit: (blue and white bikini, sailor collar, sarong, sun hat) | (from front), standing, playful pose, (beach ball)
+outfit: Wedding (Oath) | (wedding dress, white dress, veil, gloves) | (straight-on), standing, holding bouquet, bouquet
+creative outfit: (white wedding dress, veil, gloves) | (from front), standing, holding bouquet
+
+# AL 04 | Takao | Sakura Empire | female
+tag: (takao \(azur lane\), azur lane:1.1),
+face: (serious, closed mouth), (brown eyes), (black hair, very long hair, high ponytail, swept bangs), (eyelashes)
+body: (dog ears, animal ears)
+clothes: (military uniform, cleavage, jacket, gold trim, black skirt), (white gloves, black thighhighs, black footwear)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (katana), (petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth, dignified), (brown eyes), (black hair, very long hair, high ponytail, swept bangs), (eyelashes, eyebrows)
+creative body: (dog ears, animal ears, fair skin)
+creative clothes: (white military uniform, cleavage, fitted jacket, gold trim, black skirt), (white gloves, black thighhighs, black boots)
+creative pose: (from front), standing, swordswoman stance, holding katana, (drawn katana), (cherry blossom petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (white bikini, blue jacket, sarong) | (straight-on), standing, holding sword, sword, (splashing)
+creative outfit: (white bikini, blue jacket, sarong) | (from front), standing, holding katana, (water splash)
+
+# AL 05 | Prinz Eugen | Iron Blood | female
+tag: (prinz eugen \(azur lane\), azur lane:1.1),
+face: (smug, teasing, half-closed eyes, closed mouth, smirk), (grey hair, white hair, very long hair, red streaks, swept bangs), (iron cross, hair ornament), (eyelashes)
+clothes: (military uniform, cleavage, long sleeves), (black skirt, black thighhighs, black footwear), (rigging)
+pose: (straight-on), standing, hand on own hip, (sea spray, wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (smug smile, teasing, half-closed eyes, closed mouth, mischievous), (silver hair, white hair, very long hair, red streaks, swept bangs), (iron cross, hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black military uniform, cleavage, iron cross emblems, fitted, long sleeves, red accents), (black skirt, black thighhighs, black boots), (rigging)
+creative pose: (from front), standing, relaxed, hand on hip, (sea spray, wind)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Race queen | (race queen, cropped jacket, miniskirt, thigh boots, flag) | (straight-on), standing, holding flag
+creative outfit: (black and red race queen outfit, cropped jacket, short skirt, thigh boots, flag) | (from front), standing, holding flag
+outfit: Swimsuit | (black bikini, red bikini, sunglasses, sarong) | (straight-on), standing, hand on own hip
+creative outfit: (black and red bikini, sunglasses, sarong) | (from front), standing, hand on hip
+
+# AL 06 | Akagi | Sakura Empire | female
+tag: (akagi \(azur lane\), azur lane:1.1),
+face: (seductive smile, half-closed eyes, closed mouth), (red eyes), (brown hair, very long hair, straight hair, swept bangs), (eyelashes)
+body: (multiple tails, fox tail, fox ears, animal ears)
+clothes: (red kimono, black kimono, off shoulder, cleavage, wide sleeves, long sleeves, gold trim), (black thighhighs, sandals)
+pose: (straight-on), standing, (fire, red petals)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, mature female, colored extremities
+creative face: (alluring smile, half-closed eyes, obsessive gaze, closed mouth, sultry), (red eyes), (brown hair, very long hair, straight hair, swept bangs), (eyelashes, eyebrows)
+creative body: (multiple tails, fox tails, nine tails, fox ears, animal ears, fair skin)
+creative clothes: (red and black kimono, off-shoulder, cleavage, wide sleeves, long sleeves, gold trim), (black thighhighs, sandals)
+creative pose: (from front), standing, poised, one hand near lips, (blue foxfire, floating flames, red petals)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, mature woman, colored extremities
+outfit: Swimsuit | (red bikini, black bikini) | (straight-on), standing
+creative outfit: (red and black bikini, sheer wrap) | (from front), standing, alluring pose
+outfit: Party dress | (evening gown, side slit, jewelry) | (straight-on), standing, contrapposto
+creative outfit: (black evening gown, high slit, gold jewelry) | (from front), standing, elegant pose
+
+# AL 07 | Kaga | Sakura Empire | female
+tag: (kaga \(azur lane\), azur lane:1.1),
+face: (expressionless, serious, closed mouth, tsurime), (blue eyes), (white hair, grey hair, short hair, swept bangs), (eyelashes)
+body: (multiple tails, fox tail, white tail, fox ears, animal ears)
+clothes: (blue kimono, white kimono, wide sleeves, long sleeves, gold trim), (white thighhighs, sandals)
+pose: (straight-on), standing, (fire, ofuda)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold expression, stern, calm, closed mouth, sharp gaze), (blue eyes), (white hair, silver hair, short hair, swept bangs), (eyelashes, eyebrows)
+creative body: (multiple tails, white fox tails, nine tails, fox ears, animal ears, fair skin)
+creative clothes: (blue and white kimono, wide sleeves, long sleeves, gold trim), (white thighhighs, sandals)
+creative pose: (from front), standing, poised, (blue foxfire, floating flames, paper talismans)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (white bikini, blue bikini, sarong) | (straight-on), standing, crossed arms
+creative outfit: (white and blue bikini, sarong) | (from front), standing, cool pose
+
+# AL 08 | Illustrious | Royal Navy | female
+tag: (illustrious \(azur lane\), azur lane:1.1),
+face: (light smile, tareme, light blush, closed mouth), (blue eyes), (blonde hair, white hair, very long hair, wavy hair), (white hat, sun hat), (eyelashes)
+clothes: (white dress, dress, cleavage, gold trim, layered skirt), (white gloves, white thighhighs), (rigging)
+pose: (straight-on), standing, contrapposto, holding umbrella, umbrella, (parasol), (sparkle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, kind eyes, soft blush, closed mouth, graceful), (blue eyes), (platinum blonde hair, white hair, very long hair, wavy hair), (white hat, sun hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white dress, elegant dress, cleavage, gold trim, layered skirt), (white gloves, white thighhighs), (rigging)
+creative pose: (from front), standing, graceful pose, holding parasol, (white parasol), (sparkles, soft light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (white bikini, sun hat, sarong) | (straight-on), standing, holding umbrella, umbrella
+creative outfit: (white bikini, sun hat, sarong) | (from front), standing, holding parasol
+outfit: Wedding (Oath) | (wedding dress, white dress, veil) | (straight-on), standing, holding bouquet, bouquet
+creative outfit: (white wedding dress, long veil, lilies) | (from front), standing, holding bouquet
+
+# AL 09 | Sirius | Royal Navy | female
+tag: (sirius \(azur lane\), azur lane:1.1),
+face: (determined, excited, light smile, closed mouth), (red eyes), (white hair, grey hair, short hair, bob cut), (maid headdress), (eyelashes)
+clothes: (maid, white apron, cleavage, frills), (white gloves, white thighhighs, high heels, black footwear)
+pose: (straight-on), standing, own hands together, curtsey, (wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (earnest expression, eager, soft smile, closed mouth, devoted gaze), (red eyes), (white hair, silver hair, short hair, bob cut), (maid headdress), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (maid, blue and white maid dress, white apron, cleavage, frills), (white gloves, white thighhighs, black heels)
+creative pose: (from front), standing, polite pose, curtsy, (sea breeze)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (white bikini, maid headdress, frills) | (straight-on), standing, own hands together
+creative outfit: (white bikini, maid headdress, frills) | (from front), standing, polite pose
+
+# AL 10 | Shinano | Sakura Empire | female
+tag: (shinano \(azur lane\), azur lane:1.1),
+face: (sleepy, half-closed eyes, closed mouth), (grey hair, white hair, very long hair, straight hair), (eyelashes)
+body: (multiple tails, fox tail, white tail, fox ears, animal ears)
+clothes: (white kimono, purple kimono, wide sleeves, long sleeves, off shoulder), (sandals)
+pose: (straight-on), standing, (butterfly, blue light)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sleepy expression, half-closed eyes, dreamy, closed mouth, serene), (silver hair, white hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (multiple tails, white fox tails, nine tails, fox ears, animal ears, fair skin)
+creative clothes: (white and purple kimono, wide sleeves, long sleeves, off-shoulder), (sandals)
+creative pose: (from front), standing, drowsy pose, sleeves drooping, (butterflies, soft blue light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (white bikini, fox tail) | (straight-on), standing
+creative outfit: (white bikini, sheer wrap, fox tails) | (from front), standing, drowsy pose
+
+# AL 11 | Formidable | Royal Navy | female, unmixed
+tag: (formidable \(azur lane\), azur lane:1.1),
+face: (smug, light smile, closed mouth), (blonde hair, very long hair, twintails), (eyelashes)
+clothes: (black dress, white dress, gothic lolita, frills, cleavage, bare shoulders, layered skirt), (black gloves, black thighhighs)
+pose: (straight-on), standing, contrapposto, (rigging, wind)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (haughty expression, proud, gentle smile, closed mouth, elegant), (platinum blonde hair, very long hair, twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and white dress, gothic lolita, frills, cleavage, bare shoulders, layered skirt), (black gloves, black thighhighs)
+creative pose: (from front), standing, elegant pose, hand near cheek, (rigging, sea breeze)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (black bikini, white bikini, sarong, frills) | (straight-on), standing, contrapposto
+creative outfit: (black and white bikini, sarong, frills) | (from front), standing, elegant pose
+
+# AL 12 | Hood | Royal Navy | female
+tag: (hood \(azur lane\), azur lane:1.1),
+face: (light smile, closed mouth, tareme), (blue eyes), (red hair, long hair, wavy hair), (white hat, hat), (eyelashes)
+clothes: (white dress, cleavage, blue trim, gold trim, cape), (white gloves, white thighhighs, high heels)
+pose: (straight-on), standing, contrapposto, holding cup, cup
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, elegant, closed mouth, kind eyes), (blue eyes), (red hair, long hair, wavy hair), (white hat, small hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white dress, cleavage, blue and gold trim, cape), (white gloves, white thighhighs, heels)
+creative pose: (from front), standing, elegant pose, holding teacup, (rigging silhouette)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 13 | Taihou | Sakura Empire | female
+tag: (taihou \(azur lane\), azur lane:1.1),
+face: (smirk, half-closed eyes, blush, closed mouth), (red eyes), (black hair, very long hair, straight hair), (hair ornament), (eyelashes)
+clothes: (red kimono, black kimono, cleavage, off shoulder, wide sleeves), (thighhighs, sandals)
+pose: (straight-on), standing, own hands together, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, half-closed eyes, blush, closed mouth), (red eyes), (black hair, very long hair, straight hair), (hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and black kimono, cleavage, off-shoulder, wide sleeves), (thighhighs, sandals)
+creative pose: (from front), standing, coy pose, hand near mouth, (flight deck rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (red bikini, sarong, hair flower) | (straight-on), standing, own hands together
+creative outfit: (red bikini, sarong, flower in hair) | (from front), standing, coy pose
+outfit: Cheongsam | (china dress, red dress, side slit, gold trim) | (straight-on), standing, contrapposto
+creative outfit: (red cheongsam, high slit, gold embroidery) | (from front), standing, elegant pose
+
+# AL 14 | Bismarck | Iron Blood | female
+tag: (bismarck \(azur lane\), azur lane:1.1),
+face: (serious, closed mouth), (blue eyes), (blonde hair, very long hair, straight hair), (military hat, black hat, peaked cap), (eyelashes)
+clothes: (military uniform, iron cross, gold trim, cleavage), (black coat, coat on shoulders), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, outstretched arm, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (serious expression, stern, dignified, closed mouth), (blue eyes), (blonde hair, very long hair, straight hair), (black military cap, peaked cap), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black military uniform, iron cross, gold trim, cleavage), (black coat, coat on shoulders), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, commanding pose, arm extended, (battleship rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+outfit: Swimsuit | (black bikini, sarong, sunglasses) | (straight-on), standing, crossed arms
+creative outfit: (black bikini, sarong, sunglasses) | (from front), standing, cool pose
+
+# AL 15 | Graf Zeppelin | Iron Blood | female
+tag: (graf zeppelin \(azur lane\), azur lane:1.1),
+face: (expressionless, serious, closed mouth, tsurime), (red eyes), (grey hair, white hair, very long hair, straight hair), (military hat, black hat), (eyelashes)
+clothes: (military uniform, iron cross, cleavage, gold trim), (black coat, long coat), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, hand on own hip, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold expression, stern, closed mouth, sharp gaze), (red eyes), (silver hair, white hair, very long hair, straight hair), (black military cap), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black military uniform, iron cross, cleavage, gold trim), (black coat, long coat), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, commanding pose, (dark rigging, wolf-head rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 16 | Tirpitz | Iron Blood | female, unsure
+tag: (tirpitz \(azur lane\), azur lane:1.1),
+face: (closed mouth, cold), (blue eyes), (grey hair, white hair, very long hair, straight hair), (military hat), (eyelashes)
+body: (pale skin)
+clothes: (military uniform, iron cross, cleavage, coat on shoulders), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, arms at sides, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, cold, closed mouth, lonely gaze), (blue eyes), (silver hair, white hair, very long hair, straight hair), (military cap), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black military uniform, iron cross, cleavage, coat on shoulders), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, still, arms at sides, (battleship rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 17 | Roon | Iron Blood | female, unsure
+tag: (roon \(azur lane\), azur lane:1.1),
+face: (light smile, closed eyes), (green eyes), (brown hair, long hair, braid), (eyelashes)
+clothes: (iron cross, cleavage), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, own hands together, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, closed eyes, sweet, unsettling), (green eyes), (brown hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and black uniform, iron cross, cleavage), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, polite pose, hands together, (rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 18 | Friedrich der Grosse | Iron Blood | female, unsure
+tag: (friedrich der grosse \(azur lane\), azur lane:1.1),
+face: (light smile, motherly, half-closed eyes, closed mouth), (red eyes), (black hair, very long hair, wavy hair), (eyelashes)
+body: (black horns, curved horns, pale skin)
+clothes: (black dress, long dress, cleavage, gold trim), (black gloves, high heels)
+pose: (straight-on), standing, contrapposto, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, mature female, colored extremities
+creative face: (gentle smile, motherly, half-closed eyes, closed mouth), (red eyes), (black hair, very long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (black horns, curved horns, pale skin)
+creative clothes: (black dress, long dress, cleavage, gold trim), (black gloves, heels)
+creative pose: (from front), standing, elegant pose, (huge dark rigging, claw-like arms)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, mature woman, colored extremities
+
+# AL 19 | Musashi | Sakura Empire | female, unsure
+tag: (musashi \(azur lane\), azur lane:1.1),
+face: (light smile, half-closed eyes, closed mouth), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes)
+body: (fox tail, fox ears, animal ear fluff)
+clothes: (black kimono, yellow kimono, cleavage, off shoulder, wide sleeves), (sandals)
+pose: (straight-on), standing, contrapposto, holding fan, hand fan, folding fan
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, mature female, colored extremities
+creative face: (calm smile, regal, half-closed eyes, closed mouth), (yellow eyes), (black hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (fox tails, fox ears, black ear fur, fair skin)
+creative clothes: (black and gold kimono, cleavage, off-shoulder, wide sleeves), (sandals)
+creative pose: (from front), standing, regal pose, holding folding fan
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, mature woman, colored extremities
+
+# AL 20 | Amagi | Sakura Empire | female, unsure
+tag: (amagi \(azur lane\), azur lane:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes), (brown hair, long hair), (eyelashes), (very long hair)
+body: (fox tail, multiple tails, fox ears, animal ear fluff)
+clothes: (red kimono, black kimono, cleavage, wide sleeves), (sandals), (kimono)
+pose: (straight-on), standing, contrapposto, holding fan, hand fan, folding fan
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, calm, half-closed eyes, closed mouth), (purple eyes), (brown hair, long hair), (eyelashes, eyebrows), (very long hair)
+creative body: (fox tails, multiple tails, fox ears, brown ear fur, fair skin), (fox tail)
+creative clothes: (red and black kimono, cleavage, wide sleeves), (sandals), (kimono)
+creative pose: (from front), standing, elegant pose, holding folding fan
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 21 | Dido | Royal Navy | female, unsure
+tag: (dido \(azur lane\), azur lane:1.1),
+face: (shy, smile, blush, excited, closed mouth), (purple eyes), (white hair, long hair), (maid headdress), (eyelashes)
+clothes: (maid, cleavage, apron), (white gloves, white thighhighs, shoes)
+pose: (straight-on), standing, own hands together
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (shy smile, blush, eager, closed mouth), (purple eyes), (white hair, long hair), (maid headdress), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (maid outfit, black and white maid dress, cleavage, apron), (white gloves, white thighhighs, shoes), (maid)
+creative pose: (from front), standing, shy pose, hands together
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 22 | New Jersey | Eagle Union | female, unsure
+tag: (new jersey \(azur lane\), azur lane:1.1),
+face: (grin, one eye closed), (blue eyes), (grey hair, white hair, long hair, blue streaks), (headband), (eyelashes)
+clothes: (cropped jacket, cleavage, short shorts), (gloves, thighhighs, boots)
+pose: (straight-on), standing, v, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin, wink, bold, playful), (blue eyes), (silver hair, white hair, long hair, blue streaks), (rabbit ear headband), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue outfit, cropped jacket, cleavage, short shorts), (gloves, thighhighs, boots)
+creative pose: (from front), standing, confident pose, peace sign, (battleship rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+outfit: Bunny | (playboy bunny, rabbit ears, pantyhose, bowtie, cuffs) | (straight-on), standing, head tilt
+creative outfit: (blue bunny suit, bunny ears, pantyhose, bow tie, cuffs) | (from front), standing, playful pose
+
+# AL 23 | Ark Royal | Royal Navy | female, unsure
+tag: (ark royal \(azur lane\), azur lane:1.1),
+face: (closed mouth), (blue eyes), (black hair, short hair), (eyelashes)
+clothes: (cape, cleavage), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, cool, closed mouth), (blue eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and white uniform, cape, cleavage), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, cool pose, holding bow, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AL 24 | Prince of Wales | Royal Navy | female, unsure
+tag: (prince of wales \(azur lane\), azur lane:1.1),
+face: (smile, closed mouth), (blue eyes), (blonde hair, short hair), (eyelashes)
+clothes: (red coat, cleavage, gold trim), (white gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (confident smile, proud, closed mouth), (blue eyes), (blonde hair, short hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and white uniform, red coat, cleavage, gold trim), (white gloves, boots), (long sleeves)
+creative pose: (from front), standing, commanding pose, holding sword, (rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 25 | Washington | Eagle Union | female, unsure
+tag: (washington \(azur lane\), azur lane:1.1),
+face: (expressionless, closed mouth), (blue eyes), (grey hair, white hair, long hair), (eyelashes)
+clothes: (black jacket, white shirt, cleavage, miniskirt), (black gloves, black thighhighs, boots)
+pose: (straight-on), standing, hand in pocket, (rigging)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold expression, aloof, closed mouth), (blue eyes), (silver hair, white hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black jacket, white top, cleavage, short skirt), (black gloves, black thighhighs, boots)
+creative pose: (from front), standing, aloof pose, hand in pocket, (rigging)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 26 | St. Louis | Eagle Union | female, unsure
+tag: (st. louis \(azur lane\), azur lane:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes), (grey hair, white hair, very long hair), (eyelashes)
+clothes: (black dress, white dress, side slit, cleavage), (black gloves, black thighhighs, high heels)
+pose: (straight-on), standing, contrapposto, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (calm smile, elegant, half-closed eyes, closed mouth), (purple eyes), (silver hair, white hair, very long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and white dress, high slit, cleavage), (black gloves, black thighhighs, heels)
+creative pose: (from front), standing, elegant pose, hand on hip, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Race queen | (race queen, miniskirt, gloves) | (straight-on), standing, holding umbrella, umbrella
+creative outfit: (white and blue race queen outfit, short skirt, gloves) | (from front), standing, holding umbrella
+
+# AL 27 | Indomitable | Royal Navy | female, unsure
+tag: (indomitable \(azur lane\), azur lane:1.1),
+face: (sleepy, half-closed eyes, light smile), (blue eyes), (grey hair, white hair, long hair), (eyelashes)
+clothes: (cleavage, gold trim), (gloves, thighhighs)
+pose: (straight-on), standing, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sleepy expression, half-closed eyes, gentle smile), (blue eyes), (silver hair, white hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and blue outfit, cleavage, gold trim), (gloves, thighhighs)
+creative pose: (from front), standing, drowsy pose, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 28 | Noshiro | Sakura Empire | female, unsure
+tag: (noshiro \(azur lane\), azur lane:1.1),
+face: (light smile, half-closed eyes, closed mouth), (purple eyes), (black hair, long hair), (eyelashes)
+body: (horns)
+clothes: (kimono, cleavage, wide sleeves), (thighhighs, sandals), (obi)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, calm, half-closed eyes, closed mouth), (purple eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (horns, fair skin)
+creative clothes: (kimono-style outfit, cleavage, wide sleeves), (thighhighs, sandals), (obi)
+creative pose: (from front), standing, polite pose, hands together, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 29 | Lexington | Eagle Union | female, unsure
+tag: (lexington \(azur lane\), azur lane:1.1),
+face: (light smile, motherly, half-closed eyes), (blue eyes), (grey hair, long hair), (eyelashes)
+clothes: (cape, gold trim), (white gloves, thighhighs)
+pose: (straight-on), standing, own hands together, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, motherly, half-closed eyes), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, cape, gold trim), (white gloves, thighhighs)
+creative pose: (from front), standing, gentle pose, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 30 | Yorktown | Eagle Union | female, unsure
+tag: (yorktown \(azur lane\), azur lane:1.1),
+face: (light smile, sad), (purple eyes), (white hair, very long hair), (eyelashes)
+clothes: (black dress, long dress, cape, gold trim), (black gloves)
+pose: (straight-on), standing, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, sad, sickly), (purple eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (black dress, long dress, cape, gold trim), (black gloves)
+creative pose: (from front), standing, still, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 31 | Hornet | Eagle Union | female, unsure
+tag: (hornet \(azur lane\), azur lane:1.1),
+face: (grin), (blue eyes), (blonde hair, twintails), (eyelashes)
+clothes: (miniskirt, cape), (boots)
+pose: (straight-on), standing, arm up, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, short skirt, cape), (boots)
+creative pose: (from front), standing, energetic pose, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AL 32 | Essex | Eagle Union | female, unsure
+tag: (essex \(azur lane\), azur lane:1.1),
+face: (smile, determined), (blue eyes), (black hair, short hair), (eyelashes)
+clothes: (jacket, miniskirt), (boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, determined), (blue eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative clothes: (navy uniform, jacket, short skirt), (boots)
+creative pose: (from front), standing, holding bow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 33 | Cleveland | Eagle Union | female, safe, unsure
+tag: (cleveland \(azur lane\), azur lane:1.1),
+face: (grin, tomboy), (red eyes), (blonde hair, side ponytail), (eyelashes)
+clothes: (serafuku, miniskirt), (boots)
+pose: (straight-on), standing, thumbs up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (confident grin, tomboy), (red eyes), (blonde hair, side ponytail), (eyelashes, eyebrows)
+creative clothes: (sailor uniform, white and blue, short skirt), (boots)
+creative pose: (from front), standing, thumbs up, (turrets), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, adult woman, colored extremities
+
+# AL 34 | Baltimore | Eagle Union | female, unsure
+tag: (baltimore \(azur lane\), azur lane:1.1),
+face: (grin), (yellow eyes), (brown hair, ponytail), (eyelashes)
+clothes: (blue jacket, white shirt, miniskirt), (boots)
+pose: (straight-on), standing, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin, sporty), (yellow eyes), (brown hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (navy jacket, white shirt, short skirt), (boots)
+creative pose: (from front), standing, hand on hip, (turrets), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AL 35 | North Carolina | Eagle Union | female, unsure
+tag: (north carolina \(azur lane\), azur lane:1.1),
+face: (light smile), (red eyes), (blonde hair, long hair), (eyelashes)
+clothes: (white dress, gold dress, cleavage), (gloves, high heels)
+pose: (straight-on), standing, contrapposto, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, elegant), (red eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold dress uniform, cleavage), (gloves, heels)
+creative pose: (from front), standing, elegant pose, (battleship rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 36 | South Dakota | Eagle Union | female, unsure
+tag: (south dakota \(azur lane\), azur lane:1.1),
+face: (expressionless, closed mouth), (red eyes), (white hair, long hair), (eyelashes)
+body: (dark skin)
+clothes: (jacket), (gloves, boots)
+pose: (straight-on), standing, crossed arms, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (cool expression, quiet), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (dark skin)
+creative clothes: (black and white uniform, jacket), (gloves, boots)
+creative pose: (from front), standing, arms crossed, (battleship rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AL 37 | Missouri | Eagle Union | female, unsure
+tag: (missouri \(azur lane\), azur lane:1.1),
+face: (smirk, half-closed eyes), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (coat, cleavage), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, half-closed eyes), (red eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and gold uniform, coat, cleavage), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, alluring pose, (battleship rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 38 | Bremerton | Eagle Union | female, unsure
+tag: (bremerton \(azur lane\), azur lane:1.1),
+face: (grin, one eye closed), (pink eyes), (pink hair, streaked hair, twintails), (eyelashes)
+clothes: (crop top, miniskirt, jacket), (sneakers)
+pose: (straight-on), standing, head tilt, (tennis racket), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (playful grin, wink, sporty), (pink eyes), (pink hair, black streaks, twintails), (eyelashes, eyebrows)
+creative clothes: (sporty outfit, crop top, short skirt, jacket), (sneakers)
+creative pose: (from front), standing, playful pose, (tennis racket), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# AL 39 | Honolulu | Eagle Union | female, unsure
+tag: (honolulu \(azur lane\), azur lane:1.1),
+face: (expressionless, tsundere), (red eyes), (black hair, long hair, ponytail), (eyelashes)
+clothes: (miniskirt, cape), (boots)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cool expression, tsundere), (red eyes), (black hair, long hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (navy uniform, short skirt, cape), (boots)
+creative pose: (from front), standing, arms crossed, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 40 | Portland | Eagle Union | female, unsure
+tag: (portland \(azur lane\), azur lane:1.1),
+face: (smile), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (miniskirt), (boots)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, energetic), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, short skirt), (boots)
+creative pose: (from front), standing, cheerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 41 | Shoukaku | Sakura Empire | female, unsure
+tag: (shoukaku \(azur lane\), azur lane:1.1),
+face: (light smile), (red eyes), (white hair, very long hair), (eyelashes)
+clothes: (white kimono, red kimono, wide sleeves), (sandals), (obi)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, earnest), (red eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and red kimono, archer outfit, wide sleeves), (sandals), (obi)
+creative pose: (from front), standing, holding bow, (cranes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 42 | Zuikaku | Sakura Empire | female, unsure
+tag: (zuikaku \(azur lane\), azur lane:1.1),
+face: (grin, determined), (red eyes), (white hair, twintails), (eyelashes)
+clothes: (white kimono, red kimono, miniskirt), (sandals), (obi)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (confident grin, determined), (red eyes), (white hair, twintails), (eyelashes, eyebrows)
+creative clothes: (white and red kimono, archer outfit, short skirt), (sandals), (obi)
+creative pose: (from front), standing, holding bow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# AL 43 | Hiryuu | Sakura Empire | female, unsure
+tag: (hiryuu \(azur lane\), azur lane:1.1),
+face: (smile), (yellow eyes), (orange hair, short hair), (eyelashes)
+clothes: (green kimono, white kimono), (obi)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile), (yellow eyes), (orange hair, short hair), (eyelashes, eyebrows)
+creative clothes: (green and white kimono, archer outfit), (obi)
+creative pose: (from front), standing, holding bow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 44 | Souryuu | Sakura Empire | female, unsure
+tag: (souryuu \(azur lane\), azur lane:1.1),
+face: (smile), (green eyes), (black hair, twintails), (eyelashes)
+clothes: (green kimono), (obi)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile), (green eyes), (dark hair, twintails), (eyelashes, eyebrows)
+creative clothes: (green kimono, archer outfit), (obi)
+creative pose: (from front), standing, holding bow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 45 | Ise | Sakura Empire | female, unsure
+tag: (ise \(azur lane\), azur lane:1.1),
+face: (grin), (red eyes), (black hair, long hair), (eyelashes)
+body: (fox ears)
+clothes: (white kimono, red kimono, cleavage, sarashi), (sandals), (obi)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (fox ears)
+creative clothes: (white and red kimono, cleavage, sarashi), (sandals), (obi)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AL 46 | Hyuuga | Sakura Empire | female, unsure
+tag: (hyuuga \(azur lane\), azur lane:1.1),
+face: (closed mouth, expressionless), (blue eyes), (white hair, long hair), (eyelashes)
+body: (fox ears)
+clothes: (white kimono, blue kimono, cleavage), (sandals), (obi)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (calm expression, stoic), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (fox ears)
+creative clothes: (white and blue kimono, cleavage), (sandals), (obi)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AL 47 | Fusou | Sakura Empire | female, unsure
+tag: (fusou \(azur lane\), azur lane:1.1),
+face: (light smile, sad), (red eyes), (black hair, very long hair), (eyelashes)
+clothes: (white kimono, red kimono, cleavage, wide sleeves), (obi)
+pose: (straight-on), standing, contrapposto, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, melancholy), (red eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and red kimono, cleavage, wide sleeves), (obi)
+creative pose: (from front), standing, elegant pose, (battleship rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 48 | Haruna | Sakura Empire | female, unsure
+tag: (haruna \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (black hair, long hair), (eyelashes)
+clothes: (miko, miniskirt)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, earnest), (blue eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and red miko-style outfit, short skirt)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 49 | Yamato | Sakura Empire | female, unsure
+tag: (yamato \(azur lane\), azur lane:1.1),
+face: (light smile), (red eyes), (black hair, very long hair), (eyelashes)
+clothes: (white kimono, red kimono, gold trim, wide sleeves), (obi)
+pose: (straight-on), standing, holding sword, sword, (cherry blossoms), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (calm smile, dignified), (red eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and red kimono, gold trim, wide sleeves), (obi)
+creative pose: (from front), standing, holding katana, (cherry blossoms), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 50 | Kashino | Sakura Empire | female, unsure
+tag: (kashino \(azur lane\), azur lane:1.1),
+face: (shy, smile), (purple eyes), (purple hair, long hair, braid), (eyelashes)
+body: (cow horns)
+clothes: (apron, cleavage), (shoes)
+pose: (straight-on), standing, holding, milk churn, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, huge breasts, mature female, colored extremities
+creative face: (shy smile, gentle), (purple eyes), (lavender hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (cow horns)
+creative clothes: (white and black outfit, apron, cleavage), (shoes)
+creative pose: (from front), standing, shy pose, holding milk can, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, huge breasts, mature woman, colored extremities
+
+# AL 51 | Yahagi | Sakura Empire | female, unsure
+tag: (yahagi \(azur lane\), azur lane:1.1),
+face: (closed mouth), (yellow eyes), (black hair, ponytail), (eyelashes)
+clothes: (miniskirt)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, cool), (yellow eyes), (black hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (white and red uniform, short skirt)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 52 | Agano | Sakura Empire | female, unsure
+tag: (agano \(azur lane\), azur lane:1.1),
+face: (light smile, motherly), (blue eyes), (black hair, long hair), (eyelashes)
+clothes: (cleavage)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (gentle smile, motherly), (blue eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and red uniform, cleavage)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# AL 53 | Unryuu | Sakura Empire | female, unsure
+tag: (unryuu \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (white hair, very long hair), (eyelashes)
+clothes: (white kimono, gold trim, wide sleeves), (obi)
+pose: (straight-on), standing, contrapposto, (cloud), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, serene), (blue eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white kimono, gold trim, wide sleeves), (obi)
+creative pose: (from front), standing, elegant pose, (clouds), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 54 | Azuma | Sakura Empire | female, unsure
+tag: (azuma \(azur lane\), azur lane:1.1),
+face: (light smile, mature female), (red eyes), (black hair, very long hair), (eyelashes)
+clothes: (cape, cleavage)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (calm smile, mature), (red eyes), (black hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold uniform, cape, cleavage)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 55 | Admiral Hipper | Iron Blood | female, unsure
+tag: (admiral hipper \(azur lane\), azur lane:1.1),
+face: (scowl), (blue eyes), (blonde hair, long hair, twintails), (eyelashes)
+clothes: (iron cross, miniskirt), (boots)
+pose: (straight-on), standing, crossed arms, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (tsundere scowl, proud), (blue eyes), (blonde hair, long hair, twintails), (eyelashes, eyebrows)
+creative clothes: (black and red uniform, iron cross, short skirt), (boots)
+creative pose: (from front), standing, arms crossed, (rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 56 | Scharnhorst | Iron Blood | female, unsure
+tag: (scharnhorst \(azur lane\), azur lane:1.1),
+face: (grin, one eye closed), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (hat), (boots)
+pose: (straight-on), standing, head tilt, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (playful grin, wink), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and red uniform, cap), (boots)
+creative pose: (from front), standing, playful pose, (rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 57 | Gneisenau | Iron Blood | female, unsure
+tag: (gneisenau \(azur lane\), azur lane:1.1),
+face: (serious), (blue eyes), (grey hair, long hair), (eyelashes)
+clothes: (hat)
+pose: (straight-on), standing, arms behind back, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (serious expression, dutiful), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and red uniform, cap)
+creative pose: (from front), standing, arms behind back, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 58 | Peter Strasser | Iron Blood | female, unsure
+tag: (peter strasser \(azur lane\), azur lane:1.1),
+face: (light smile, motherly), (red eyes), (white hair, long hair), (eyelashes)
+clothes: (black dress, white dress, iron cross, cleavage)
+pose: (straight-on), standing, own hands together, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, motherly), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and white dress, iron cross, cleavage)
+creative pose: (from front), standing, gentle pose, (flight deck rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 59 | Ägir | Iron Blood | female, unsure
+tag: (aegir \(azur lane\), azur lane:1.1),
+face: (smirk, half-closed eyes), (red eyes), (grey hair, long hair, red streaks), (eyelashes)
+clothes: (cape, rigging)
+pose: (straight-on), standing, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, half-closed eyes), (red eyes), (silver hair, long hair, red streaks), (eyelashes, eyebrows)
+creative clothes: (black and red revealing outfit, cape, horns-like rigging)
+creative pose: (from front), standing, alluring pose, (dark rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 60 | August von Parseval | Iron Blood | female, unsure
+tag: (august von parseval \(azur lane\), azur lane:1.1),
+face: (closed mouth, cold), (red eyes), (black hair, long hair), (eyelashes)
+body: (horns)
+clothes: (maid, iron cross), (maid headdress, maid apron)
+pose: (straight-on), standing, (rigging), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, cold), (red eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (horns)
+creative clothes: (black maid-like dress, iron cross), (maid headdress, maid apron)
+creative pose: (from front), standing, still, (rigging), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 61 | Hindenburg | Iron Blood | female, unsure
+tag: (hindenburg \(azur lane\), azur lane:1.1),
+face: (smirk), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (cape)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold smile, regal), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and white uniform, cape)
+creative pose: (from front), standing, regal pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 62 | Ulrich von Hutten | Iron Blood | female, unsure
+tag: (ulrich von hutten \(azur lane\), azur lane:1.1),
+face: (expressionless), (red eyes), (white hair, long hair), (eyelashes)
+clothes: (cape)
+pose: (straight-on), standing, crossed arms, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold expression, aloof), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black outfit, cape, revealing)
+creative pose: (from front), standing, arms crossed, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 63 | Elbe | Iron Blood | female, unsure
+tag: (elbe \(azur lane\), azur lane:1.1),
+face: (sleepy, half-closed eyes), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (black dress, white dress, cleavage)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (sleepy expression, lazy), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and white dress, cleavage)
+creative pose: (from front), standing, drowsy pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# AL 64 | Warspite | Royal Navy | female, safe, unsure
+tag: (warspite \(azur lane\), azur lane:1.1),
+face: (smug, determined), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (white dress, gold dress, cape)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (proud expression, determined), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold dress, cape, crown ornament)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# AL 65 | Nelson | Royal Navy | female, unsure
+tag: (nelson \(azur lane\), azur lane:1.1),
+face: (smug), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (cape, cleavage)
+pose: (straight-on), standing, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (proud smile, confident), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, cape, cleavage)
+creative pose: (from front), standing, hand on hip, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 66 | Rodney | Royal Navy | female, unsure
+tag: (rodney \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (blonde hair, short hair), (eyelashes)
+clothes: (cape)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, calm), (blue eyes), (blonde hair, short hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, cape)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 67 | King George V | Royal Navy | female, unsure
+tag: (king george v \(azur lane\), azur lane:1.1),
+face: (smile), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (red cape, gold trim)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (confident smile, dignified), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold uniform, red cape, gold trim)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 68 | Duke of York | Royal Navy | female, unsure
+tag: (duke of york \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (grey hair, long hair), (eyelashes)
+clothes: (cape)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm smile, elegant), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and gold uniform, cape)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 69 | Monarch | Royal Navy | female, unsure
+tag: (monarch \(azur lane\), azur lane:1.1),
+face: (smug), (blue eyes), (grey hair, long hair), (eyelashes)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (proud expression, aloof), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, crown ornament)
+creative pose: (from front), standing, regal pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 70 | Renown | Royal Navy | female, unsure
+tag: (renown \(azur lane\), azur lane:1.1),
+face: (light smile, shy), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (cleavage)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (gentle smile, shy), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, cleavage)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# AL 71 | Repulse | Royal Navy | female, unsure
+tag: (repulse \(azur lane\), azur lane:1.1),
+face: (grin), (blue eyes), (orange hair, short hair), (eyelashes)
+clothes: (miniskirt)
+pose: (straight-on), standing, arm up, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (orange hair, short hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, short skirt)
+creative pose: (from front), standing, cheerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 72 | Victorious | Royal Navy | female, unsure
+tag: (victorious \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (blonde hair, very long hair), (eyelashes)
+clothes: (white dress, gold trim, cleavage)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, elegant), (blue eyes), (blonde hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white dress, gold trim, cleavage)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 73 | Implacable | Royal Navy | female, unsure
+tag: (implacable \(azur lane\), azur lane:1.1),
+face: (light smile, nun), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (nun, veil)
+pose: (straight-on), standing, praying, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, nun), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (nun-like outfit, veil, white and black)
+creative pose: (from front), standing, prayerful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 74 | Sheffield | Royal Navy | female, unsure
+tag: (sheffield \(azur lane\), azur lane:1.1),
+face: (expressionless, maid), (yellow eyes), (black hair, short hair), (eyelashes)
+clothes: (maid, apron), (shoes), (maid headdress, maid apron)
+pose: (straight-on), standing, holding gun, gun, handgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (expressionless, maid), (yellow eyes), (black hair, short hair), (eyelashes, eyebrows)
+creative clothes: (maid outfit, black and white, apron), (shoes), (maid headdress, maid apron)
+creative pose: (from front), standing, holding pistol, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# AL 75 | Edinburgh | Royal Navy | female, unsure
+tag: (edinburgh \(azur lane\), azur lane:1.1),
+face: (shy, smile, clumsy), (blue eyes), (blonde hair, short hair), (glasses), (eyelashes)
+clothes: (maid, apron), (shoes), (maid headdress, maid apron)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (shy smile, clumsy), (blue eyes), (blonde hair, short hair), (glasses), (eyelashes, eyebrows)
+creative clothes: (maid outfit, black and white, apron), (shoes), (maid headdress, maid apron)
+creative pose: (from front), standing, polite pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 76 | Cheshire | Royal Navy | female, unsure
+tag: (cheshire \(azur lane\), azur lane:1.1),
+face: (grin), (yellow eyes), (blonde hair, twintails), (eyelashes)
+clothes: (ribbon, cat print)
+pose: (straight-on), standing, head tilt, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (playful grin, cat-like), (yellow eyes), (blonde hair, twintails), (eyelashes, eyebrows)
+creative clothes: (white and purple outfit, ribbons, cat motifs)
+creative pose: (from front), standing, playful pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 77 | Javelin | Royal Navy | female, safe, unsure
+tag: (javelin \(azur lane\), azur lane:1.1),
+face: (smile), (purple eyes), (purple hair, ponytail), (eyelashes), (high ponytail)
+clothes: (white serafuku, blue serafuku, miniskirt), (boots)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, bright eyes), (purple eyes), (purple hair, ponytail), (eyelashes, eyebrows), (high ponytail)
+creative clothes: (white and blue sailor uniform, short skirt), (boots)
+creative pose: (from front), standing, holding spear, looking at viewer, (holding polearm)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AL 78 | Ayanami | Royal Navy | female, safe, unsure
+tag: (ayanami \(azur lane\), azur lane:1.1),
+face: (sleepy, closed mouth), (red eyes), (grey hair, long hair, ponytail), (headgear), (eyelashes), (high ponytail)
+clothes: (white serafuku, red serafuku, detached sleeves, miniskirt), (boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (sleepy expression, quiet), (red eyes), (silver hair, long hair, ponytail), (mechanical headgear), (eyelashes, eyebrows), (grey hair, high ponytail)
+creative clothes: (white and red sailor uniform, detached sleeves, short skirt), (boots)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AL 79 | Z23 | Royal Navy | female, safe, unsure
+tag: (z23 \(azur lane\), azur lane:1.1),
+face: (serious, glasses), (blue eyes), (grey hair, short hair), (eyelashes)
+clothes: (military uniform, black jacket, white shirt), (iron cross, miniskirt), (boots)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (serious expression, glasses), (blue eyes), (silver hair, short hair), (eyelashes, eyebrows)
+creative clothes: (black and white uniform, iron cross, short skirt), (boots)
+creative pose: (from front), standing, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AL 80 | Jean Bart | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (jean bart \(azur lane\), azur lane:1.1),
+face: (expressionless), (red eyes), (black hair, long hair, ponytail), (eyelashes)
+clothes: (jacket, scarf)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (cool expression, confident), (red eyes), (black hair, long hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (black and gold outfit, jacket, scarf)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 81 | Richelieu | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (richelieu \(azur lane\), azur lane:1.1),
+face: (light smile), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (white dress, gold dress, cape, cleavage)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, regal), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold dress, cape, cleavage)
+creative pose: (from front), standing, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 82 | Gascogne | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (gascogne \(azur lane\), azur lane:1.1),
+face: (expressionless), (blue eyes), (white hair, short hair), (eyelashes)
+clothes: (gloves)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, robotic), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative clothes: (white and blue mechanical outfit, gloves)
+creative pose: (from front), standing, still, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AL 83 | Dunkerque | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (dunkerque \(azur lane\), azur lane:1.1),
+face: (light smile, mature female), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (cape)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, mature), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue uniform, cape)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 84 | Vittorio Veneto | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (vittorio veneto \(azur lane\), azur lane:1.1),
+face: (light smile), (green eyes), (blonde hair, long hair), (eyelashes)
+clothes: (white dress, green dress, gold trim, cleavage)
+pose: (straight-on), standing, contrapposto, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, elegant), (green eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and green dress, gold trim, cleavage)
+creative pose: (from front), standing, elegant pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 85 | Littorio | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (littorio \(azur lane\), azur lane:1.1),
+face: (smile), (green eyes), (red hair, long hair), (eyelashes)
+clothes: (white dress, green dress, cape, rose)
+pose: (straight-on), standing, holding flower, flower, rose, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (confident smile, flamboyant), (green eyes), (red hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and green dress uniform, cape, rose)
+creative pose: (from front), standing, holding rose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AL 86 | Zara | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (zara \(azur lane\), azur lane:1.1),
+face: (smirk), (blue eyes), (blonde hair, long hair), (eyelashes)
+clothes: (cleavage)
+pose: (straight-on), standing, hand on own hip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, confident), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and green uniform, cleavage)
+creative pose: (from front), standing, hand on hip, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 87 | Pola | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (pola \(azur lane\), azur lane:1.1),
+face: (smile, blush), (blue eyes), (brown hair, long hair), (eyelashes)
+clothes: (cleavage)
+pose: (straight-on), standing, holding bottle, bottle, wine bottle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (tipsy smile, blush), (blue eyes), (brown hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and green uniform, cleavage)
+creative pose: (from front), standing, holding wine bottle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# AL 88 | Sovetskaya Rossiya | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (sovetskaya rossiya \(azur lane\), azur lane:1.1),
+face: (expressionless), (blue eyes), (white hair, very long hair), (eyelashes)
+clothes: (fur coat, ushanka), (long sleeves)
+pose: (straight-on), standing, contrapposto, (snow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (cold expression, dignified), (blue eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and red uniform, fur coat, ushanka), (long sleeves)
+creative pose: (from front), standing, regal pose, (snow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 89 | Chapayev | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (chapayev \(azur lane\), azur lane:1.1),
+face: (expressionless), (blue eyes), (white hair, short hair), (eyelashes)
+clothes: (white coat, fur trim, cleavage), (long sleeves)
+pose: (straight-on), standing, holding book, book, (snow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (cool expression, aloof), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative clothes: (white coat, fur trim, cleavage), (long sleeves)
+creative pose: (from front), standing, holding book, (snow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AL 90 | Kronshtadt | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (kronshtadt \(azur lane\), azur lane:1.1),
+face: (smirk), (red eyes), (white hair, long hair), (eyelashes)
+clothes: (fur coat, cleavage), (long sleeves)
+pose: (straight-on), standing, crossed arms, (snow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (confident smirk, bold), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (black and red uniform, fur coat, cleavage), (long sleeves)
+creative pose: (from front), standing, arms crossed, (snow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 91 | Avrora | Iris, Vichya, Sardegna and the North | female, unsure
+tag: (avrora \(azur lane\), azur lane:1.1),
+face: (light smile, motherly), (blue eyes), (grey hair, long hair), (eyelashes)
+clothes: (coat, cleavage), (long sleeves)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, motherly), (blue eyes), (silver hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and red uniform, coat, cleavage), (long sleeves)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# AL 92 | Laffey |  | female, safe, unsure
+tag: (laffey \(azur lane\), azur lane:1.1),
+face: (sleepy, half-closed eyes), (red eyes), (white hair, twintails), (headband), (eyelashes)
+clothes: (off shoulder, white shirt, skirt), (thighhighs)
+pose: (straight-on), standing, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (sleepy expression, half-closed eyes), (red eyes), (white hair, twintails), (rabbit ears headband), (eyelashes, eyebrows)
+creative clothes: (pink jacket off shoulder, white top, skirt), (thighhighs)
+creative pose: (from front), standing, sleepy pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AL 93 | Mikasa |  | female, unsure
+tag: (mikasa \(azur lane\), azur lane:1.1),
+face: (smug), (brown eyes), (black hair, long hair), (eyelashes)
+clothes: (naval uniform, cape)
+pose: (straight-on), standing, hand on hilt, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (proud smile, veteran), (brown eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white naval uniform, cape)
+creative pose: (from front), standing, hand on sword hilt, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities

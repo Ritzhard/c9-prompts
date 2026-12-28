@@ -1,0 +1,471 @@
+GRANBLUE FANTASY    /    38 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# GBF 01 | Djeeta | Protagonist | female, safe
+tag: (djeeta \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, open mouth), (brown eyes), (blonde hair, short hair, bob cut), (pink hairband, hair flower), (eyelashes)
+clothes: (short dress, armor), (gloves, boots, belt)
+pose: (straight-on), standing, holding sword, sword, (short sword)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, bright eyes, open mouth, energetic), (brown eyes), (blonde hair, short hair, bob cut), (pink hairband, flower hair ornament), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (pink and white outfit, short dress, light armor), (gloves, boots, belt)
+creative pose: (from front), standing, adventurous pose, holding sword, (short sword)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# GBF 02 | Gran | Protagonist | male, safe
+tag: (gran \(granblue fantasy\), granblue fantasy:1.1),
+face: (determined, closed mouth), (brown eyes), (brown hair, short hair, messy hair)
+clothes: (blue hoodie, hood down, jacket), (gloves, boots, belt)
+pose: (straight-on), standing, holding sword, sword, (short sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (determined expression, earnest, bright eyes, closed mouth), (brown eyes), (brown hair, short hair, messy hair), youthful
+creative body: (fair skin)
+creative clothes: (blue hoodie, hood down, jacket), (gloves, boots, belt)
+creative pose: (from front), standing, adventurous pose, holding sword, (short sword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# GBF 03 | Katalina |  | female
+tag: (katalina \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth), (blue eyes), (brown hair, very long hair, straight hair), (eyelashes)
+clothes: (armor, breastplate, pauldrons), (blue skirt, gauntlets, armored boots)
+pose: (straight-on), standing, holding sword, (sword)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, dignified, gentle, closed mouth), (blue eyes), (brown hair, very long hair, straight hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (silver armor, breastplate, pauldrons, blue accents), (blue skirt, gauntlets, armored boots)
+creative pose: (from front), standing, knightly stance, holding sword, (luminiera sword, ice-blue blade)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# GBF 04 | Percival | Knights of Wales | male
+tag: (percival \(granblue fantasy\), granblue fantasy:1.1),
+face: (serious, smug, closed mouth), (red eyes), (red hair, short hair, swept bangs)
+clothes: (red armor, plate armor, black armor, gold trim), (red cape), (gauntlets, armored boots)
+pose: (straight-on), standing, contrapposto, holding sword, sword, (flaming sword, fire)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (stern expression, proud, haughty, closed mouth), (red eyes), (red hair, short hair, swept bangs), handsome
+creative body: (fair skin)
+creative clothes: (red armor, black and red plate armor, gold trim), (red cape), (gauntlets, armored boots)
+creative pose: (from front, straight on), standing, regal stance, holding sword, (flaming sword, fire)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GBF 05 | Lancelot | Feendrache Knights | male
+tag: (lancelot \(granblue fantasy\), granblue fantasy:1.1),
+face: (serious, closed mouth), (blue eyes), (black hair, short hair, swept bangs)
+clothes: (blue armor, armor, pauldrons), (blue cape, white tunic), (gauntlets, boots)
+pose: (straight-on), standing, fighting stance, dual wielding, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (serious expression, calm, focused, closed mouth), (blue eyes), (black hair, short hair, swept bangs), handsome
+creative body: (fair skin)
+creative clothes: (blue and silver armor, light armor, pauldrons), (blue cape, white tunic), (gauntlets, boots)
+creative pose: (from front, straight on), standing, ready stance, dual wielding, (twin swords, ice-blue blades)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GBF 06 | Vane | Feendrache Knights | male
+tag: (vane \(granblue fantasy\), granblue fantasy:1.1),
+face: (grin, open mouth, smile), (blue eyes), (blonde hair, short hair, spiked hair)
+clothes: (armor, plate armor, gold trim), (white tunic, cape), (gauntlets, boots)
+pose: (straight-on), standing, holding polearm, polearm, (halberd)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), toned, colored extremities
+creative face: (cheerful grin, bright eyes, open mouth, friendly), (blue eyes), (blonde hair, short hair, spiky hair), handsome
+creative body: (fair skin)
+creative clothes: (silver armor, plate armor, gold trim), (white tunic, cape), (gauntlets, boots)
+creative pose: (from front, straight on), standing, cheerful stance, holding polearm, (halberd, long axe-spear)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), athletic, adult man, colored extremities
+
+# GBF 07 | Siegfried | Feendrache Knights | male
+tag: (siegfried \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth, expressionless, half-closed eyes), (brown eyes), (brown hair, long hair, messy hair), (stubble)
+clothes: (armor, plate armor, black armor), (cape, gauntlets, boots)
+pose: (straight-on), standing, holding sword, greatsword, (sword, sword over shoulder)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, broad shoulders, colored extremities
+creative face: (calm expression, stoic, tired eyes, closed mouth), (brown eyes), (brown hair, long hair, messy hair), (stubble)
+creative body: (fair skin)
+creative clothes: (dark armor, black plate armor, worn metal), (dark cape, gauntlets, boots)
+creative pose: (from front, straight on), standing, relaxed, holding greatsword, (huge greatsword, dark blade, sword over shoulder)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, broad shoulders, adult man, colored extremities
+
+# GBF 08 | Narmaya | Draph | female
+tag: (narmaya \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile, tareme, closed mouth, smile), (purple eyes), (purple hair, pink hair, very long hair, straight hair), (draph), (eyelashes)
+body: (horns, curved horns, pointy ears)
+clothes: (sleeveless shirt, miniskirt, butterfly print), (detached sleeves), (thighhighs, boots)
+pose: (straight-on), standing, fighting stance, holding sword, (katana, sword), (purple butterfly)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, kind eyes, closed mouth, cheerful), (purple eyes), (lavender hair, pink hair, very long hair, straight hair), (draph), (eyelashes, eyebrows)
+creative body: (horns, small curved horns, pointy ears, fair skin)
+creative clothes: (white and purple outfit, sleeveless top, short skirt, butterfly motifs), (detached sleeves, purple accents), (thighhighs, boots)
+creative pose: (from front), standing, swordswoman stance, holding katana, (katana, sheathed second sword), (purple butterflies)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# GBF 09 | Zeta |  | female
+tag: (zeta \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, open mouth), (yellow eyes), (blonde hair, long hair, twintails), (eyelashes)
+clothes: (red jacket, miniskirt), (gloves, thighhighs, boots)
+pose: (straight-on), standing, holding polearm, polearm, (spear)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, cheerful, bold, open mouth), (yellow eyes), (blonde hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red outfit, red jacket, short skirt, black accents), (gloves, thighhighs, boots)
+creative pose: (from front), standing, energetic pose, holding polearm, (arvess, spear, flame head)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, young woman, colored extremities
+
+# GBF 10 | Anila | Draph | female, unmixed
+tag: (anila \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, closed eyes, open mouth, happy), (blonde hair, very long hair, wavy hair), (draph), (eyelashes)
+body: (sheep horns, curled horns, pointy ears)
+clothes: (red ribbon, gloves, boots)
+pose: (straight-on), standing, holding polearm, polearm, (spear, ribbon)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, large breasts, colored extremities
+creative face: (cheerful smile, closed eyes, open mouth, happy), (blonde hair, very long hair, wavy hair), (draph), (eyelashes, eyebrows)
+creative body: (sheep horns, curled horns, pointy ears, fair skin)
+creative clothes: (white and red outfit, sheep motifs, fluffy wool trim), (red ribbon, gloves, boots)
+creative pose: (from front), standing, cheerful pose, holding polearm, (spear, ribbon tied to spear)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, large breasts, adult woman, colored extremities
+
+# GBF 11 | Sandalphon | Primarch | male
+tag: (sandalphon \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth, serious, looking afar), (red eyes), (brown hair, short hair, curly hair)
+body: (feathered wings, white wings, angel wings)
+clothes: (long coat, gold trim), (gloves, boots)
+pose: (straight-on), standing, contrapposto, holding cup, cup, (disposable coffee cup, saucer), (white feathers)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, serious, closed mouth, distant gaze), (red eyes), (brown hair, short hair, curly hair), handsome
+creative body: (white feathered wings, angel wings, fair skin)
+creative clothes: (white and black outfit, long coat, gold trim), (gloves, boots)
+creative pose: (from front), standing, calm pose, holding cup, (coffee cup, saucer), (white feathers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, young man, colored extremities
+
+# GBF 12 | Vira |  | female, unsure
+tag: (vira \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile, half-closed eyes, closed mouth), (red eyes), (blonde hair, long hair, ponytail, ribbon), (eyelashes)
+clothes: (white armor, red armor, armor, cape), (gloves, boots)
+pose: (straight-on), standing, contrapposto, holding sword, (sword)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, devoted, half-closed eyes, closed mouth), (red eyes), (blonde hair, long hair, ponytail, ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white and red armor, light armor, cape), (gloves, boots)
+creative pose: (from front), standing, elegant stance, holding sword, (luminiera sword)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GBF 13 | Ferry |  | female, safe, unsure
+tag: (ferry \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile, smile, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (erune), translucent, ghost, (eyelashes)
+body: (animal ears)
+clothes: (blue dress, white trim, long sleeves), (boots)
+pose: (straight-on), floating, holding whip, whip, (dog), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, cheerful, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (erune), translucent, ghost, (eyelashes, eyebrows)
+creative body: (animal ears)
+creative clothes: (blue dress, white trim, long sleeves), (boots)
+creative pose: (from front), floating, holding whip, (ghost dogs), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# GBF 14 | Heles |  | female, unsure
+tag: (heles, granblue fantasy:1.1),
+face: (closed mouth, expressionless), (purple eyes), (grey hair, white hair, long hair), (erune), (eyelashes)
+body: (animal ears)
+clothes: (armor, plate armor, cape), (gauntlets, boots)
+pose: (straight-on), standing, fighting stance, holding polearm, polearm, (spear)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, stoic, closed mouth), (purple eyes), (silver hair, white hair, long hair), (erune), (eyelashes, eyebrows)
+creative body: (animal ears, fair skin)
+creative clothes: (silver armor, plate armor, cape), (gauntlets, boots)
+creative pose: (from front), standing, ready stance, holding polearm, (long spear)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# GBF 15 | Societte |  | female, unsure
+tag: (societte \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth), (blue eyes), (white hair, grey hair, long hair, braid), (erune), (eyelashes)
+body: (animal ears)
+clothes: (white robe, blue robe, miko, wide sleeves), (sandals)
+pose: (straight-on), standing, holding sword, sword, (katana)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), small breasts, colored extremities
+creative face: (calm expression, gentle, closed mouth), (blue eyes), (white hair, silver hair, long hair, braid), (erune), (eyelashes, eyebrows)
+creative body: (animal ears, fair skin)
+creative clothes: (white and blue robe, shrine maiden outfit, wide sleeves), (sandals)
+creative pose: (from front), standing, graceful, holding sword, (katana)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, small breasts, adult woman, colored extremities
+
+# GBF 16 | Metera |  | female, unsure
+tag: (metera \(granblue fantasy\), granblue fantasy:1.1),
+face: (smirk, half-closed eyes), (green eyes), (blonde hair, long hair, wavy hair), (erune), (eyelashes)
+body: (animal ears)
+clothes: (cleavage, side cutout), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), bow \(weapon\)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (sly smile, alluring, half-closed eyes), (green eyes), (blonde hair, long hair, wavy hair), (erune), (eyelashes, eyebrows)
+creative body: (animal ears, fair skin)
+creative clothes: (revealing outfit, black and green, cleavage, side cutout), (gloves, boots)
+creative pose: (from front), standing, archer stance, holding bow, (holding bow \(weapon\))
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# GBF 17 | Yuel |  | female, unsure
+tag: (yuel \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, open mouth), (red eyes), (red hair, long hair, ponytail), (erune), (eyelashes)
+body: (fox ears), (fox tail)
+clothes: (red kimono, short kimono, cleavage), (sandals)
+pose: (straight-on), dancing, holding fan, folding fan, (hand fan, fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, playful), (red eyes), (red hair, long hair, ponytail), (erune), (eyelashes, eyebrows)
+creative body: (fox ears, fair skin), (fox tail)
+creative clothes: (red kimono, short kimono, cleavage), (sandals)
+creative pose: (from front), dancing, holding folding fan, (red fans, flames), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GBF 18 | Beatrix |  | female, unsure
+tag: (beatrix \(granblue fantasy\), granblue fantasy:1.1),
+face: (smirk, determined, open mouth), (blue eyes), (brown hair, long hair, ponytail), (eyelashes)
+clothes: (black armor, red armor, armor, cleavage, miniskirt), (gloves, thighhighs, boots)
+pose: (straight-on), standing, holding sword, sword, (glowing sword)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (confident expression, determined, open mouth), (blue eyes), (brown hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and red armor, light armor, cleavage, short skirt), (gloves, thighhighs, boots)
+creative pose: (from front), standing, energetic pose, holding sword, (glowing sword)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# GBF 19 | Clarisse |  | female, safe, unsure
+tag: (clarisse \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, one eye closed, v), (green eyes), (orange hair, long hair, ponytail, ribbon), (eyelashes)
+clothes: (white shirt, red jacket), (miniskirt, cape), (gloves, boots)
+pose: (straight-on), standing, head tilt, holding staff, staff, (flask, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful smile, wink, peace sign, energetic), (green eyes), (orange hair, long hair, ponytail, ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red and white outfit, short skirt, cape), (gloves, boots)
+creative pose: (from front), standing, playful pose, holding staff, (alchemy flask, explosion sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, young woman, colored extremities
+
+# GBF 20 | Zooey |  | female, unsure
+tag: (zooey \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth), (red eyes), (white hair, long hair), (eyelashes)
+body: (dark skin)
+clothes: (white armor, black armor, armor, gold trim), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (glowing sword), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle, closed mouth), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (dark skin)
+creative clothes: (white and black armor, light armor, gold trim), (gloves, boots)
+creative pose: (from front), standing, ready stance, holding sword, (glowing sword), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# GBF 21 | Silva |  | female, unsure
+tag: (silva \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth, expressionless), (purple eyes), (grey hair, white hair, long hair), (eyelashes)
+clothes: (long coat, belt), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, rifle, (sniper rifle), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, stoic, closed mouth), (purple eyes), (silver hair, white hair, long hair), (eyelashes, eyebrows), (grey hair)
+creative body: (fair skin)
+creative clothes: (black outfit, long coat, belts), (gloves, boots)
+creative pose: (from front), standing, still, holding rifle, (sniper rifle), looking at viewer, (holding gun)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# GBF 22 | Eustace |  | male, unsure
+tag: (eustace \(granblue fantasy\), granblue fantasy:1.1),
+face: (expressionless, cold, closed mouth), (blue eyes), (brown hair, short hair), (erune)
+body: (animal ears)
+clothes: (black coat, long coat, belt), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (expressionless, cold, closed mouth), (blue eyes), (brown hair, short hair), (erune), handsome
+creative body: (animal ears, fair skin)
+creative clothes: (black coat, long coat, belts), (gloves, boots)
+creative pose: (from front, straight on), standing, still, holding rifle, (heavy rifle), (holding gun)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GBF 23 | Seofon | Eternals | male, unsure
+tag: (seofon \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, open mouth), (blue eyes), (blonde hair, short hair, messy hair)
+clothes: (coat, cape), (gloves, boots)
+pose: (straight-on), standing, holding sword, (floating weapon, sword), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful smile, open mouth, friendly), (blue eyes), (blonde hair, short hair, messy hair), handsome
+creative body: (fair skin)
+creative clothes: (white and blue outfit, light coat, cape), (gloves, boots)
+creative pose: (from front, straight on), standing, relaxed, holding sword, (floating swords), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GBF 24 | Rackam |  | male, unsure
+tag: (rackam \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile), (blue eyes), (blonde hair, short hair, messy hair), (stubble)
+clothes: (open jacket, white shirt, sleeves rolled up), (pants, boots, belt)
+pose: (straight-on), standing, holding gun, gun, rifle, (over shoulder)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (relaxed smile, easygoing, cigarette in mouth), (blue eyes), (blonde hair, short hair, messy hair), (stubble)
+creative body: (fair skin)
+creative clothes: (open jacket, white shirt, rolled sleeves), (trousers, boots, belts)
+creative pose: (from front, straight on), standing, relaxed, holding rifle, (rifle over shoulder)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GBF 25 | Belial | Primarch | male, unsure
+tag: (belial \(granblue fantasy\), granblue fantasy:1.1),
+face: (smirk, half-closed eyes, sinister), (red eyes), (black hair, short hair, messy hair)
+body: (black wings, feathered wings)
+clothes: (black coat, long coat, open clothes, fur trim), (gloves, boots)
+pose: (straight-on), standing, hand up, (black feathers)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (sly smile, half-closed eyes, sinister), (red eyes), (black hair, short hair, messy hair), handsome
+creative body: (black wings, feathered wings, fair skin)
+creative clothes: (black coat, long coat, open chest, fur trim), (gloves, boots)
+creative pose: (from front, straight on), standing, relaxed, hand raised, (black feathers)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GBF 26 | Lyria |  | female, safe, unsure
+tag: (lyria \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile), (blue eyes), (blue hair, long hair), (eyelashes)
+clothes: (white dress, blue trim, short dress), (shoes)
+pose: (straight-on), standing, own hands together, (glowing), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (gentle smile, bright eyes), (blue eyes), (blue hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white dress, blue trim, short dress), (shoes)
+creative pose: (from front), standing, gentle pose, (glowing blue light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# GBF 27 | Rosetta |  | female, unsure
+tag: (rosetta \(granblue fantasy\), granblue fantasy:1.1),
+face: (smirk, mature female), (red eyes), (red hair, long hair, wavy hair), (eyelashes)
+clothes: (black dress, red dress, side slit, rose), (gloves, high heels)
+pose: (straight-on), standing, (rose petals, vines), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, mature), (red eyes), (red hair, long hair, wavy hair), (rose ornament), (eyelashes, eyebrows)
+creative clothes: (black and red dress, high slit, roses), (gloves, heels)
+creative pose: (from front), standing, alluring pose, (rose petals, vines), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# GBF 28 | Eugen |  | male, unsure
+tag: (eugen \(granblue fantasy\), granblue fantasy:1.1),
+face: (grin), (blue eyes), (grey hair, beard)
+clothes: (old man, long coat, belt), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), old man, colored extremities
+creative face: (relaxed grin, veteran), (blue eyes), (grey hair, beard)
+creative clothes: (old soldier outfit, long coat, belts), (long sleeves)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), old man, colored extremities
+
+# GBF 29 | Lucifer |  | male, unsure
+tag: (lucifer \(shingeki no bahamut\), granblue fantasy:1.1),
+face: (expressionless), (blue eyes), (white hair, long hair)
+body: (white wings)
+clothes: (white robe, yellow robe, gold trim), (long sleeves)
+pose: (straight-on), standing, (light particles), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (cold expression, divine), (blue eyes), (white hair, long hair)
+creative body: (six white wings)
+creative clothes: (white and gold robes, gold trim), (long sleeves)
+creative pose: (from front), standing, still, (holy light), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# GBF 30 | Siete |  | male, unsure
+tag: (siete \(granblue fantasy\), granblue fantasy:1.1),
+face: (grin), (blue eyes), (grey hair, short hair)
+clothes: (cape, gold trim)
+pose: (straight-on), standing, holding sword, (floating weapon, sword), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (confident grin, playful), (blue eyes), (silver hair, short hair)
+creative clothes: (white and blue outfit, cape, gold trim)
+creative pose: (from front), standing, holding sword, (floating swords), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GBF 31 | Nier |  | female, safe, unsure
+tag: (nier \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, sad), (red eyes), (black hair, long hair), (eyelashes)
+clothes: (black dress, veil)
+pose: (straight-on), standing, holding scythe, scythe, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (lovestruck smile, gloomy), (red eyes), (black hair, long hair, bangs), (eyelashes, eyebrows)
+creative clothes: (black dress, veil)
+creative pose: (from front), standing, holding scythe, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# GBF 32 | Vaseraga |  | male, unsure
+tag: (vaseraga, granblue fantasy:1.1),
+face: (serious, closed mouth), (red eyes), (black hair)
+body: (horns)
+clothes: (armor), (pauldrons, gauntlets, breastplate)
+pose: (straight-on), standing, holding scythe, scythe, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, quiet), (red eyes), (dark hair)
+creative body: (draph horns)
+creative clothes: (heavy armor, dark plates), (pauldrons, gauntlets, breastplate)
+creative pose: (from front), standing, holding scythe, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# GBF 33 | Lowain |  | male, unsure
+tag: (lowain \(granblue fantasy\), granblue fantasy:1.1),
+face: (grin, comic), (blue eyes), (blonde hair, short hair)
+clothes: (armor, cape)
+pose: (straight-on), standing, dynamic pose, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (dramatic grin, comic), (blue eyes), (blonde hair, short hair)
+creative clothes: (knight armor, cape)
+creative pose: (from front), standing, dramatic pose, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GBF 34 | Kumbhira |  | female, unsure
+tag: (kumbhira \(granblue fantasy\), granblue fantasy:1.1),
+face: (smile, bull), (red eyes), (black hair, long hair), (eyelashes)
+body: (cow horns)
+clothes: (chinese clothes)
+pose: (straight-on), standing, holding axe, axe, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (cheerful smile, bull), (red eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (cow horns)
+creative clothes: (red and gold outfit, chinese style, revealing)
+creative pose: (from front), standing, holding axe, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# GBF 35 | Gabriel |  | female, unsure
+tag: (gabriel \(granblue fantasy\), granblue fantasy:1.1),
+face: (light smile, angel), (blue eyes), (blue hair, long hair), (eyelashes)
+body: (wings)
+clothes: (white robe, blue robe), (long sleeves)
+pose: (straight-on), standing, own hands together, (water), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, archangel), (blue eyes), (blue hair, long hair), (eyelashes, eyebrows)
+creative body: (water wings)
+creative clothes: (white and blue robes), (long sleeves)
+creative pose: (from front), standing, gentle pose, (water), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# GBF 36 | Raphael |  | male, unsure
+tag: (raphael \(granblue fantasy\), granblue fantasy:1.1),
+face: (closed mouth, angel), (green eyes), (green hair, short hair)
+body: (wings)
+clothes: (white robe, green robe), (long sleeves)
+pose: (straight-on), standing, (wind), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, archangel), (green eyes), (green hair, short hair)
+creative body: (wind wings)
+creative clothes: (white and green robes), (long sleeves)
+creative pose: (from front), standing, still, (wind), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# GBF 37 | Uriel |  | male, unsure
+tag: (uriel \(granblue fantasy\), granblue fantasy:1.1),
+face: (serious, angel), (brown eyes), (brown hair, short hair)
+body: (wings)
+clothes: (white robe, brown robe), (long sleeves)
+pose: (straight-on), standing, (rock), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, archangel), (brown eyes), (brown hair, short hair)
+creative body: (earth wings)
+creative clothes: (white and brown robes), (long sleeves)
+creative pose: (from front), standing, still, (rocks), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities
+
+# GBF 38 | Aliza |  | female, safe, unsure
+tag: (aliza \(granblue fantasy\), granblue fantasy:1.1),
+face: (serious, draph), (red eyes), (red hair, long hair, ponytail), (eyelashes)
+body: (horns)
+clothes: (chinese clothes, white shirt, pants), (martial arts)
+pose: (straight-on), fighting stance, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (fierce expression, draph), (red eyes), (red hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (draph horns)
+creative clothes: (martial arts outfit, red and white)
+creative pose: (from front), fighting stance, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), adult woman, colored extremities

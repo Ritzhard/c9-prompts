@@ -1,0 +1,1312 @@
+ARKNIGHTS    /    102 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# AK 01 | Texas | Penguin Logistics | female
+tag: (texas \(arknights\), arknights:1.1),
+face: (expressionless, closed mouth, half-closed eyes), (black hair, long hair, straight hair, swept bangs), (eyelashes)
+body: (wolf tail, wolf ears, animal ears)
+clothes: (black jacket, open jacket, long sleeves, white shirt), (black shorts, black thighhighs, black footwear)
+pose: (straight-on), standing, holding sword, sword, (pocky in mouth)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, cool, calm, closed mouth, half-closed eyes), (black hair, long hair, straight hair, swept bangs), (eyelashes, eyebrows)
+creative body: (wolf tail, wolf ears, animal ears, fair skin)
+creative clothes: (black jacket, open jacket, long sleeves, white shirt, fitted), (black shorts, black thighhighs, black boots)
+creative pose: (from front), standing, relaxed, holding sword, (straight sword lowered at side), (pocky in mouth)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Texas the Omertosa | (black coat, long coat, white shirt, black necktie), (sword) | (straight-on), standing, holding sword, (sword)
+creative outfit: (black mafia coat, long coat, white shirt, black necktie), (sword) | (from front), standing, holding sword, (orange swords of light)
+
+# AK 02 | Exusiai | Penguin Logistics | female
+tag: (exusiai \(arknights\), arknights:1.1),
+face: (smile, open mouth), (red eyes), (red hair, short hair, messy hair), (eyelashes)
+body: (energy wings, angel wings, halo, glowing halo)
+clothes: (black jacket, open jacket, short sleeves, white shirt), (black shorts, black footwear, belt)
+pose: (straight-on), standing, dual wielding, holding gun, gun, (submachine gun), (shell casing, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, energetic, bright eyes, playful), (red eyes), (red hair, short hair, messy hair), (eyelashes, eyebrows)
+creative body: (energy wings, small angel wings, halo, glowing halo, fair skin)
+creative clothes: (black jacket, open jacket, short sleeves, white shirt, fitted), (black shorts, black boots, belts)
+creative pose: (from front), standing, lively pose, dual wielding, holding gun, (submachine guns), (bullet casings, sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 03 | SilverAsh | Karlan Trade | male
+tag: (silverash \(arknights\), arknights:1.1),
+face: (closed mouth, tsurime), (grey hair, short hair, swept bangs)
+body: (snow leopard tail, animal ears, snow leopard ears)
+clothes: (black coat, long coat, fur trim, high collar, gold trim), (black gloves, black pants, black footwear)
+pose: (straight-on), standing, holding sword, (sword), (snowflakes, wind)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, composed, cold gaze, closed mouth, dignified), (grey hair, silver hair, short hair, swept bangs), handsome
+creative body: (snow leopard tail, long fluffy tail, animal ears, snow leopard ears, fair skin)
+creative clothes: (black coat, long coat, fur trim, high collar, fitted, gold trim), (black gloves, black trousers, black boots)
+creative pose: (from front, straight on), standing, upright, holding sword, (longsword, sheathed blade), (snowflakes, cold wind)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 04 | Ch'en | Lungmen Guard Department | female
+tag: (ch'en \(arknights\), arknights:1.1),
+face: (serious, closed mouth, tsurime), (red eyes), (dark blue hair, long hair, swept bangs), (eyelashes)
+body: (dragon tail, dragon horns, curved horns)
+clothes: (police uniform, black jacket, white shirt, necktie), (black shorts, black thighhighs, black footwear)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (glowing sword), (sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, stern, focused, closed mouth, sharp gaze), (red eyes), (dark blue hair, long hair, swept bangs), (eyelashes, eyebrows)
+creative body: (dragon tail, dragon horns, curved horns, fair skin)
+creative clothes: (police uniform, black jacket, white shirt, necktie, fitted), (black shorts, black thighhighs, black boots)
+creative pose: (from front), standing, swordswoman stance, holding sword, (chi xiao, red glowing sword), (red sparks, slash lines)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Ch'en the Holungday | (white one-piece swimsuit, blue one-piece swimsuit, cropped jacket, eyewear on head, water gun) | (straight-on), standing, holding water gun, (splashing)
+creative outfit: (white and blue sporty swimsuit, cropped jacket, sunglasses on head, water gun) | (from front), standing, holding water gun, (water splash)
+
+# AK 05 | Kal'tsit | Rhodes Island | female
+tag: (kal'tsit \(arknights\), arknights:1.1),
+face: (expressionless, cold, serious, closed mouth, half-closed eyes), (green eyes), (green hair, short hair, bob cut, swept bangs), (eyelashes)
+body: (animal ears, pale skin)
+clothes: (lab coat, white coat, long coat, high collar, black shirt), (black skirt, black footwear), (id card, lanyard)
+pose: (straight-on), standing, crossed arms, (glowing)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (expressionless, cold, stern, closed mouth, tired eyes), (green eyes), (green hair, light green hair, short hair, bob cut, swept bangs), (eyelashes, eyebrows)
+creative body: (animal ears, lynx ears, pale skin)
+creative clothes: (white lab coat, long coat, high collar, black shirt), (black skirt, black boots), (id card, lanyard)
+creative pose: (from front), standing, still, arms folded, (mon3tr, skeletal green creature behind her, green glow)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 06 | W | Sarkaz mercenaries | female
+tag: (w \(arknights\), arknights:1.1),
+face: (smirk, smug, grin, half-closed eyes), (red eyes), (white hair, short hair, messy hair), (eyelashes)
+body: (tail, black horns, demon horns)
+clothes: (black jacket, open jacket, coat), (black shorts, black footwear, belt, pouch)
+pose: (straight-on), standing, head tilt, holding, detonator, (grenade launcher, explosive, switch), (smoke, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (sly smile, mischievous, smug, sharp grin, half-closed eyes), (red eyes), (white hair, short hair, messy hair), (eyelashes, eyebrows)
+creative body: (tail, black horns, demon horns, fair skin)
+creative clothes: (black jacket, red accents, open jacket, short coat), (black shorts, black boots, belts, pouches)
+creative pose: (from front), standing, playful pose, holding detonator, (grenade launcher, explosives, detonator switch), (smoke, sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 07 | Skadi | Abyssal Hunters | female
+tag: (skadi \(arknights\), arknights:1.1),
+face: (expressionless, closed mouth, looking afar, sad), (red eyes), (white hair, grey hair, very long hair, straight hair), (black hat, hat), (eyelashes)
+clothes: (black bodysuit, long sleeves, high collar), (black skirt, black thighhighs, black footwear), (black gloves)
+pose: (straight-on), standing, holding sword, (greatsword, sword), (water drop, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (expressionless, quiet, distant gaze, closed mouth, melancholy), (red eyes), (white hair, silver hair, very long hair, straight hair), (black hat, wide-brim hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black outfit, black bodysuit, long sleeves, high collar, fitted), (black skirt, black thighhighs, black boots), (black gloves)
+creative pose: (from front), standing, still, holding sword, (huge greatsword, ornate blade), (water droplets, sea mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+outfit: Skadi the Corrupting Heart | (red dress, white dress, long dress, red hat, ribbon) | (straight-on), standing, singing
+creative outfit: (red and white dress, long dress, wide-brim red hat, ribbons) | (from front), standing, singing pose, (red sea motes)
+
+# AK 08 | Surtr | Sarkaz mercenaries | female
+tag: (surtr \(arknights\), arknights:1.1),
+face: (closed mouth, bored, half-closed eyes), (red eyes), (red hair, very long hair, wavy hair), (eyelashes)
+body: (black horns, demon horns)
+clothes: (black jacket, cleavage, long sleeves), (black skirt, black thighhighs, black footwear)
+pose: (straight-on), standing, holding sword, sword, (flaming sword), (fire, embers)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, bored, half-closed eyes, closed mouth, aloof), (red eyes), (red hair, very long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (black horns, demon horns, fair skin)
+creative clothes: (black outfit, black jacket, cleavage, fitted, long sleeves), (black skirt, black thighhighs, black boots)
+creative pose: (from front), standing, relaxed, holding sword, (flaming sword, laevatain, fiery blade), (flames, embers, heat haze)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 09 | Blaze | Rhodes Island Elite | female
+tag: (blaze \(arknights\), arknights:1.1),
+face: (grin, fang, smug), (blue eyes), (white hair, long hair, messy hair, swept bangs), (eyelashes)
+body: (cat tail, cat ears, animal ears)
+clothes: (red jacket, black jacket, open jacket, black shirt), (black shorts, black thighhighs, boots)
+pose: (straight-on), standing, fighting stance, holding chainsaw, (chainsaw, teeth), (fire, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, large breasts, colored extremities
+creative face: (confident grin, bold, fang, energetic, cocky), (blue eyes), (white hair, long hair, messy hair, swept bangs), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears, animal ears, fair skin)
+creative clothes: (red and black jacket, open jacket, black top, fitted), (black shorts, black thighhighs, boots)
+creative pose: (from front), standing, aggressive stance, holding chainsaw, (large chainsaw, flaming teeth), (flames, sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, large breasts, adult woman, colored extremities
+
+# AK 10 | Lappland | Siracusa | female
+tag: (lappland \(arknights\), arknights:1.1),
+face: (crazy grin, smile, crazy eyes, teeth), (grey eyes), (white hair, long hair, messy hair), (scar across eye, scar on face), (eyelashes)
+body: (wolf tail, white tail, wolf ears, animal ears)
+clothes: (white coat, long coat, high collar), (black shorts, black footwear, belt)
+pose: (straight-on), standing, dual wielding, holding sword, (sword), (dark aura)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (crazy grin, wide smile, manic, teeth, wild eyes), (grey eyes), (white hair, long hair, messy hair), (scar over eye, scar on face), (eyelashes, eyebrows)
+creative body: (wolf tail, white tail, wolf ears, animal ears, fair skin)
+creative clothes: (white coat, long coat, black accents, high collar), (black shorts, black boots, belts)
+creative pose: (from front), standing, wild stance, dual wielding, holding sword, (two swords, curved blades), (dark aura)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 11 | Specter | Abyssal Hunters | female
+tag: (specter \(arknights\), arknights:1.1),
+face: (blank stare, evil smile, wide-eyed), (pink hair, long hair, straight hair), (eyelashes)
+clothes: (nun, habit, white collar, long dress, cross ornament), (black footwear)
+pose: (straight-on), standing, holding chainsaw, (chainsaw), (sparks, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (blank stare, creepy smile, eerie, wide eyes), (pink hair, light pink hair, long hair, straight hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (nun, black habit, white collar, long dress, cross ornament), (black boots)
+creative pose: (from front), standing, holding chainsaw, (large chainsaw), (blood-red sparks, sea mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+outfit: Specter the Unchained | (white dress, long dress, broken chain, veil) | (straight-on), standing, holding scythe, scythe, (fog)
+creative outfit: (white dress, long dress, broken chains, veil) | (from front), standing, holding scythe, (blood-red mist)
+
+# AK 12 | Mostima | Laterano | female
+tag: (mostima \(arknights\), arknights:1.1),
+face: (light smile, half-closed eyes, closed mouth), (blue eyes), (blue hair, long hair, wavy hair), (eyelashes)
+body: (black wings, angel wings, halo, dark halo, horns)
+clothes: (black coat, long coat, open coat), (black footwear)
+pose: (straight-on), standing, holding staff, (staff, key), (clock, blue light)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm smile, mysterious, half-closed eyes, closed mouth, relaxed), (blue eyes), (blue hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (black wings, fallen angel wings, halo, dark halo, horns, fair skin)
+creative clothes: (black coat, long coat, open coat, blue accents), (black boots)
+creative pose: (from front), standing, relaxed, holding staff, (staff with clock ornaments, keys), (floating clocks, blue light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 13 | Hoshiguma | Lungmen Guard Department | female
+tag: (hoshiguma \(arknights\), arknights:1.1),
+face: (smile, closed mouth), (green hair, long hair, swept bangs), (scar on face), (eyelashes)
+body: (tail, single horn, tan)
+clothes: (police uniform, jacket, white shirt), (black pants, black footwear)
+pose: (straight-on), standing, fighting stance, holding shield, (riot shield, shield), (sparks, dust)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, muscular female, large breasts, colored extremities
+creative face: (confident smile, calm, steady gaze, closed mouth, reliable), (green hair, long hair, swept bangs), (scar on face), (eyelashes, eyebrows)
+creative body: (tail, single horn, oni horn, tan skin)
+creative clothes: (police uniform, jacket, white shirt, fitted), (dark trousers, black boots)
+creative pose: (from front), standing, defensive stance, holding shield, (huge riot shield, dragon-head shield), (sparks, dust)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, muscular female, large breasts, adult woman, colored extremities
+
+# AK 14 | Projekt Red | Rhodes Island | female, safe
+tag: (projekt red \(arknights\), arknights:1.1),
+face: (expressionless, cold, closed mouth, tsurime), (red eyes), (white hair, short hair, bob cut), (red hood, hood up), (eyelashes)
+body: (wolf tail, wolf ears)
+clothes: (black shirt, black jacket), (hooded cape, red cape, belt, black shorts, black footwear)
+pose: (straight-on), standing, fighting stance, holding knife, knife, (combat knife, reverse grip), (shadow)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (expressionless, cold, quiet, closed mouth, sharp gaze), (red eyes), (white hair, short hair, bob cut), (red hood, hood up), (eyelashes, eyebrows)
+creative body: (wolf tail, wolf ears, fair skin)
+creative clothes: (red hooded cape, black outfit, belts, black shorts, black boots)
+creative pose: (from front), standing, low stance, holding knife, (combat knife, reverse grip), (shadows)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, slender, adult woman, colored extremities
+
+# AK 16 | Saria | Rhine Lab | female
+tag: (saria \(arknights\), arknights:1.1),
+face: (serious, closed mouth), (yellow eyes), (grey hair, white hair, long hair, straight hair), (eyelashes)
+body: (horns, white horns)
+clothes: (white coat, long coat, high collar), (black bodysuit), (black gloves, boots)
+pose: (straight-on), standing, fighting stance, holding shield, (shield), (syringe gun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (serious expression, stern, calm, closed mouth, steady gaze), (yellow eyes, gold eyes), (silver hair, white hair, long hair, straight hair), (eyelashes, eyebrows)
+creative body: (scaled tail, horns, vouivre horns, white horns)
+creative clothes: (white coat, long coat, high collar), (black bodysuit, armored plates), (black gloves, boots)
+creative pose: (from front), standing, guard stance, holding shield, (large shield, white and grey), (syringe gun), (calcium crystal growths)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AK 17 | Siege | Glasgow | female
+tag: (siege \(arknights\), arknights:1.1),
+face: (closed mouth, serious, tsurime), (green eyes, long eyelashes), (blonde hair, medium hair, swept bangs), (eyelashes)
+body: (lion ears)
+clothes: (grey hoodie, hood down, jacket over hoodie, black hoodie), (black shirt, belt), (black pants, boots, fingerless gloves)
+pose: (straight-on), standing, legs apart, holding hammer, hammer, (war hammer)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, medium breasts, colored extremities
+creative face: (calm expression, confident, stern, closed mouth, sharp gaze), (green eyes, long eyelashes), (blonde hair, medium hair, swept bangs), (eyelashes, eyebrows)
+creative body: (lion ears, round ears)
+creative clothes: (grey hoodie, hood down, black jacket over hoodie), (black shirt, belts), (black pants, boots, fingerless gloves)
+creative pose: (from front), standing, strong stance, holding hammer, (war hammer, heavy steel head), hammer resting on shoulder
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, medium breasts, adult woman, colored extremities
+
+# AK 18 | Shining | Rhodes Island | female
+tag: (shining \(arknights\), arknights:1.1),
+face: (closed mouth, half-closed eyes), (blue eyes, long eyelashes), (white hair, very long hair, straight hair), (black hood, veil), (eyelashes)
+body: (black horns, horns)
+clothes: (black dress, long dress, nun, high collar, white trim), (black gloves, long sleeves)
+pose: (straight-on), standing, holding staff, (staff)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, gentle, serene, closed mouth, half-closed eyes), (blue eyes, pale eyes, long eyelashes), (white hair, very long hair, straight hair), (black hood, veil), (eyelashes, eyebrows)
+creative body: (sarkaz tail, black horns, sarkaz horns)
+creative clothes: (black dress, long dress, nun-like outfit, high collar, white trim), (black gloves, long sleeves)
+creative pose: (from front), standing, serene, holding staff, (cross-shaped staff, sword hidden in staff), (soft holy light)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 19 | Platinum | Kjerag | female
+tag: (platinum \(arknights\), arknights:1.1),
+face: (smile, half-closed eyes, closed mouth), (yellow eyes, long eyelashes), (blonde hair, long hair, ponytail, swept bangs), (eyelashes)
+body: (horse tail, tail, horse ears, animal ear fluff)
+clothes: (white jacket, gold trim, high collar), (black gloves, white footwear)
+pose: (straight-on), standing, fighting stance, holding bow \(weapon\), bow \(weapon\), (compound bow), drawing bow, arrow \(projectile\)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (smile, playful, half-closed eyes, closed mouth, cool), (yellow eyes, long eyelashes), (blonde hair, long hair, ponytail, swept bangs), (eyelashes, eyebrows)
+creative body: (horse tail, blonde tail, horse ears, blonde ear fur)
+creative clothes: (white outfit, white jacket, gold trim, high collar), (black gloves, white boots)
+creative pose: (from front), standing, archer stance, holding bow, (compound bow, white and gold), arrow nocked
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 20 | Schwarz | Rhodes Island | female
+tag: (schwarz \(arknights\), arknights:1.1),
+face: (expressionless, cold, serious, closed mouth, tsurime), (yellow eyes, long eyelashes), (black hair, short hair, bob cut), (eyelashes)
+body: (cat tail, black tail, cat ears, animal ear fluff)
+clothes: (black suit, black jacket, white shirt, black necktie, bodyguard), (black gloves, black skirt, black pantyhose, high heels)
+pose: (straight-on), standing, fighting stance, holding crossbow, (crossbow)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (expressionless, cold, serious, closed mouth, sharp gaze), (yellow eyes, long eyelashes), (black hair, short hair, bob cut), (eyelashes, eyebrows)
+creative body: (cat tail, black tail, cat ears, black ear fur)
+creative clothes: (black suit, black jacket, white shirt, black necktie, bodyguard), (black gloves, black skirt, black pantyhose, heels)
+creative pose: (from front), standing, ready stance, holding crossbow, (black crossbow, loaded bolt)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 21 | Doctor | Rhodes Island | male
+tag: (doctor \(arknights\), arknights:1.1),
+face: (faceless, hood up), (black hood, mask, covered face)
+clothes: (hooded coat, black coat, long coat, high collar), (black gloves, black pants, boots, belt)
+pose: (straight-on), standing, arms at sides
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (faceless, hood up, face hidden), (black hood, dark visor mask, covered face), mysterious
+creative clothes: (black hooded coat, long coat, rhodes island emblem, high collar), (black gloves, dark trousers, boots, belts)
+creative pose: (from front, straight on), standing, still, arms at sides, (tactical tablet in hand)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 22 | Mudrock | Reunion | female, unmixed
+tag: (mudrock \(arknights\), arknights:1.1),
+face: (closed mouth, tareme), (red eyes, long eyelashes), (white hair, long hair, braid), (eyelashes)
+body: (small horns, horns)
+clothes: (armor, hooded cloak), (gauntlets, armored boots)
+pose: (straight-on), standing, holding hammer, hammer, (war hammer), planted, (dust)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, medium breasts, colored extremities
+creative face: (calm expression, quiet, closed mouth, gentle gaze), (red eyes, long eyelashes), (white hair, long hair, braid), (eyelashes, eyebrows)
+creative body: (small horns, sarkaz horns)
+creative clothes: (heavy armor, dark armor, hooded cloak, rock-like plates), (gauntlets, armored boots)
+creative pose: (from front), standing, steady, holding hammer, (huge war hammer, stone head), hammer planted, (rock golem fragments, dust)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, medium breasts, adult woman, colored extremities
+
+# AK 23 | Thorns | Rhodes Island | male, unsure
+tag: (thorns \(arknights\), arknights:1.1),
+face: (closed mouth, expressionless, half-closed eyes), (yellow eyes), (black hair, short hair, messy hair)
+body: (lizard tail, pointy ears)
+clothes: (hooded coat, hood down, long coat, belt), (black gloves, black pants, boots)
+pose: (straight-on), standing, holding sword, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, stoic, closed mouth, tired eyes), (yellow eyes), (black hair, short hair, messy hair), handsome
+creative body: (lizard tail, thin tail, pointed ears, fair skin)
+creative clothes: (dark hooded coat, hood down, long coat, belts), (black gloves, dark trousers, boots)
+creative pose: (from front), standing, relaxed, holding sword, (thin sword, poison drip)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 24 | Phantom | Rhodes Island | male, unsure
+tag: (phantom \(arknights\), arknights:1.1),
+face: (expressionless, cold, closed mouth, shaded face), (red eyes), (grey hair, short hair, messy hair)
+body: (cat tail, cat ears, animal ear fluff, pale skin)
+clothes: (hooded cloak, black cloak, high collar, cloak), (black gloves, black pants, boots)
+pose: (straight-on), standing, holding knife, knife, (dagger), (black cat)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (expressionless, cold, closed mouth, shadowed eyes), (red eyes), (silver hair, short hair, messy hair), handsome
+creative body: (cat tail, cat ears, grey ear fur, pale skin)
+creative clothes: (black hooded cloak, high collar, tattered cloak), (black gloves, dark trousers, boots)
+creative pose: (from front), standing, still, holding knife, (dagger), (cat companion, black cat)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 25 | Mlynar | Kazimierz | male, unsure
+tag: (mlynar \(arknights\), arknights:1.1),
+face: (half-closed eyes, closed mouth), (blue eyes), (blonde hair, short hair, messy hair), (stubble)
+body: (horse tail, horse ears)
+clothes: (brown coat, long coat, white shirt, vest), (gloves, pants, boots)
+pose: (straight-on), standing, hand on hilt, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, mature male, colored extremities
+creative face: (tired expression, calm, half-closed eyes, closed mouth), (blue eyes), (blonde hair, short hair, messy hair), (stubble)
+creative body: (horse tail, horse ears, fair skin)
+creative clothes: (brown coat, long coat, white shirt, vest), (gloves, trousers, boots)
+creative pose: (from front, straight on), standing, relaxed, hand on sword hilt, (sheathed longsword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, mature male, colored extremities
+
+# AK 26 | Gladiia | Abyssal Hunters | female, unsure
+tag: (gladiia \(arknights\), arknights:1.1),
+face: (closed mouth, cold, tsurime), (red eyes), (pink hair, purple hair, long hair, wavy hair), (black hat, hat), (eyelashes)
+body: (pale skin)
+clothes: (black coat, long coat, high collar), (black gloves, black footwear)
+pose: (straight-on), standing, holding polearm, polearm, (spear, harpoon), (water drop)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, cold, closed mouth, sharp gaze), (red eyes), (pink hair, purple hair, long hair, wavy hair), (black hat, wide-brim hat), (eyelashes, eyebrows)
+creative body: (pale skin)
+creative clothes: (black outfit, black coat, long coat, high collar), (black gloves, black boots)
+creative pose: (from front), standing, poised, holding polearm, (long spear, harpoon), (water droplets)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 27 | Nightingale | Rhodes Island | female, unsure
+tag: (nightingale \(arknights\), arknights:1.1),
+face: (closed mouth, half-closed eyes), (blue eyes), (white hair, very long hair, light blue hair), (veil), (eyelashes)
+body: (horns, pale skin)
+clothes: (white dress, long dress, nun, gold trim), (white gloves)
+pose: (straight-on), standing, holding lantern, (lantern, glowing), (staff)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, gentle, half-closed eyes, closed mouth), (blue eyes), (white hair, very long hair, light blue hair), (veil), (eyelashes, eyebrows)
+creative body: (horns, sarkaz horns, pale skin)
+creative clothes: (white dress, long dress, nun-like outfit, gold trim), (white gloves)
+creative pose: (from front), standing, serene, holding lantern, (birdcage lantern, glowing), (staff)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 28 | Liskarm | Rhodes Island | female, unsure
+tag: (liskarm \(arknights\), arknights:1.1),
+face: (serious, closed mouth), (purple eyes), (white hair, grey hair, medium hair), (eyelashes)
+body: (horns, small horns)
+clothes: (black jacket, vest, belt), (black gloves, black shorts, black thighhighs, boots)
+pose: (straight-on), standing, fighting stance, holding shield, (shield, sparks)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serious expression, earnest, closed mouth), (purple eyes), (white hair, grey hair, medium hair), (eyelashes, eyebrows)
+creative body: (lightning tail, horns, small horns, fair skin)
+creative clothes: (black jacket, armored vest, belts), (black gloves, black shorts, black thighhighs, boots)
+creative pose: (from front), standing, guard stance, holding shield, (large shield, electric sparks)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 29 | Swire | L.G.D. | female, unsure
+tag: (swire \(arknights\), arknights:1.1),
+face: (smile, closed mouth), (yellow eyes), (orange hair, blonde hair, long hair, wavy hair), (eyelashes)
+body: (tiger tail, tiger ears)
+clothes: (white jacket, open jacket, police uniform, gold trim), (black skirt, black gloves, black pantyhose, boots)
+pose: (straight-on), standing, holding baton
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (confident smile, proud, closed mouth, bright eyes), (yellow eyes), (orange hair, blonde hair, long hair, wavy hair), (eyelashes, eyebrows)
+creative body: (tiger tail, tiger ears, fair skin)
+creative clothes: (white jacket, open jacket, police uniform, gold trim), (black skirt, black gloves, black pantyhose, boots)
+creative pose: (from front), standing, confident pose, holding baton, (golden baton)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 30 | Pallas | Rhodes Island | female, unsure
+tag: (pallas \(arknights\), arknights:1.1),
+face: (smile, warrior, closed mouth), (green eyes), (blonde hair, long hair, wavy hair), (wreath), (eyelashes)
+body: (small horns, tan)
+clothes: (armor, ancient greek clothes, red cape, chiton), (gauntlets, sandals)
+pose: (straight-on), standing, holding mace, (flask)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, large breasts, colored extremities
+creative face: (confident smile, bold, warrior, closed mouth), (green eyes), (blonde hair, long hair, wavy hair), (laurel wreath), (eyelashes, eyebrows)
+creative body: (small horns, tan skin)
+creative clothes: (greek armor, bronze armor, red cape, white chiton), (gauntlets, sandals)
+creative pose: (from front), standing, heroic pose, holding mace, (wine flask)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, large breasts, adult woman, colored extremities
+
+# AK 31 | Nian | Sui | female, unsure
+tag: (nian \(arknights\), arknights:1.1),
+face: (grin, fang), (red eyes), (white hair, long hair, red streaks), (eyelashes)
+body: (dragon tail, red tail, dragon horns, red horns)
+clothes: (white jacket, red shirt, cleavage, short shorts), (black gloves, boots)
+pose: (straight-on), standing, holding shield, (shield, fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin, fang, playful, bold), (red eyes), (white hair, long hair, red streaks), (eyelashes, eyebrows)
+creative body: (dragon tail, red tail, dragon horns, red horns, fair skin)
+creative clothes: (white jacket, red top, cleavage, short shorts), (black gloves, boots)
+creative pose: (from front), standing, confident pose, holding shield, (bronze shield, flames)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AK 32 | Dusk | Sui | female, unsure
+tag: (dusk \(arknights\), arknights:1.1),
+face: (bored, half-closed eyes, closed mouth), (red eyes), (black hair, very long hair, green streaks), (eyelashes)
+body: (dragon tail, black tail, dragon horns, black horns)
+clothes: (china dress, black dress, green dress, long dress, wide sleeves)
+pose: (straight-on), standing, holding calligraphy brush, (ink)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (bored expression, half-closed eyes, aloof, closed mouth), (red eyes), (black hair, very long hair, green streaks), (eyelashes, eyebrows)
+creative body: (dragon tail, black tail, dragon horns, black horns, fair skin)
+creative clothes: (black and green chinese dress, long dress, wide sleeves)
+creative pose: (from front), standing, aloof pose, holding calligraphy brush, (ink painting creatures, ink splashes)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 33 | Ling | Sui | female, unsure
+tag: (ling \(arknights\), arknights:1.1),
+face: (light smile, half-closed eyes), (blue eyes), (white hair, very long hair, blue streaks), (eyelashes)
+body: (dragon tail, dragon horns, blue horns)
+clothes: (china dress, white dress, blue dress, wide sleeves, cleavage)
+pose: (straight-on), standing, holding gourd, (cloud, fog)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, half-closed eyes, relaxed, tipsy), (blue eyes), (white hair, very long hair, blue streaks), (eyelashes, eyebrows)
+creative body: (dragon tail, dragon horns, blue horns, fair skin)
+creative clothes: (white and blue chinese dress, wide sleeves, cleavage)
+creative pose: (from front), standing, relaxed, holding wine gourd, (summoned clouds, mist)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 34 | Chongyue | Sui | male, unsure
+tag: (chongyue \(arknights\), arknights:1.1),
+face: (light smile, closed eyes), (black hair, long hair, ponytail)
+body: (dragon tail, dragon horns)
+clothes: (robe, chinese clothes, dark, sash, wide sleeves), (boots)
+pose: (straight-on), standing, fighting stance, open hand, (ink)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, muscular, colored extremities
+creative face: (calm smile, serene, closed eyes, composed), (black hair, long hair, ponytail), handsome
+creative body: (dragon tail, dragon horns, fair skin)
+creative clothes: (chinese robes, dark and red outfit, sash, wide sleeves), (wrapped hands, boots)
+creative pose: (from front, straight on), standing, martial arts stance, open palm, (ink splashes)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, muscular, adult man, colored extremities
+
+# AK 35 | Irene | Rhodes Island | female, unsure
+tag: (irene \(arknights\), arknights:1.1),
+face: (determined, serious, closed mouth), (blue eyes), (white hair, grey hair, long hair), (eyelashes)
+body: (head wings, temple)
+clothes: (black coat, white collar, gold trim), (black gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, sword, (rapier), (handgun)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (determined expression, serious, closed mouth), (blue eyes), (white hair, grey hair, long hair), (eyelashes, eyebrows)
+creative body: (head wings, small wings at temples, fair skin)
+creative clothes: (inquisitor uniform, black coat, white collar, gold trim), (black gloves, boots)
+creative pose: (from front), standing, ready stance, holding sword, (rapier), (flintlock pistol)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 36 | Executor | Laterano | male, unsure
+tag: (executor \(arknights\), arknights:1.1),
+face: (expressionless, closed mouth, empty eyes), (black hair, short hair), (halo)
+body: (mini wings, halo)
+clothes: (black suit, black coat, white shirt, black necktie), (black gloves, black pants, shoes)
+pose: (straight-on), standing, holding gun, gun, shotgun, (floating)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (expressionless, stoic, closed mouth, blank gaze), (black hair, short hair), (sankta), handsome
+creative body: (small wings, halo, fair skin)
+creative clothes: (black suit, black coat, white shirt, black necktie), (black gloves, black trousers, shoes)
+creative pose: (from front, straight on), standing, still, holding shotgun, (several firearms floating)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 37 | Hellagur | Ursus | male, unsure
+tag: (hellagur \(arknights\), arknights:1.1),
+face: (closed mouth, serious), (white hair, long hair), (beard), (scar)
+body: (wolf tail, wolf ears)
+clothes: (coat, fur collar, long coat), (gloves, boots)
+pose: (straight-on), standing, holding sword, (sword)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, old man, colored extremities
+creative face: (calm expression, stern, weathered face, closed mouth), (white hair, long hair), (white beard), (scars)
+creative body: (wolf tail, wolf ears)
+creative clothes: (dark coat, fur collar, long coat), (gloves, boots)
+creative pose: (from front, straight on), standing, steady, holding sword, (curved sword)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, old man, colored extremities
+
+# AK 38 | Ebenholz | Leithanien | male, unsure
+tag: (ebenholz \(arknights\), arknights:1.1),
+face: (closed mouth, sad, half-closed eyes), (red eyes), (black hair, short hair)
+body: (goat horns, curled horns, pale skin)
+clothes: (black coat, gold trim, high collar, cape), (white gloves, pants, boots)
+pose: (straight-on), standing, contrapposto, holding staff, (staff \(music\), staff), (musical note)
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm expression, melancholy, closed mouth, half-closed eyes), (red eyes), (black hair, short hair), handsome
+creative body: (goat horns, curled horns, pale skin)
+creative clothes: (black formal coat, gold trim, high collar, cape), (white gloves, trousers, boots)
+creative pose: (from front), standing, elegant pose, holding staff, (musical staff, flute-like staff), (floating music notes)
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 39 | Amiya | Rhodes Island | female, safe
+tag: (amiya \(arknights\), arknights:1.1),
+face: (light smile, determined, closed mouth), (green eyes), (brown hair, long hair), (eyelashes)
+body: (rabbit ears, pointy ears)
+clothes: (hooded jacket, black jacket, hood down, white shirt, blue necktie, black skirt), (ring), (black pantyhose, shoes)
+pose: (straight-on), standing, hand up, (ring)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (gentle smile, determined, closed mouth), (green eyes), (brown hair, long hair), (eyelashes, eyebrows)
+creative body: (rabbit ears, long ears)
+creative clothes: (black hooded jacket, hood down, white shirt, blue necktie, black skirt), (rings on fingers), (black pantyhose, shoes)
+creative pose: (from front), standing, hand raised, (black and blue magic arts, glowing rings)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: Guard | (black coat, long coat, white shirt), (sword) | (straight-on), standing, holding sword, sword, (black fire)
+creative outfit: (black coat, long coat, white shirt), (sword of light) | (from front), standing, holding sword, (black flames)
+
+# AK 40 | Ifrit | Rhodes Island | female, safe, unsure
+tag: (ifrit \(arknights\), arknights:1.1),
+face: (grin, fang), (red eyes), (blonde hair, short hair), (eyelashes)
+body: (black horns, horns)
+clothes: (white jumpsuit, red jumpsuit, jacket, belt), (boots)
+pose: (straight-on), standing, holding flamethrower, (fire), looking at viewer, (flamethrower)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (wild grin, fang, energetic), (red eyes), (blonde hair, short hair), (eyelashes, eyebrows)
+creative body: (black horns, sarkaz horns), (horns)
+creative clothes: (white and red jumpsuit, oversized jacket, belts), (boots)
+creative pose: (from front), standing, holding flamethrower, (flames), looking at viewer, (fire, flamethrower)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 41 | Eyjafjalla | Rhodes Island | female, safe, unsure
+tag: (eyjafjalla \(arknights\), arknights:1.1),
+face: (light smile, shy, closed mouth), (purple eyes), (pink hair, long hair), (eyelashes)
+body: (sheep horns, curled horns)
+clothes: (white dress, black dress), (cape, gold trim), (black thighhighs, shoes)
+pose: (straight-on), standing, holding staff, staff, (lava, embers), looking at viewer, (fire)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (gentle smile, shy, closed mouth), (purple eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative body: (sheep horns, curled horns)
+creative clothes: (white and black outfit, short cape, gold trim), (black stockings, shoes)
+creative pose: (from front), standing, holding staff, (lava, embers), looking at viewer, (fire)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+outfit: The Hvít Aska | (white coat, blue coat, long coat, scarf, blindfold), (staff, ice) | (straight-on), standing, holding staff, staff, (snowflakes)
+creative outfit: (white and blue coat, long coat, scarf, blindfold), (staff with ice) | (from front), standing, holding staff, (volcanic ash, snowflakes)
+
+# AK 42 | Ceobe | Rhodes Island | female, safe, unsure
+tag: (ceobe \(arknights\), arknights:1.1),
+face: (grin, open mouth), (orange eyes), (orange hair, long hair, messy hair), (eyelashes), (brown hair, very long hair)
+body: (dog ears), (dog tail)
+clothes: (white jacket, jacket, black shorts, belt), (boots)
+pose: (straight-on), standing, holding staff, staff, (axe, sparks), looking at viewer, (holding axe)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful grin, open mouth), (orange eyes), (orange hair, long hair, messy hair), (eyelashes, eyebrows), (brown hair, very long hair)
+creative body: (dog ears), (dog tail)
+creative clothes: (white jacket, oversized jacket, black shorts, belts), (boots)
+creative pose: (from front), standing, holding staff, (axe, sparks), looking at viewer, (holding axe)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 43 | Rosmontis | Rhodes Island | female, safe, unsure
+tag: (rosmontis \(arknights\), arknights:1.1),
+face: (expressionless, closed mouth), (pink eyes), (white hair, long hair), (eyelashes)
+body: (cat ears), (cat tail)
+clothes: (white coat, black dress, scarf), (shoes), (long sleeves)
+pose: (straight-on), standing, debris, (telekinesis, rubble), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (expressionless, quiet, closed mouth), (pink eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (cat ears), (cat tail)
+creative clothes: (oversized white coat, black dress, scarf), (shoes), (long sleeves)
+creative pose: (from front), standing, floating debris, (telekinesis, glowing rubble), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 44 | Kroos | Rhodes Island | female, safe, unsure
+tag: (kroos \(arknights\), arknights:1.1),
+face: (closed eyes, smile), (blonde hair, short hair), (eyelashes), (long hair, half-closed eyes)
+body: (rabbit ears)
+clothes: (black jacket, white shirt, miniskirt), (boots)
+pose: (straight-on), standing, holding crossbow
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (closed eyes, cheerful smile), (blonde hair, short hair), (eyelashes, eyebrows), (long hair, half-closed eyes)
+creative body: (rabbit ears)
+creative clothes: (black jacket, white shirt, short skirt), (boots)
+creative pose: (from front), standing, holding crossbow
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 45 | Gummy | Rhodes Island | female, safe, unsure
+tag: (gummy \(arknights\), arknights:1.1),
+face: (smile, open mouth), (blue eyes), (pink hair, short hair), (eyelashes)
+body: (bear ears)
+clothes: (white jacket, apron, shorts), (boots)
+pose: (straight-on), standing, holding frying pan, (shield), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, open mouth), (blue eyes), (pink hair, short hair), (eyelashes, eyebrows)
+creative body: (bear ears)
+creative clothes: (white chef jacket, apron, shorts), (boots)
+creative pose: (from front), standing, holding frying pan, (shield), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 46 | Angelina | Rhodes Island | female, safe, unsure
+tag: (angelina \(arknights\), arknights:1.1),
+face: (light smile, smile), (red eyes), (brown hair, twintails, very long hair), (eyelashes)
+body: (fox tail, fox ears)
+clothes: (black shirt, white jacket), (miniskirt, scarf), (boots)
+pose: (straight-on), standing, holding staff, staff, (orb), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (gentle smile, cheerful), (red eyes), (brown hair, twintails, very long hair), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears)
+creative clothes: (white and black outfit, short skirt, scarf), (boots)
+creative pose: (from front), standing, holding staff, (gravity orbs), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 47 | Goldenglow | Rhodes Island | female, safe, unsure
+tag: (goldenglow \(arknights\), arknights:1.1),
+face: (shy, smile), (blue eyes), (pink hair, long hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (maid, frills, apron), (shoes), (maid headdress, maid apron)
+pose: (straight-on), standing, holding umbrella, umbrella, (drone), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (shy smile, gentle), (blue eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (pink and white maid-like dress, frills, apron), (shoes), (maid headdress, maid apron)
+creative pose: (from front), standing, holding parasol, (pink lightning drones), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 48 | Sora | Rhodes Island | female, safe, unsure
+tag: (sora \(arknights\), arknights:1.1),
+face: (smile, one eye closed), (blue eyes), (white hair, long hair), (eyelashes)
+body: (wolf tail, wolf ears)
+clothes: (idol, blue dress, white dress, ribbon), (boots)
+pose: (straight-on), standing, holding microphone, microphone, (musical note), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (idol smile, wink), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (wolf tail, wolf ears)
+creative clothes: (idol outfit, blue and white dress, ribbons), (boots)
+creative pose: (from front), standing, idol pose, holding microphone, (music notes), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 49 | Myrtle | Rhodes Island | female, safe, unsure
+tag: (myrtle \(arknights\), arknights:1.1),
+face: (smile), (blue eyes), (green hair, short hair), (eyelashes)
+body: (dragon tail, dragon horns, horns)
+clothes: (white dress, green trim), (cape), (boots)
+pose: (straight-on), standing, holding flag, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (cheerful smile, earnest), (blue eyes), (green hair, short hair), (eyelashes, eyebrows)
+creative body: (dragon tail, dragon horns, vouivre horns)
+creative clothes: (white and green outfit, cape), (boots)
+creative pose: (from front), standing, holding flag, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 50 | Mon3tr | Rhodes Island | other, safe, unsure
+tag: (mon3tr \(arknights\), arknights:1.1),
+face: (green eyes, glowing eyes, skull)
+body: (claws)
+clothes: (spine)
+pose: (straight-on), squatting, looking at viewer
+scene: (white background, simple background), (solo, no humans, cowboy shot), colored extremities
+creative face: (glowing green eyes, mechanical skull)
+creative body: (claws)
+creative clothes: (white and green mechanical body, spine)
+creative pose: (from front), crouching, (green energy), looking at viewer
+creative scene: (white background, no background), (solo, no humans, cowboy shot), colored extremities
+
+# AK 51 | Bagpipe |  | female, unsure
+tag: (bagpipe \(arknights\), arknights:1.1),
+face: (grin), (green eyes), (blonde hair, long hair, braid), (eyelashes), (short hair)
+body: (dragon tail, horns)
+clothes: (victorian, armor), (boots), (military uniform, jacket)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer, (lance)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (cheerful grin, energetic), (green eyes), (blonde hair, long hair, braids), (eyelashes, eyebrows), (short hair)
+creative body: (dragon tail, vouivre horns), (horns)
+creative clothes: (green and white victorian soldier uniform, armor pieces), (boots), (military uniform, jacket)
+creative pose: (from front), standing, holding spear, looking at viewer, (holding polearm, lance)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AK 52 | Weedy |  | female, unsure
+tag: (weedy \(arknights\), arknights:1.1),
+face: (closed mouth, serious), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (long coat, belt), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding cannon, (water), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, serious), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and blue outfit, long coat, belts), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, holding cannon, (water), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 53 | Archetto |  | female, unsure
+tag: (archetto \(arknights\), arknights:1.1),
+face: (light smile), (blue eyes), (blonde hair, long hair), (halo), (eyelashes)
+body: (halo, mini wings), (wings)
+clothes: (cape, gold trim), (boots)
+pose: (straight-on), standing, holding crossbow, looking at viewer, (holding bow \(weapon\), bow \(weapon\))
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, earnest), (blue eyes), (blonde hair, long hair), (sankta), (eyelashes, eyebrows)
+creative body: (halo, small wings), (wings)
+creative clothes: (white and blue outfit, cape, gold trim), (boots)
+creative pose: (from front), standing, holding crossbow, looking at viewer, (holding bow \(weapon\))
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 54 | Saga |  | female, unsure
+tag: (saga \(arknights\), arknights:1.1),
+face: (grin), (brown eyes), (black hair, long hair), (eyelashes)
+body: (dog ears), (dog tail)
+clothes: (monk, prayer beads), (sandals)
+pose: (straight-on), standing, holding polearm, polearm, (naginata), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful grin, energetic), (brown eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (dog ears), (dog tail)
+creative clothes: (monk outfit, orange and black, prayer beads), (sandals)
+creative pose: (from front), standing, holding polearm, (naginata), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 55 | Carnelian |  | female, unsure
+tag: (carnelian \(arknights\), arknights:1.1),
+face: (light smile, mature female), (yellow eyes), (white hair, long hair), (eyelashes)
+body: (black horns, curled horns)
+clothes: (coat, jewelry), (boots), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, (storm, lightning), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm smile, mature), (yellow eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (black horns, curled horns)
+creative clothes: (black and gold outfit, coat, gold jewelry), (boots), (long sleeves)
+creative pose: (from front), standing, holding staff, (sand storm, lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 56 | Fiammetta |  | female, unsure
+tag: (fiammetta \(arknights\), arknights:1.1),
+face: (serious, frown), (red eyes), (red hair, short hair), (halo), (eyelashes)
+body: (halo), (wings)
+clothes: (jacket, belt), (gloves, boots)
+pose: (straight-on), standing, holding weapon, weapon, rocket launcher, (explosion), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (stern expression, frown), (red eyes), (red hair, short hair), (sankta), (eyelashes, eyebrows)
+creative body: (halo), (wings)
+creative clothes: (black and red outfit, jacket, belts), (gloves, boots)
+creative pose: (from front), standing, holding launcher, (explosions), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 57 | Horn |  | female, unsure
+tag: (horn \(arknights\), arknights:1.1),
+face: (closed mouth), (blue eyes), (grey hair, long hair), (eyelashes), (white hair, short hair)
+body: (wolf ears), (wolf tail)
+clothes: (blue armor, armor, coat, victorian), (gauntlets, boots), (long sleeves)
+pose: (straight-on), standing, holding shield, shield, (cannon), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (calm expression, dignified), (blue eyes), (grey hair, long hair), (eyelashes, eyebrows), (white hair, short hair)
+creative body: (wolf ears), (wolf tail)
+creative clothes: (blue and silver armor, coat, victorian), (gauntlets, boots), (long sleeves)
+creative pose: (from front), standing, holding shield, (artillery cannon), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AK 58 | Degenbrecher |  | female, unsure
+tag: (degenbrecher \(arknights\), arknights:1.1),
+face: (smirk), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (cat ears)
+clothes: (black coat, long coat, gold trim, gloves), (boots), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cold smile, confident), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (cat ears)
+creative clothes: (black coat, long coat, gold trim, gloves), (boots), (long sleeves)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# AK 59 | Penance |  | female, unsure
+tag: (penance \(arknights\), arknights:1.1),
+face: (serious), (green eyes), (black hair, long hair), (eyelashes)
+body: (wolf ears)
+clothes: (coat, belt), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (stern expression, serious), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (wolf ears)
+creative clothes: (black lawyer outfit, coat, belts), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 60 | Muelsyse |  | female, unsure
+tag: (muelsyse \(arknights\), arknights:1.1),
+face: (light smile, curious), (green eyes), (green hair, long hair), (eyelashes)
+body: (pointy ears)
+clothes: (wide sleeves)
+pose: (straight-on), standing, hand up, (clone), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, curious), (green eyes), (green hair, long hair), (eyelashes, eyebrows)
+creative body: (pointed ears)
+creative clothes: (white and green lab outfit, flowing sleeves)
+creative pose: (from front), standing, hand raised, (water clones), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 61 | Typhon |  | female, unsure
+tag: (typhon \(arknights\), arknights:1.1),
+face: (closed mouth), (yellow eyes), (white hair, long hair), (eyelashes)
+clothes: (hooded cloak), (boots)
+pose: (straight-on), standing, holding bow \(weapon\), bow \(weapon\), (snow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (calm expression, quiet), (yellow eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white and fur outfit, hooded cloak), (boots)
+creative pose: (from front), standing, holding bow, (snow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 62 | Ho'olheyak |  | female, unsure
+tag: (ho'olheyak \(arknights\), arknights:1.1),
+face: (smirk, half-closed eyes), (yellow eyes), (green hair, long hair), (eyelashes)
+body: (snake tail)
+clothes: (snake print)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (sly smile, half-closed eyes), (yellow eyes), (green hair, long hair), (eyelashes, eyebrows)
+creative body: (snake tail)
+creative clothes: (white and green outfit, snake motifs)
+creative pose: (from front), standing, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# AK 63 | Aak |  | male, unsure
+tag: (aak \(arknights\), arknights:1.1),
+face: (smug), (blue eyes), (white hair, short hair), (glasses)
+clothes: (lab coat, white coat, black shirt, belt), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (smug smile, cunning), (blue eyes), (white hair, short hair), (glasses)
+creative clothes: (white lab coat, black shirt, belts), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, holding syringe gun, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 64 | Passenger |  | male, unsure
+tag: (passenger \(arknights\), arknights:1.1),
+face: (light smile), (yellow eyes), (white hair, short hair), (halo)
+body: (halo)
+clothes: (white coat, long coat, gold trim), (gloves, boots), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, (lightning), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (calm smile, gentle), (yellow eyes), (white hair, short hair), (sankta)
+creative body: (halo)
+creative clothes: (white coat, long coat, gold trim), (gloves, boots), (long sleeves)
+creative pose: (from front), standing, holding staff, (lightning), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 65 | Lee |  | male, unsure
+tag: (lee \(arknights\), arknights:1.1),
+face: (light smile, half-closed eyes), (yellow eyes), (black hair, long hair, ponytail)
+body: (dragon tail, dragon horns)
+clothes: (black coat, chinese clothes, long coat), (gloves, shoes), (long sleeves)
+pose: (straight-on), standing, holding cane, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (relaxed smile, half-closed eyes), (yellow eyes), (black hair, long hair, ponytail)
+creative body: (dragon tail, dragon horns)
+creative clothes: (black detective coat, chinese style, long coat), (gloves, shoes), (long sleeves)
+creative pose: (from front), standing, relaxed, holding cane, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 66 | Mizuki |  | male, safe, unsure
+tag: (mizuki \(arknights\), arknights:1.1),
+face: (shy, smile), (blue eyes), (blue hair, short hair)
+clothes: (white shirt, blue jacket, shorts), (shoes)
+pose: (straight-on), standing, own hands together, (jellyfish, tentacles), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (shy smile, mysterious), (blue eyes), (blue hair, short hair)
+creative clothes: (white and blue outfit, jellyfish motifs), (shoes)
+creative pose: (from front), standing, timid pose, (jellyfish, tentacles), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# AK 67 | Silence |  | female, unsure
+tag: (silence \(arknights\), arknights:1.1),
+face: (closed mouth, serious, glasses), (yellow eyes), (brown hair, long hair), (feathers), (eyelashes)
+clothes: (lab coat, white coat), (boots), (long sleeves)
+pose: (straight-on), standing, holding, drone, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serious, glasses), (yellow eyes), (brown hair, long hair), (owl feathers), (eyelashes, eyebrows)
+creative clothes: (white lab coat, black outfit), (boots), (labcoat), (long sleeves)
+creative pose: (from front), standing, holding drone, (medical drone), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 68 | Warfarin |  | female, unsure
+tag: (warfarin \(arknights\), arknights:1.1),
+face: (smile, fang), (red eyes), (white hair, long hair), (eyelashes)
+body: (pointy ears)
+clothes: (lab coat, white coat), (boots), (long sleeves)
+pose: (straight-on), standing, holding bag, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (playful smile, fang), (red eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (pointed ears), (pointy ears)
+creative clothes: (white lab coat, red and black outfit), (boots), (labcoat), (long sleeves)
+creative pose: (from front), standing, holding blood bag, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 69 | Blue Poison |  | female, unsure
+tag: (blue poison \(arknights\), arknights:1.1),
+face: (shy, closed mouth), (blue eyes), (pink hair, twintails), (eyelashes)
+body: (snake tail)
+clothes: (black jacket, hood), (boots)
+pose: (straight-on), standing, holding crossbow, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (shy expression, quiet), (blue eyes), (pink hair, twintails), (eyelashes, eyebrows)
+creative body: (snake tail)
+creative clothes: (black jacket, hood, pink accents), (boots)
+creative pose: (from front), standing, holding crossbow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 70 | Indra |  | female, unsure
+tag: (indra \(arknights\), arknights:1.1),
+face: (grin, fang, smug), (yellow eyes), (blonde hair, short hair), (scar), (eyelashes)
+body: (tiger tail, tiger ears)
+clothes: (jacket, bandaged hand), (boots)
+pose: (straight-on), fighting stance, clenched hands, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (wild grin, fang, cocky), (yellow eyes), (blonde hair, short hair), (scars), (eyelashes, eyebrows)
+creative body: (tiger tail, tiger ears)
+creative clothes: (black and orange outfit, jacket, bandaged hands), (boots)
+creative pose: (from front), fighting stance, fists raised, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AK 71 | Croissant |  | female, unsure
+tag: (croissant \(arknights\), arknights:1.1),
+face: (grin, merchant), (orange eyes), (orange hair, long hair), (eyelashes)
+body: (dog ears)
+clothes: (apron, belt), (boots)
+pose: (straight-on), standing, holding hammer, hammer, (shield), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (cheerful grin, merchant), (orange eyes), (orange hair, long hair), (eyelashes, eyebrows)
+creative body: (dog ears)
+creative clothes: (orange and black outfit, apron, belts), (boots)
+creative pose: (from front), standing, holding hammer, (shield), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AK 72 | Vulcan |  | female, unsure
+tag: (vulcan \(arknights\), arknights:1.1),
+face: (closed mouth), (red eyes), (white hair, short hair), (eyelashes)
+body: (small horns)
+clothes: (blacksmith, apron, gloves), (boots)
+pose: (straight-on), standing, holding hammer, hammer, (sparks), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (calm expression, quiet), (red eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (small horns)
+creative clothes: (blacksmith outfit, apron, gloves), (boots)
+creative pose: (from front), standing, holding hammer, (sparks), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AK 73 | Nearl |  | female, unsure
+tag: (nearl \(arknights\), arknights:1.1),
+face: (light smile), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (horse ears)
+clothes: (white armor, gold armor, cape), (gauntlets, boots)
+pose: (straight-on), standing, holding shield, shield, holding mace, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (gentle smile, noble), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (horse ears)
+creative clothes: (white and gold knight armor, cape), (gauntlets, boots)
+creative pose: (from front), standing, holding shield, holding mace, (light), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+outfit: Radiant Knight | (white armor, gold armor, armor, breastplate, gauntlets, armored skirt), (white cape, horse tail) | (straight-on), standing, holding sword, sword, (lance, energy sword), (light particles)
+creative outfit: (white and gold armor, knight armor, breastplate, gauntlets, armored skirt), (white cape, horse tail) | (from front), standing, knightly stance, holding sword, (lance, glowing light blade), (golden light, light particles)
+
+# AK 74 | Firewatch |  | female, unsure
+tag: (firewatch \(arknights\), arknights:1.1),
+face: (closed mouth, serious), (green eyes), (black hair, long hair), (eyelashes)
+clothes: (hooded cloak, green cloak), (boots)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, serious), (green eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (green hooded cloak, ranger outfit), (boots)
+creative pose: (from front), standing, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 75 | FEater |  | female, unsure
+tag: (feater \(arknights\), arknights:1.1),
+face: (grin), (red eyes), (black hair, white hair, two-tone hair), (eyelashes)
+body: (panda ears)
+clothes: (kung fu, sash), (sneakers)
+pose: (straight-on), fighting stance, kicking, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful grin, energetic), (red eyes), (black and white hair), (eyelashes, eyebrows)
+creative body: (panda ears)
+creative clothes: (black and white kung fu outfit, sash), (sneakers)
+creative pose: (from front), fighting stance, kick, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 76 | Melantha |  | female, safe, unsure
+tag: (melantha \(arknights\), arknights:1.1),
+face: (closed mouth), (purple eyes), (purple hair, short hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (black dress, purple dress), (cape), (boots)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, cool), (purple eyes), (purple hair, short hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (black and purple outfit, cape), (boots)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# AK 77 | Jessica |  | female, unsure
+tag: (jessica \(arknights\), arknights:1.1),
+face: (nervous, glasses), (blue eyes), (black hair, long hair), (eyelashes)
+body: (cat tail, cat ears)
+clothes: (tactical clothes, vest, belt), (boots)
+pose: (straight-on), standing, holding gun, gun, handgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (nervous expression, glasses), (blue eyes), (black hair, long hair), (eyelashes, eyebrows)
+creative body: (cat tail, cat ears)
+creative clothes: (black and blue tactical outfit, vest, belts), (boots)
+creative pose: (from front), standing, holding pistol, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 78 | Gravel |  | female, unsure, unmixed
+tag: (gravel \(arknights\), arknights:1.1),
+face: (smile, maid), (red eyes), (grey hair, short hair), (eyelashes)
+body: (mouse ears)
+clothes: (maid, apron), (shoes), (maid headdress, maid apron)
+pose: (straight-on), standing, holding knife, knife, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, small breasts, colored extremities
+creative face: (cheerful smile, maid), (red eyes), (grey hair, short hair), (eyelashes, eyebrows)
+creative body: (mouse ears)
+creative clothes: (maid outfit, black and white, apron), (shoes), (maid headdress, maid apron)
+creative pose: (from front), standing, holding knife, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, small breasts, adult woman, colored extremities
+
+# AK 79 | Shirayuki |  | female, unsure
+tag: (shirayuki \(arknights\), arknights:1.1),
+face: (closed mouth, ninja), (blue eyes), (white hair, long hair), (eyelashes)
+body: (fox tail, fox ears)
+clothes: (ninja, scarf)
+pose: (straight-on), standing, holding shuriken, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, ninja), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (fox tail, fox ears)
+creative clothes: (white ninja outfit, scarf)
+creative pose: (from front), standing, holding shuriken, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 80 | Utage |  | female, safe, unsure
+tag: (utage \(arknights\), arknights:1.1),
+face: (smile, gyaru), (red eyes), (pink hair, long hair), (eyelashes)
+clothes: (serafuku), (school, long skirt, sukeban), (shoes)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (sleepy smile, gyaru), (red eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative clothes: (school-style sailor uniform, long skirt, sukeban), (shoes)
+creative pose: (from front), standing, holding katana, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# AK 81 | Istina |  | female, safe, unsure
+tag: (istina \(arknights\), arknights:1.1),
+face: (closed mouth, glasses), (blue eyes), (black hair, short hair), (ushanka), (eyelashes)
+clothes: (white coat, blue coat, scarf), (boots), (long sleeves)
+pose: (straight-on), standing, holding book, book, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, glasses), (blue eyes), (dark hair, short hair), (ushanka), (eyelashes, eyebrows)
+creative clothes: (white and blue coat, scarf), (boots), (long sleeves)
+creative pose: (from front), standing, holding book, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, adult woman, colored extremities
+
+# AK 82 | Pramanix |  | female, unsure
+tag: (pramanix \(arknights\), arknights:1.1),
+face: (closed mouth, closed eyes), (white hair, long hair), (eyelashes)
+body: (horns)
+clothes: (white robe, yellow robe), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, (ice)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (serene expression, closed eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horns)
+creative clothes: (white and gold priestess robes), (long sleeves)
+creative pose: (from front), standing, holding staff, (ice)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 83 | Cliffheart |  | female, safe, unsure
+tag: (cliffheart \(arknights\), arknights:1.1),
+face: (grin), (blue eyes), (white hair, short hair), (eyelashes)
+body: (snow leopard tail, snow leopard ears)
+clothes: (climbing, jacket, rope), (boots)
+pose: (straight-on), standing, holding, grappling hook, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, adventurous), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative body: (snow leopard tail, snow leopard ears)
+creative clothes: (climbing outfit, jacket, ropes), (boots)
+creative pose: (from front), standing, holding grappling hook, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, adult woman, colored extremities
+
+# AK 84 | Flamebringer |  | male, unsure
+tag: (flamebringer \(arknights\), arknights:1.1),
+face: (expressionless, scar), (red eyes), (black hair, long hair)
+body: (small horns)
+clothes: (cape)
+pose: (straight-on), standing, holding sword, sword, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cold expression, scars), (red eyes), (dark hair, long hair)
+creative body: (small horns)
+creative clothes: (black and red swordsman outfit, cape)
+creative pose: (from front), standing, holding sword, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 85 | Adnachiel |  | male, unsure
+tag: (adnachiel \(arknights\), arknights:1.1),
+face: (smile), (blue eyes), (blonde hair, short hair), (halo)
+body: (halo), (wings)
+clothes: (gloves), (boots)
+pose: (straight-on), standing, holding crossbow, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (cheerful smile, earnest), (blue eyes), (blonde hair, short hair), (sankta)
+creative body: (halo), (wings)
+creative clothes: (white and blue outfit, gloves), (boots)
+creative pose: (from front), standing, holding crossbow, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 86 | Spot |  | male, unsure
+tag: (spot \(arknights\), arknights:1.1),
+face: (shy, closed mouth), (brown eyes), (brown hair, short hair)
+clothes: (armor), (boots)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (shy expression, quiet), (brown eyes), (brown hair, short hair)
+creative clothes: (dark outfit, armor pieces), (boots)
+creative pose: (from front), standing, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 87 | Midnight |  | male, unsure
+tag: (midnight \(arknights\), arknights:1.1),
+face: (smile), (purple eyes), (white hair, short hair)
+clothes: (black suit, open collar), (shoes)
+pose: (straight-on), standing, holding sword, sword, (rose), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (charming smile, host), (purple eyes), (white hair, short hair)
+creative clothes: (black host suit, open collar), (shoes)
+creative pose: (from front), standing, holding sword, (rose), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 88 | Matterhorn |  | male, unsure
+tag: (matterhorn \(arknights\), arknights:1.1),
+face: (light smile), (blue eyes), (white hair, short hair)
+clothes: (cape), (boots)
+pose: (straight-on), standing, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm smile, gentle), (blue eyes), (white hair, short hair)
+creative clothes: (white and blue outfit, cape), (boots)
+creative pose: (from front), standing, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 89 | Mr. Nothing |  | male, unsure
+tag: (mr. nothing \(arknights\), arknights:1.1),
+face: (smirk), (blue eyes), (black hair, short hair)
+clothes: (black suit, gloves), (shoes)
+pose: (straight-on), standing, (playing card), looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (sly smile, mysterious), (blue eyes), (dark hair, short hair)
+creative clothes: (black suit, gloves), (shoes)
+creative pose: (from front), standing, relaxed, (playing cards), looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, adult man, colored extremities
+
+# AK 90 | Ptilopsis |  | female, safe, unsure
+tag: (ptilopsis \(arknights\), arknights:1.1),
+face: (sleepy, expressionless), (yellow eyes), (white hair, long hair), (eyelashes)
+body: (owl ears)
+clothes: (lab coat, white coat), (long sleeves)
+pose: (straight-on), standing, holding tablet pc, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, colored extremities
+creative face: (sleepy expression, expressionless), (yellow eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (owl ears)
+creative clothes: (white lab coat, black outfit), (long sleeves)
+creative pose: (from front), standing, holding tablet, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, colored extremities
+
+# AK 91 | Provence |  | female, unsure
+tag: (provence \(arknights\), arknights:1.1),
+face: (smile), (yellow eyes), (purple hair, long hair), (eyelashes)
+body: (wolf ears, wolf tail)
+clothes: (white jacket, purple jacket, shorts)
+pose: (straight-on), standing, holding crossbow, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (lazy smile, relaxed), (yellow eyes), (purple hair, long hair), (eyelashes, eyebrows)
+creative body: (wolf ears, wolf tail)
+creative clothes: (white and purple jacket, shorts)
+creative pose: (from front), standing, holding crossbow, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 92 | Astesia |  | female, unsure
+tag: (astesia \(arknights\), arknights:1.1),
+face: (smile), (blue eyes), (blue hair, long hair), (star ornament), (eyelashes)
+clothes: (white dress, blue dress, cape)
+pose: (straight-on), standing, holding sword, sword, (star \(symbol\)), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (dreamy smile, stargazer), (blue eyes), (blue hair, long hair), (star ornaments), (eyelashes, eyebrows)
+creative clothes: (white and blue dress, cape)
+creative pose: (from front), standing, holding sword, (stars), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 93 | Grani |  | female, safe, unsure
+tag: (grani \(arknights\), arknights:1.1),
+face: (grin), (blue eyes), (orange hair, ponytail), (eyelashes)
+body: (horse ears, horse tail)
+clothes: (police, jacket)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (cheerful grin, energetic), (blue eyes), (orange hair, ponytail), (eyelashes, eyebrows)
+creative body: (horse ears, horse tail)
+creative clothes: (police outfit, jacket)
+creative pose: (from front), standing, holding lance, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 94 | Frostleaf |  | female, safe, unsure
+tag: (frostleaf \(arknights\), arknights:1.1),
+face: (expressionless, closed mouth), (purple eyes), (short hair), (headphones), (eyelashes)
+body: (fox ears, fox tail)
+clothes: (jacket, scarf)
+pose: (straight-on), standing, holding polearm, polearm, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (blank expression, quiet), (purple eyes), (light hair, short hair), (headphones), (eyelashes, eyebrows)
+creative body: (fox ears, fox tail)
+creative clothes: (dark jacket, scarf)
+creative pose: (from front), standing, holding halberd, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 95 | Dobermann |  | female, unsure
+tag: (dobermann \(arknights\), arknights:1.1),
+face: (serious), (yellow eyes), (black hair, short hair), (eyelashes)
+body: (dog ears)
+clothes: (coat), (long sleeves)
+pose: (straight-on), standing, holding whip, whip, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), toned, medium breasts, colored extremities
+creative face: (stern expression, drill instructor), (yellow eyes), (dark hair, short hair), (eyelashes, eyebrows)
+creative body: (dog ears)
+creative clothes: (black uniform, coat), (long sleeves)
+creative pose: (from front), standing, holding whip, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), athletic, medium breasts, adult woman, colored extremities
+
+# AK 96 | Blemishine |  | female, safe, unsure
+tag: (blemishine \(arknights\), arknights:1.1),
+face: (smile), (yellow eyes), (blonde hair, long hair), (eyelashes)
+body: (horse ears, horse tail)
+clothes: (white armor, gold armor, cape)
+pose: (straight-on), standing, holding sword, sword, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (energetic smile, earnest), (yellow eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (horse ears, horse tail)
+creative clothes: (white and gold armor, cape)
+creative pose: (from front), standing, holding sword, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 97 | Gavial |  | female, unsure
+tag: (gavial \(arknights\), arknights:1.1),
+face: (grin, warrior), (orange eyes), (black hair, long hair), (eyelashes)
+body: (crocodilian tail)
+clothes: (tribal, armor)
+pose: (straight-on), standing, holding mace, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (fierce grin, warrior), (orange eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative body: (crocodile tail)
+creative clothes: (tribal outfit, armor pieces)
+creative pose: (from front), standing, holding mace, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# AK 98 | Logos |  | male, unsure
+tag: (logos \(arknights\), arknights:1.1),
+face: (closed mouth), (red eyes), (white hair, long hair)
+body: (horns)
+clothes: (black robe, white robe, coat), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), tall, colored extremities
+creative face: (calm expression, elegant), (red eyes), (white hair, long hair)
+creative body: (sarkaz horns)
+creative clothes: (black and white robes, coat), (long sleeves)
+creative pose: (from front), standing, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), tall, adult man, colored extremities
+
+# AK 99 | Theresa |  | female, unsure
+tag: (theresa \(arknights\), arknights:1.1),
+face: (light smile), (pink eyes), (pink hair, long hair), (eyelashes)
+body: (black horns)
+clothes: (white dress, black dress, cape)
+pose: (straight-on), standing, own hands together, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (gentle smile, regal), (pink eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative body: (black horns)
+creative clothes: (white and black dress, cape)
+creative pose: (from front), standing, gentle pose, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# AK 100 | Talulah |  | female, unsure
+tag: (talulah \(arknights\), arknights:1.1),
+face: (expressionless, determined), (blue eyes), (white hair, long hair), (eyelashes)
+body: (horns, dragon tail)
+clothes: (military coat, black coat, scarf), (long sleeves)
+pose: (straight-on), standing, holding sword, sword, (fire), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, medium breasts, colored extremities
+creative face: (cold expression, determined), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (horns, dragon tail)
+creative clothes: (black military coat, scarf), (long sleeves)
+creative pose: (from front), standing, holding sword, (flames), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, medium breasts, adult woman, colored extremities
+
+# AK 101 | Frostnova |  | female, safe, unsure
+tag: (frostnova \(arknights\), arknights:1.1),
+face: (closed mouth), (blue eyes), (white hair, long hair), (eyelashes)
+body: (rabbit ears)
+clothes: (black jacket, hood, scarf)
+pose: (straight-on), standing, (snow, ice), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), colored extremities
+creative face: (calm expression, sickly), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (rabbit ears)
+creative clothes: (black jacket, hood, scarf)
+creative pose: (from front), standing, (snow, ice), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, colored extremities
+
+# AK 102 | Mephisto |  | male, safe, unsure
+tag: (mephisto \(arknights\), arknights:1.1),
+face: (smug, evil smile), (green eyes), (white hair, short hair)
+clothes: (white coat, hood), (long sleeves)
+pose: (straight-on), standing, holding staff, staff, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), male focus, colored extremities
+creative face: (smug smile, cruel), (green eyes), (white hair, short hair)
+creative body: (feathered ears)
+creative clothes: (white coat, hood), (long sleeves)
+creative pose: (from front), standing, holding staff, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), slender, colored extremities
+
+# AK 103 | Patriot |  | male, unsure
+tag: (patriot \(arknights\), arknights:1.1),
+face: (serious, giant), (gas mask)
+body: (horns)
+clothes: (armor, cloak), (pauldrons, gauntlets, breastplate)
+pose: (straight-on), standing, holding polearm, polearm, holding shield, shield, looking at viewer
+scene: (white background, simple background), (solo, 1boy, cowboy shot), muscular, broad shoulders, colored extremities
+creative face: (stern expression, giant), (gas mask)
+creative body: (horns)
+creative clothes: (heavy armor, tattered cloak), (pauldrons, gauntlets, breastplate)
+creative pose: (from front), standing, holding halberd, holding shield, looking at viewer
+creative scene: (white background, no background), (solo, 1boy, cowboy shot), muscular, broad shoulders, adult man, colored extremities

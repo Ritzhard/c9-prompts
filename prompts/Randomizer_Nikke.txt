@@ -1,0 +1,287 @@
+NIKKE    /    23 CHARACTERS
+The randomizer reads this file. The line with # is: number | name | group | gender. After the gender, "safe" (minors, creatures) and "unmixed" keep a character out of True random.
+The parts of a prompt follow, first in Danbooru tags, then in the creative wording. An outfit is: name | clothes | pose.
+
+# NK 01 | Rapi | Counters | female
+tag: (rapi \(nikke\), goddess of victory: nikke:1.1),
+face: (closed mouth, serious, expressionless), (red eyes), (red hair, long hair, straight hair), (eyelashes)
+clothes: (looking back), (red jacket, cropped jacket), (black bodysuit, belt, harness), (black gloves, black thighhighs, boots)
+pose: standing, fighting stance, holding gun, gun, rifle, (assault rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, serious, stoic, closed mouth), (red eyes), (red hair, long hair, straight hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red jacket, cropped jacket, black and red uniform), (black bodysuit, belts, harness), (black gloves, black thighhighs, boots)
+creative pose: (from back, looking back), standing, soldier stance, holding rifle, (assault rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# NK 02 | Anis | Counters | female, unmixed
+tag: (anis \(nikke\), goddess of victory: nikke:1.1),
+face: (smile, open mouth), (yellow eyes), (brown hair, short hair), (beret), (eyelashes)
+clothes: (crop top, cleavage, midriff), (black jacket, open jacket), (black shorts, belt), (gloves, thighhighs, boots)
+pose: (straight-on), standing, head tilt, holding weapon, weapon, grenade launcher
+scene: (white background, simple background), (solo, 1girl, cowboy shot), petite, large breasts, colored extremities
+creative face: (playful smile, cheerful, bright eyes, open mouth), (yellow eyes), (brown hair, short hair), (black beret), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white crop top, cleavage, midriff), (black jacket, open jacket), (black shorts, belts), (gloves, thighhighs, boots)
+creative pose: (from front), standing, playful pose, holding grenade launcher
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), petite, large breasts, adult woman, colored extremities
+outfit: Sparkling Summer | (white bikini, accessories, eyewear on head) | (straight-on), standing, head tilt, (water)
+creative outfit: (white bikini, sparkle accessories, sunglasses on head) | (from front), standing, playful pose, (water)
+
+# NK 03 | Snow White | Pilgrims | female
+tag: (snow white \(nikke\), goddess of victory: nikke:1.1),
+face: (closed mouth, expressionless, looking afar), (blue eyes), (white hair, long hair), (on head), (eyelashes)
+clothes: (white cloak, hooded cloak, cloak), (white bodysuit, armor), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, rifle, (sniper rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (calm expression, stoic, closed mouth, distant gaze), (blue eyes), (white hair, long hair), (visor, eye visor on head), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white cloak, hooded cloak, tattered cloak), (white bodysuit, armor pieces), (gloves, boots)
+creative pose: (from front), standing, still, holding rifle, (huge sniper rifle, long barrel)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# NK 04 | Alice | Missilis | female
+tag: (alice \(nikke\), goddess of victory: nikke:1.1),
+face: (smile, open mouth), (pink eyes), (pink hair, long hair, twintails), (headgear), (eyelashes)
+body: (mechanical ears)
+clothes: (pink bodysuit, skin tight, latex), (white jacket, cropped jacket), (gloves, boots)
+pose: (straight-on), standing, head tilt, holding gun, gun, rifle, (sniper rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful smile, open mouth, bright eyes, playful), (pink eyes), (pink hair, long hair, twintails), (rabbit ear headgear), (eyelashes, eyebrows)
+creative body: (mechanical ears, fair skin)
+creative clothes: (pink bodysuit, skin tight, latex, white accents), (white jacket, cropped jacket), (gloves, boots)
+creative pose: (from front), standing, playful pose, holding rifle, (sniper rifle, pink accents)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+
+# NK 05 | Red Hood | Pilgrims | female
+tag: (red hood \(nikke\), goddess of victory: nikke:1.1),
+face: (grin, fang), (red eyes), (red hair, long hair, messy hair), (eyelashes)
+clothes: (hooded cloak, red cloak, red scarf), (black bodysuit, armor, belt), (gloves, boots)
+pose: (straight-on), standing, legs apart, holding gun, gun, rifle, (sniper rifle)
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (confident grin, bold, fang, energetic), (red eyes), (red hair, long hair, messy hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (red hooded cloak, red scarf), (black bodysuit, armor pieces, belts), (gloves, boots)
+creative pose: (from front), standing, bold stance, holding rifle, (sniper rifle)
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# NK 06 | Helm | Elysion | female
+tag: (helm \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, closed mouth), (blue eyes), (blonde hair, very long hair, wavy hair), (white hat), (eyelashes)
+clothes: (naval uniform, gold trim, cleavage, epaulettes), (white gloves, white thighhighs, boots)
+pose: (straight-on), standing, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (calm smile, dignified, closed mouth, steady gaze), (blue eyes), (blonde hair, very long hair, wavy hair), (white captain hat), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white naval uniform, gold trim, cleavage, epaulettes), (white gloves, white thighhighs, boots)
+creative pose: (from front), standing, commanding pose, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+outfit: Aquamarine | (white one-piece swimsuit, hat, sarong) | (straight-on), standing, hand on own hip
+creative outfit: (white swimsuit, captain hat, sarong) | (from front), standing, commanding pose
+
+# NK 07 | Marian | Counters | female, unsure
+tag: (marian \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, tareme, closed mouth), (blue eyes), (blonde hair, long hair, straight hair), (eyelashes)
+clothes: (military uniform, cleavage), (gloves, thighhighs, boots), (buttons)
+pose: (straight-on), standing, fighting stance, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, kind eyes, closed mouth), (blue eyes), (blonde hair, long hair, straight hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (military uniform, white and blue, cleavage), (gloves, thighhighs, boots), (buttons)
+creative pose: (from front), standing, soldier stance, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# NK 08 | Neon | Counters | female, unsure
+tag: (neon \(nikke\), goddess of victory: nikke:1.1),
+face: (excited, open mouth), (blue eyes), (blonde hair, short hair, streaked hair), (glasses), (eyelashes)
+clothes: (white jacket, cropped jacket, black shirt), (shorts, gloves, boots)
+pose: (straight-on), standing, holding gun, gun, shotgun
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (excited expression, open mouth, energetic, bright eyes), (blue eyes), (blonde hair, short hair, blue streak), (glasses), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (white jacket, cropped jacket, black top), (shorts, gloves, boots)
+creative pose: (from front), standing, excited pose, holding shotgun
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Blue Ocean | (blue bikini, sun hat) | (straight-on), standing, v
+creative outfit: (blue bikini, sun hat) | (from front), standing, peace sign
+
+# NK 09 | Scarlet | Pilgrims | female, unsure
+tag: (scarlet \(nikke\), goddess of victory: nikke:1.1),
+face: (closed mouth, tsurime), (red eyes), (black hair, long hair, red streaks), (eyelashes)
+clothes: (red cape, long coat), (gloves, boots)
+pose: (straight-on), standing, fighting stance, holding sword, (sword), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (calm expression, cool, closed mouth, sharp gaze), (red eyes), (black hair, long hair, red streaks), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (dark outfit, red cape, long coat), (gloves, boots)
+creative pose: (from front), standing, swordswoman stance, holding sword, (wrapped sword), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# NK 10 | Dorothy | Pilgrims | female, unsure
+tag: (dorothy \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, half-closed eyes, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (hair ribbon), (eyelashes)
+clothes: (blue dress, white apron, frills, cleavage), (gloves, high heels)
+pose: (straight-on), standing, contrapposto, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (gentle smile, elegant, half-closed eyes, closed mouth), (blue eyes), (blonde hair, long hair, wavy hair), (hair ribbon), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (blue dress, white apron, frills, cleavage), (gloves, heels)
+creative pose: (from front), standing, elegant pose, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# NK 11 | Modernia | Pilgrims | female, unsure
+tag: (modernia \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, closed mouth), (red eyes), (white hair, very long hair), (eyelashes)
+body: (mechabare)
+clothes: (cleavage), (gloves, boots)
+pose: (straight-on), standing, contrapposto, holding gun, gun, machine gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, innocent, closed mouth), (red eyes), (white hair, very long hair), (eyelashes, eyebrows)
+creative body: (mechanical parts, fair skin)
+creative clothes: (white and red outfit, cleavage), (gloves, boots)
+creative pose: (from front), standing, calm pose, holding machine gun, (large machine gun), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# NK 12 | Privaty | Triangle | female, unsure
+tag: (privaty \(nikke\), goddess of victory: nikke:1.1),
+face: (tsundere, pout, blush, frown), (blue eyes), (grey hair, long hair, twintails), (eyelashes)
+clothes: (cleavage, miniskirt), (gloves, thighhighs, boots)
+pose: (straight-on), standing, crossed arms, holding gun, gun, rifle
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (tsundere, pout, blush, frown), (blue eyes), (grey hair, silver hair, long hair, twintails), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black and white uniform, cleavage, short skirt), (gloves, thighhighs, boots)
+creative pose: (from front), standing, arms crossed, holding rifle
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+outfit: Unkind Maid | (maid, frills, apron, maid headdress) | (straight-on), standing, crossed arms
+creative outfit: (maid outfit, frills, apron, maid headdress) | (from front), standing, arms crossed
+
+# NK 13 | Viper | Elysion | female, unsure
+tag: (viper \(nikke\), goddess of victory: nikke:1.1),
+face: (smirk, half-closed eyes), (green eyes), (purple hair, long hair), (eyelashes)
+clothes: (black bodysuit, cleavage, jacket), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, shotgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (sly smile, half-closed eyes, alluring), (green eyes), (purple hair, long hair), (eyelashes, eyebrows)
+creative body: (fair skin)
+creative clothes: (black bodysuit, cleavage, jacket), (gloves, boots)
+creative pose: (from front), standing, alluring pose, holding shotgun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# NK 14 | Diesel | Missilis | female, unsure
+tag: (diesel \(nikke\), goddess of victory: nikke:1.1),
+face: (smile, open mouth), (blue eyes), (blonde hair, long hair, ponytail), (eyelashes)
+body: (tan)
+clothes: (jacket, crop top, cleavage, overalls), (gloves, boots)
+pose: (straight-on), standing, holding gun, gun, machine gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (cheerful smile, open mouth, friendly), (blue eyes), (blonde hair, long hair, ponytail), (eyelashes, eyebrows)
+creative body: (tan skin)
+creative clothes: (work jacket, crop top, cleavage, overalls), (gloves, boots)
+creative pose: (from front), standing, cheerful pose, holding machine gun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, large breasts, adult woman, colored extremities
+
+# NK 15 | Crown |  | female, unsure
+tag: (crown \(nikke\), goddess of victory: nikke:1.1),
+face: (smile), (red eyes), (blonde hair, long hair), (crown), (eyelashes)
+clothes: (knight, cape)
+pose: (straight-on), standing, holding gun, gun, machine gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (confident smile, regal), (red eyes), (blonde hair, long hair), (crown), (eyelashes, eyebrows)
+creative clothes: (white and gold knight outfit, cape)
+creative pose: (from front), standing, holding machine gun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
+
+# NK 16 | Rapunzel |  | female, unsure
+tag: (rapunzel \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, nun), (green eyes), (blonde hair, very long hair), (eyelashes)
+clothes: (nun, veil, cleavage)
+pose: (straight-on), standing, praying, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, nun), (green eyes), (blonde hair, very long hair), (eyelashes, eyebrows)
+creative clothes: (white and gold nun outfit, veil, cleavage)
+creative pose: (from front), standing, prayerful pose, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# NK 17 | Blanc |  | female, unsure
+tag: (blanc \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile), (blue eyes), (white hair, long hair), (eyelashes)
+body: (dark skin, rabbit ears)
+clothes: (playboy bunny, wrist cuffs, bowtie, pantyhose)
+pose: (straight-on), standing, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (gentle smile, calm), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative body: (dark skin, rabbit ears)
+creative clothes: (white bunny suit, wrist cuffs, bowtie, pantyhose)
+creative pose: (from front), standing, polite pose, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# NK 18 | Noir |  | female, unsure
+tag: (noir \(nikke\), goddess of victory: nikke:1.1),
+face: (smile, one eye closed), (blue eyes), (blonde hair, long hair), (eyelashes)
+body: (rabbit ears)
+clothes: (playboy bunny, wrist cuffs, bowtie, pantyhose)
+pose: (straight-on), standing, head tilt, holding gun, gun, rifle, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, curvy, large breasts, colored extremities
+creative face: (playful smile, wink), (blue eyes), (blonde hair, long hair), (eyelashes, eyebrows)
+creative body: (rabbit ears)
+creative clothes: (black bunny suit, wrist cuffs, bowtie, pantyhose)
+creative pose: (from front), standing, playful pose, holding rifle, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, curvy, large breasts, adult woman, colored extremities
+
+# NK 19 | Rupee |  | female, unsure
+tag: (rupee \(nikke\), goddess of victory: nikke:1.1),
+face: (grin), (pink eyes), (pink hair, long hair), (eyelashes)
+clothes: (jacket, miniskirt)
+pose: (straight-on), standing, holding phone, smartphone, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), medium breasts, colored extremities
+creative face: (cheerful grin, influencer), (pink eyes), (pink hair, long hair), (eyelashes, eyebrows)
+creative clothes: (trendy outfit, jacket, short skirt)
+creative pose: (from front), standing, holding smartphone, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, medium breasts, adult woman, colored extremities
+outfit: Winter Shopper | (winter coat, white coat, scarf, shopping bag) | (straight-on), standing, arm up, (snow)
+creative outfit: (white winter coat, scarf, shopping bags) | (from front), standing, cheerful pose, (snow)
+
+# NK 20 | Sugar |  | female, unsure
+tag: (sugar \(nikke\), goddess of victory: nikke:1.1),
+face: (expressionless), (blue eyes), (white hair, short hair), (eyelashes)
+clothes: (jacket)
+pose: (straight-on), standing, holding gun, gun, shotgun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), large breasts, colored extremities
+creative face: (cool expression, biker), (blue eyes), (white hair, short hair), (eyelashes, eyebrows)
+creative clothes: (biker jacket, black outfit)
+creative pose: (from front), standing, holding shotgun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), slender, large breasts, adult woman, colored extremities
+
+# NK 21 | Mihara |  | female, unsure
+tag: (mihara \(nikke\), goddess of victory: nikke:1.1),
+face: (crazy smile, yandere), (purple eyes), (black hair, long hair), (eyelashes)
+clothes: (nurse, bandages)
+pose: (straight-on), standing, holding gun, gun, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), curvy, large breasts, colored extremities
+creative face: (crazy smile, yandere), (purple eyes), (dark hair, long hair), (eyelashes, eyebrows)
+creative clothes: (nurse-like outfit, bandages)
+creative pose: (from front), standing, holding gun, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), curvy, large breasts, adult woman, colored extremities
+
+# NK 22 | Laplace |  | female, unsure
+tag: (laplace \(nikke\), goddess of victory: nikke:1.1),
+face: (grin, determined), (blue eyes), (blonde hair, ponytail), (eyelashes)
+clothes: (suit, cape)
+pose: (straight-on), standing, holding weapon, weapon, rocket launcher, looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, toned, large breasts, colored extremities
+creative face: (heroic grin, determined), (blue eyes), (blonde hair, ponytail), (eyelashes, eyebrows)
+creative clothes: (hero suit, cape)
+creative pose: (from front), standing, hero pose, holding launcher, looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, athletic, large breasts, adult woman, colored extremities
+
+# NK 23 | Ludmilla |  | female, unsure
+tag: (ludmilla \(nikke\), goddess of victory: nikke:1.1),
+face: (light smile, winter), (blue eyes), (white hair, long hair), (eyelashes)
+clothes: (winter coat, white coat, fur hat), (long sleeves)
+pose: (straight-on), standing, holding gun, gun, rifle, (snow), looking at viewer
+scene: (white background, simple background), (solo, 1girl, cowboy shot), tall female, large breasts, colored extremities
+creative face: (gentle smile, winter), (blue eyes), (white hair, long hair), (eyelashes, eyebrows)
+creative clothes: (white winter coat, fur hat), (long sleeves)
+creative pose: (from front), standing, holding rifle, (snow), looking at viewer
+creative scene: (white background, no background), (solo, 1girl, cowboy shot), tall, slender, large breasts, adult woman, colored extremities
