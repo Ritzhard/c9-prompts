@@ -293,9 +293,9 @@ function parseFile(text) {
 function parsePrompts(lines) {
   const prompts = [], blurbs = new Map();
   const top = lines.findIndex(line => RULE.test(line));
-  for (let i = 0; i < top; i++) {                          // a cover file starts with a list, a short line under each cover
-    const cover = lines[i].match(/^(?:\d+)?\s+([A-Z]\d+)\s{2,}/);
-    if (cover) blurbs.set(cover[1], lines[i + 1].trim());
+  for (let i = 0; i < top; i++) {                          // a cover file starts with a list, a short line behind or under each cover
+    const cover = lines[i].match(/^(?:\d+)?\s+([A-Z]\d+)\s{2,}(?:.*\s{2,}\/\s{2,}(.+))?/);
+    if (cover) blurbs.set(cover[1], cover[2] ?? lines[i + 1].trim());
   }
   for (let i = top + 1; i < lines.length - 1; i++) {
     if (!RULE.test(lines[i - 1]) || RULE.test(lines[i]) || !lines[i].trim()) continue;
@@ -455,7 +455,7 @@ function add(prompt, list, version, file) {
     else entry.label = filter ? `${item.name}, ${filter.code}` : `${prompt.number} ${item.name}`.trim();
   }
   entry.id = [file, number, prompt.name, prompt.title, ''].join('|');          // ticks are saved under this
-  entry.key = fold([number, prompt.name, prompt.title, prompt.person, prompt.blurb, filter?.label, who && `${who.group} ${list.label}`].filter(Boolean).join(' '));
+  entry.key = fold([number, prompt.name, prompt.title, prompt.person, prompt.blurb, filter?.label ?? code, who && `${who.group} ${list.label}`].filter(Boolean).join(' '));
   item.entries.push(entry);
 }
 

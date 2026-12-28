@@ -40,6 +40,9 @@ Formal after hours = Formal after hours | #6b7684
 Glenn_Cover_Collection_54.txt | Beatrice | #3f5fa8
 Glenn_Cover_Collection_54.txt | Delphine | #a8324a
 Glenn_Cover_Collection_54.txt | Poppy | #d98a5a
+Glenn_After_Hours_Covers.txt | Beatrice | #3f5fa8
+Glenn_After_Hours_Covers.txt | Delphine | #a8324a
+Glenn_After_Hours_Covers.txt | Poppy | #d98a5a
 
 [Randomizer]
 female = Female | #d4588a

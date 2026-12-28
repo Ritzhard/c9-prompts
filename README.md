@@ -8,7 +8,7 @@ Image prompts to copy with one click, and a randomizer for new ones.
 |---|---|---|
 | **C9** | Player cards, NPC portraits, World Anvil headers, event cards, event group pictures | 841 |
 | **TCG** | Signed trading cards (SPR): 58 players with three or four each, two featured NPCs and the twelve hidden forms | 200 |
-| **Glenn** | Magazine covers with Beatrice, Delphine and Poppy Glenn | 54 |
+| **Glenn** | Magazine covers with Beatrice, Delphine and Poppy Glenn | 60 |
 | **Randomizer** | 1,700 characters from 17 games, Wulin and fantasy originals, with 197 other outfits | 1,897 |
 
 ## Using the page
